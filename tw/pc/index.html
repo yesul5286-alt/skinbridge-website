@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skinbridge 韓國診所指南｜預約諮詢・體驗團</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.skinbridgekorea.com/tw/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Cormorant+Garamond:wght@400;500&display=swap">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#E9E6DF;color:#1E1E1C;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;display:flex;justify-content:center;gap:clamp(32px,6vw,88px);overflow:hidden}
+.side{flex:0 0 300px;align-self:center;display:flex;flex-direction:column;gap:28px}
+.card{aspect-ratio:1;border-radius:24px;background:linear-gradient(155deg,#F6F2EC 0%,#E7DCCF 55%,#D6C3AE 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;box-shadow:0 18px 40px -24px rgba(60,40,30,.45)}
+.card b{font:400 3rem/1 "Cormorant Garamond","Times New Roman",serif;color:#75433F;letter-spacing:.01em}
+.card small{font:500 .62rem "Inter","Helvetica Neue",Arial,sans-serif;letter-spacing:.26em;color:#75433F}
+.card p{margin:14px 0 0;font-size:.86rem;color:#5E3532;letter-spacing:.06em}
+.qr{display:flex;align-items:center;gap:18px}
+.qr-t{flex:1;display:flex;flex-direction:column;gap:4px;line-height:1.5}
+.qr-t b{font-size:1.02rem;font-weight:600}
+.qr-t span{font-size:.82rem;color:#68635B}
+.qr-t i{font-style:normal;margin-top:6px;display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:500;color:#05823D}
+.qr-t i::before{content:"";width:8px;height:8px;border-radius:50%;background:#06C755}
+.qr a{flex:0 0 116px;height:116px;padding:6px;background:#fff;border-radius:12px;border:1px solid #DCD7CF;display:block}
+.qr img{width:100%;height:100%;display:block}
+.app{flex:0 1 430px;min-width:0;height:100%;background:#F1F0EB;box-shadow:0 0 0 1px #DCD7CF,0 0 40px -10px rgba(0,0,0,.12)}
+.app iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:899px){.side{display:none}}
+</style>
+</head>
+<body>
+<aside class="side" aria-label="LINE 諮詢">
+  <div class="card"><b>Skinbridge</b><small>CURATED KOREAN AESTHETICS</small><p>韓國診所・中文預約</p></div>
+  <div class="qr">
+    <div class="qr-t"><b>LINE 加好友</b><span>中文預約諮詢・體驗團報名</span><span>用手機掃描 QR Code</span><i>LINE @911xoyoc</i></div>
+    <a href="https://line.me/R/ti/p/%40911xoyoc" target="_blank" rel="noopener" aria-label="LINE 加好友"><img src="/tw/img/line-qr.svg" alt="Skinbridge LINE QR Code" width="104" height="104"></a>
+  </div>
+</aside>
+<main class="app"><iframe id="f" title="Skinbridge" allow="clipboard-write; web-share"></iframe></main>
+<script>
+(function () {
+  var f = document.getElementById("f"), q = location.search, base = "/tw/";
+  f.src = base + q + location.hash;
+  try { history.replaceState(null, "", base + q + location.hash); } catch (e) {}
+  function sync() {
+    try {
+      var w = f.contentWindow, u = w.location;
+      history.replaceState(null, "", base + q + u.hash);
+      if (w.document.title) document.title = w.document.title;
+    } catch (e) {}
+  }
+  f.addEventListener("load", function () {
+    var w, d;
+    try { w = f.contentWindow; d = w.document; } catch (e) { return; }
+    if (w.location.pathname.indexOf("/tw") !== 0) return;
+    d.documentElement.style.scrollbarWidth = "none";
+    sync();
+    w.addEventListener("hashchange", sync);
+    /* 다른 사이트·신청(LINE 로그인) 페이지는 틀 밖 전체 화면으로 연다 */
+    d.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest("a[href]");
+      if (!a || a.target === "_blank") return;
+      var u = new URL(a.href, w.location.href);
+      if (u.origin !== location.origin || u.pathname.indexOf("/tw/") !== 0 || u.pathname.indexOf("/tw/pc") === 0) a.target = "_top";
+    }, true);
+  });
+  window.addEventListener("popstate", function () { sync(); });
+})();
+</script>
+</body>
+</html>
