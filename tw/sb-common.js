@@ -122,16 +122,17 @@ const monthEnd = () => { const d = new Date(); return ymd(new Date(d.getFullYear
 const tierRank = t => t.type === "free" ? 1000 : Number(t.type) || 0;
 let CAMPS = [];
 function campFor(c){
-  const own = c.camp && Array.isArray(c.camp.tiers) ? c.camp.tiers : [];
+  // Never promote explicitly marked sample offers to real customer campaigns.
+  const own = c.camp && (!c.camp.example || (c.example && !IS_SITE)) && Array.isArray(c.camp.tiers) ? c.camp.tiers : [];
   if (c.example) {   // 미리보기용 예시 병원은 예전 방식 그대로
-    return own.length && c.camp.end ? { end: c.camp.end, target: c.camp.target, cats: c.camp.cats, tiers: own, example: true } : null;
+    return !IS_SITE && own.length && c.camp.end ? { end: c.camp.end, target: c.camp.target, cats: c.camp.cats, tiers: own, example: true } : null;
   }
-  const ownOpen = c.camp && c.camp.end && daysLeft(c.camp.end) >= 0;
-  const std = own.find(t => tierKey(t) === String(STD_RATE));
+  const ownOpen = own.length > 0 && c.camp.end && daysLeft(c.camp.end) >= 0;
+  const std = ownOpen ? own.find(t => tierKey(t) === String(STD_RATE)) : null;
   const extras = ownOpen ? own.filter(t => tierKey(t) !== String(STD_RATE)) : [];
   const tiers = [...extras, { type: STD_RATE, quota: 0, all: true, influencer: false, items: "", notes: (std && std.notes) || STD_NOTES }]
     .sort((a, b) => tierRank(b) - tierRank(a));
-  return { end: monthEnd(), target: (c.camp && c.camp.target) || "全療程 10% OFF", cats: (c.camp && c.camp.cats) || [], tiers, example: false };
+  return { end: monthEnd(), target: (ownOpen && c.camp.target) || "全療程 10% OFF", cats: (ownOpen && c.camp.cats) || [], tiers, example: false };
 }
 function buildCamps(){ CAMPS = CLINICS.map(c => [c, campFor(c)]).filter(([, k]) => k).map(([c, k]) => ({
   id: c.id, clinic: c.id, tone: c.tone, end: k.end, cats: k.cats || [], target: k.target,
