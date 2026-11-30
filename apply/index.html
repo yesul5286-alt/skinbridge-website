@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202611140057">
+<link rel="stylesheet" href="/tw/sb.css?v=202611301955">
 </head>
 <body>
 <header class="hd">
@@ -37,7 +37,7 @@
 
 <div class="bar" id="bar" hidden><div class="bar-in" id="barIn"></div></div>
 
-<script src="/tw/sb-common.js?v=202611140057"></script>
+<script src="/tw/sb-common.js?v=202611301955"></script>
 <script>
 function viewApply(){
   const p = state.prefill || { type:"booking", clinic:"selena", item:"" };
@@ -136,7 +136,7 @@ function bkSlots(c, date){
   return { slots: out, closed: false, guess: !c.hours };
 }
 function bkHead(c, step){
-  const img = (c.interior && c.interior[0]) || (c.photos && c.photos[0]) || "";
+  const img = (c.photos && c.photos[0]) || (c.interior && c.interior[0]) || "";
   const title = c.benefit ? "9折預約" : "預約診所";
   const steps = ["需求與療程", "預約資料", "確認送出"];
   return `<a class="back" href="/tw/#c-${c.id}">← 回到診所頁面</a>

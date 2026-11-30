@@ -12,7 +12,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.7;
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.7;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 110px}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
 .wrap{max-width:1080px;margin:0 auto}
@@ -1066,6 +1066,8 @@ details.pi[open] .pi-h::after{content:"−"}
 .ptabs button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 .pthumbs.pg button{flex:0 0 calc(50% - 4px);max-width:260px;height:auto;aspect-ratio:600/847}
 .pthumbs.pg button[hidden]{display:none}
+/* 2026-11-15 신상만: 분류별로 자른 가격표는 잘리지 않게 화면 폭으로 (다른 병원은 원래대로) */
+.pthumbs.pg:has(img[src*="/sinsang/price-s"]){align-items:flex-start}.pthumbs.pg:has(img[src*="/sinsang/price-s"]) button{aspect-ratio:auto;height:auto;flex:0 0 100%;max-width:560px}.pthumbs.pg:has(img[src*="/sinsang/price-s"]) img{height:auto;object-fit:contain;background:#fff}
 
 /* ===== 療程指南・預約・我的 ===== */
 .pg{gap:22px}
@@ -1190,6 +1192,13 @@ details.pi[open] .pi-h::after{content:"−"}
 .d2-doc-more summary::-webkit-details-marker{display:none}
 .d2-docs[style*="--cols:1"] .d2-doc{display:grid;grid-template-columns:64px 1fr;column-gap:14px}
 .d2-docs[style*="--cols:1"] .d2-doc-ph{grid-row:span 5;margin:0}
+/* 2026-11-15 휴대폰: 의료진 카드를 한 사람씩 가로 줄(사진 왼쪽, 이름·경력 오른쪽)로 */
+@media(max-width:600px){
+  .d2-docs{grid-template-columns:1fr;gap:16px}
+  .d2-docs .d2-doc{display:grid;grid-template-columns:64px 1fr;column-gap:14px;align-items:start;padding-bottom:14px;border-bottom:1px solid var(--rule)}
+  .d2-docs .d2-doc:last-child{border-bottom:0;padding-bottom:0}
+  .d2-docs .d2-doc-ph{grid-row:span 5;margin:0}
+}
 /* ===== 좌우 화살표 ===== */
 .hs{position:relative}
 .hs>.row,.hs>.tcards,.hs>.posters,.hs>.pthumbs,.hs>.d2-thumbs,.hs>.pcats,.hs>.cd-fl,.hs>.chips{scrollbar-width:none}
@@ -1201,6 +1210,94 @@ details.pi[open] .pi-h::after{content:"−"}
 .hs-btn:hover{border-color:var(--rose);color:var(--rose)}
 .pi-h{align-items:center}
 .pi-h .pi-dev+b{margin-left:0}
+/* ===== 첫 화면 (2026-11-14): 기획전 배너·카테고리·시술 최저가·중간 배너·가격 비교 ===== */
+.home3{gap:26px;padding-top:10px}
+.hc{margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)))}
+.hc-row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(16px,env(safe-area-inset-left,0px));scroll-padding:0 max(16px,env(safe-area-inset-left,0px))}
+.hc-row::-webkit-scrollbar{display:none}
+.hc-card{flex:0 0 84%;scroll-snap-align:start;position:relative;height:210px;overflow:hidden;color:#fff;background-color:#3A2A28;background-image:var(--bg);background-position:center;background-size:cover;display:flex;flex-direction:column;justify-content:flex-end;gap:0;padding:0 18px 16px}
+.hc-card::before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(38,22,20,.9) 0%,rgba(38,22,20,.45) 52%,rgba(38,22,20,.04) 100%)}
+.hc-card>*{position:relative}
+.hc-pg{position:absolute;right:12px;top:12px;font:500 .66rem var(--latin);background:rgba(0,0,0,.35);padding:2px 9px;border-radius:999px}
+.hc-tag{align-self:flex-start;font-size:.7rem;letter-spacing:.06em;background:rgba(250,249,246,.94);color:var(--ink);padding:3px 10px}
+.hc-t{margin-top:8px;font:500 1.22rem/1.32 "Noto Serif TC",serif;letter-spacing:.02em}
+.hc-li{margin:6px 0 0;padding:0;list-style:none;font-size:.76rem;line-height:1.55;opacity:.92}
+.hc-li li::before{content:"・"}
+.hc-p{margin-top:10px;font:600 1.15rem var(--latin)}.hc-p small{font:400 .72rem var(--sans);margin-left:3px;opacity:.85}
+.hc-dots{display:flex;justify-content:center;gap:5px;padding-top:12px}
+.hc-dots i{width:6px;height:6px;border-radius:3px;background:#CFC8BE;transition:width .3s,background .3s}
+.hc-dots i.on{width:18px;background:var(--rose)}
+.home3 .search.big{border-radius:2px;margin-top:-6px}
+.hx-cats{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding:0 max(16px,env(safe-area-inset-left,0px))}
+.hx-cats::-webkit-scrollbar{display:none}
+.hx-cats a{flex:0 0 60px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:.76rem;text-align:center}
+.hx-cats i{width:58px;height:58px;border-radius:50%;background:var(--rose-soft);border:1px solid var(--rule);overflow:hidden;display:block}
+.hx-cats i img{width:100%;height:100%;object-fit:cover;display:block}
+.hx-sec{display:flex;flex-direction:column;gap:12px}
+.hx-h{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid var(--rule);padding-top:16px}
+.hx-h h2{margin:2px 0 0;font:600 1.15rem var(--sans)}
+.hx-h a{font-size:.8rem;color:var(--muted)}
+.hx-en{font:400 .68rem "Montserrat",var(--latin);letter-spacing:.22em;color:#725C3E;text-transform:uppercase}
+.hx-grid{display:grid;grid-template-columns:1fr;border-bottom:1px solid var(--rule)}
+.hx-card{display:grid;grid-template-columns:72px 1fr;column-gap:14px;row-gap:1px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}
+.hx-card>*{grid-column:2}
+.hx-im{grid-column:1;grid-row:1/span 4;width:72px;height:72px;background:var(--rose-soft) center/cover;position:relative;align-self:center}
+.hx-im em{display:none}
+.hx-card b{font-size:.92rem;font-weight:500;line-height:1.35}
+.hx-s{font-size:.74rem;color:var(--muted)}
+.hx-p{margin-top:2px;font:600 1rem var(--latin);display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px}
+.hx-w{font:400 .72rem var(--latin);color:var(--muted)}
+.hx-p i{display:inline-block;margin-top:0;font-style:normal;font:500 .68rem var(--sans);color:var(--rose);border:1px solid #D9C9C0;padding:1px 7px}
+.hx-p small{font:400 .74rem var(--sans)}
+.hm{margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)))}
+.hm-row{display:flex;gap:32px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 max(16px,env(safe-area-inset-left,0px))}
+.hm-row::-webkit-scrollbar{display:none}
+.hm-card{flex:0 0 100%;scroll-snap-align:start;display:flex;flex-direction:column;gap:4px;padding:18px 20px;background:var(--rose);color:#fff}
+.hm-card:nth-child(2){background:#3A2A28}
+.hm-card:nth-child(3){background:#725C3E}
+.hm-card .hx-en{color:rgba(255,255,255,.75)}
+.hm-card b{font:500 1.12rem/1.4 "Noto Serif TC",serif}
+.hm-card b em{font-style:normal;font-weight:600;border-bottom:1px solid rgba(255,255,255,.7)}
+.hm-card span{font-size:.78rem;opacity:.85}
+.hm-card i{font-style:normal;font-size:.78rem;margin-top:6px}
+.hx-cmp{background:var(--white);border:1px solid var(--rule)}
+.hx-ch{display:flex;justify-content:space-between;align-items:baseline;padding:12px 14px;border-bottom:1px solid var(--rule);font-size:.78rem;color:var(--muted)}
+.hx-ch b{font-size:.92rem;color:var(--ink);font-weight:600}
+.hx-r{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px}
+.hx-r+.hx-r{border-top:1px solid var(--rule)}
+.hx-r b{display:block;font-size:.9rem;font-weight:600}
+.hx-r b em{font-style:normal;font-size:.64rem;font-weight:500;margin-left:6px;padding:1px 6px;background:var(--rose);color:#fff;vertical-align:2px}
+.hx-r small{display:block;font-size:.72rem;color:var(--muted)}
+.hx-rp{text-align:right}.hx-rp b{font:600 1rem var(--latin)}
+.hx-note{margin:0;padding:10px 14px;border-top:1px solid var(--rule);font-size:.7rem;color:var(--muted);line-height:1.55}
+.hx-svc{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;padding:12px 14px;background:var(--white);border:1px solid var(--rule)}
+.hx-si{width:44px;height:44px;display:grid;place-items:center;background:var(--rose-soft);color:var(--rose)}
+.hx-svc b{display:block;font-size:.9rem;font-weight:600}.hx-svc small{font-size:.74rem;color:var(--muted)}
+.hx-svc em{font-style:normal;font-size:.7rem;padding:3px 9px;border:1px solid var(--rose);color:var(--rose);white-space:nowrap}
+.hx-fab{position:fixed;z-index:8;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(74px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:7px;background:var(--rose);color:#fff;font-size:.86rem;letter-spacing:.04em;padding:12px 18px;border-radius:999px;box-shadow:0 8px 20px rgba(60,32,30,.3)}
+.hx-fab:active{background:var(--rose-deep)}
+@media(min-width:900px){
+  .hc{margin-inline:0}.hc-row{padding:0;scroll-padding:0}
+  .hc-card{flex-basis:calc((100% - 20px) / 3);height:250px}
+  .hx-grid{grid-template-columns:1fr 1fr;column-gap:32px}
+  .hm{margin-inline:0}.hm-row{padding:0}.hm-card{flex-basis:100%}
+  .hx-cats{margin-inline:0;padding:0;justify-content:flex-start;gap:22px}
+  .hx-fab{bottom:28px;right:28px}
+}
+/* 테마별 추천 병원 줄 */
+.th-sec{margin:26px 0 0}
+.th-h{padding:0 var(--pad,16px);margin-bottom:10px}
+.th-h h2{font:600 1.12rem var(--serif);margin:2px 0 2px;letter-spacing:.01em}
+.th-h p{margin:0;font-size:.8rem;color:var(--muted)}
+.th-row{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad,16px) 4px;scrollbar-width:none}
+.th-row::-webkit-scrollbar{display:none}
+.th-card{flex:0 0 46%;max-width:220px;scroll-snap-align:start;color:inherit;text-decoration:none;display:flex;flex-direction:column;gap:3px}
+.th-img{display:block;aspect-ratio:4/3;overflow:hidden;background:#E7E1D8;margin-bottom:5px}
+.th-img img{width:100%;height:100%;object-fit:cover;display:block}
+.th-loc{font:500 .66rem var(--latin);letter-spacing:.12em;color:var(--muted)}
+.th-card b{font-weight:600;font-size:.9rem;line-height:1.3}
+.th-why{font-size:.76rem;color:var(--muted);line-height:1.45}
+@media(min-width:900px){.th-card{flex-basis:220px}}
 /* 想去 말풍선(아직 아무것도 안 눌렀을 때 첫 병원에만) + 누른 뒤 안내 */
 .drs.hint>li:first-child .dr-want{position:relative}
 .drs.hint>li:first-child .dr-want[aria-pressed=false]::after{content:"按一下，邀請這間成為合作診所 ❤";position:absolute;right:0;bottom:calc(100% + 9px);white-space:nowrap;background:var(--rose);color:#fff;font-size:.74rem;line-height:1;padding:8px 11px;border-radius:10px;box-shadow:0 4px 12px rgba(60,30,30,.18);animation:wbob 1.6s ease-in-out infinite;pointer-events:none;z-index:2}
@@ -1214,15 +1311,6 @@ details.pi[open] .pi-h::after{content:"−"}
 .d2-envchip{position:absolute;left:14px;bottom:28px;z-index:2;font-size:.76rem;line-height:1;background:rgba(255,255,255,.92);color:var(--ink);border:0;border-radius:999px;padding:8px 12px;box-shadow:0 2px 8px rgba(0,0,0,.15);cursor:pointer}
 .d2-envchip span{margin-left:2px}
 @media(min-width:900px){.d2-envchip{bottom:14px}}
-/* 2026-11-15 신상만: 분류별로 자른 가격표는 잘리지 않게 화면 폭으로 (다른 병원은 원래대로) */
-.pthumbs.pg:has(img[src*="/sinsang/price-s"]){align-items:flex-start}.pthumbs.pg:has(img[src*="/sinsang/price-s"]) button{aspect-ratio:auto;height:auto;flex:0 0 100%;max-width:560px}.pthumbs.pg:has(img[src*="/sinsang/price-s"]) img{height:auto;object-fit:contain;background:#fff}
-/* 2026-11-15 휴대폰: 의료진 카드를 한 사람씩 가로 줄(사진 왼쪽, 이름·경력 오른쪽)로 */
-@media(max-width:600px){
-  .d2-docs{grid-template-columns:1fr;gap:16px}
-  .d2-docs .d2-doc{display:grid;grid-template-columns:64px 1fr;column-gap:14px;align-items:start;padding-bottom:14px;border-bottom:1px solid var(--rule)}
-  .d2-docs .d2-doc:last-child{border-bottom:0;padding-bottom:0}
-  .d2-docs .d2-doc-ph{grid-row:span 5;margin:0}
-}
 /* 주요 장비 펼치기 버튼 */
 .fields .eq-more{border:1px dashed var(--rule);border-radius:999px;padding:3px 12px;font-size:.82rem;background:none;color:var(--ink);cursor:pointer}
 /* 핵심 요약(brief) 세 가지 모양 */
@@ -1246,7 +1334,6 @@ details.pi[open] .pi-h::after{content:"−"}
 .bf-chk li{display:flex;gap:10px;font-size:.9rem;line-height:1.55;padding:8px 0;border-bottom:1px solid var(--rule)}
 .bf-chk li:before{content:"✓";color:var(--rose);font-weight:700;flex:none}
 @media(min-width:900px){.bf-stats{grid-template-columns:repeat(4,1fr)}}
-
 .d2-envg{position:relative;background:#E6E1D8}
 .d2-egal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
 .d2-egal::-webkit-scrollbar,.d2-ethumbs::-webkit-scrollbar{display:none}
@@ -1265,13 +1352,9 @@ details.pi[open] .pi-h::after{content:"−"}
 .d2-ct small{display:block;opacity:.8;font-size:.7rem}
 .d2-cr{border:1px solid #DED8CE;background:var(--white);padding:0 12px;font-size:.78rem;color:var(--ink);cursor:pointer;white-space:nowrap;min-height:44px}
 .d2-cards.one .d2-cr{flex:1}
-
 .d2-about .d2-doc-ph img{aspect-ratio:auto;width:100%;height:100%}
-
 @media(max-width:899px){.d2-prog{grid-template-columns:120px 1fr}.d2-prog img{width:120px;aspect-ratio:3/2}}
-
 .d2-about .d2-doc-ph img,.d2-doc-ph img{width:64px;height:64px}.d2-docs .d2-doc-ph{height:64px;align-self:start}
-
 .dx-h{font-size:.8rem;color:var(--muted);margin:14px 0 6px}
 .dx-row{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding:2px 0 6px}
 .dx-row::-webkit-scrollbar{display:none}
@@ -1312,3 +1395,69 @@ details.pi[open] .pi-h::after{content:"−"}
 #s-camp .tm{font-size:.78rem;color:var(--muted)}
 #s-camp .tdet summary{font-size:.76rem;color:var(--muted)}
 #s-camp .tbd .btn{margin-top:8px;width:100%}
+/* 2026-11-16 첫 화면 검색창: 밑줄형(사용자 선택) */
+#hsearch{background:transparent;border:0;border-bottom:1.5px solid var(--ink);border-radius:0;padding:2px 0;height:44px;box-sizing:border-box;gap:10px}
+#hsearch input{height:38px;background:transparent}
+#hsearch svg{width:17px;height:17px}
+/* 2026-11-16 테마 카드: 이름·이유 한 줄 */
+.th-card b,.th-card .th-why{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.th-card b{font-size:.7rem;letter-spacing:0}
+.th-card .th-why{font-size:.66rem}
+/* 2026-11-16 테마 제목(사용자 선택 4번, 움직임 없음): 짧은 로즈 선 + 큰 제목 한 줄 + 핵심어 로즈 */
+.th-h h2{font-size:clamp(1.1rem,5.6vw,1.45rem);font-weight:600;line-height:1.3;white-space:nowrap;margin:4px 0}
+.th-h h2::before{content:"";display:block;width:56px;height:2px;background:var(--rose);margin:8px 0 10px}
+.th-h h2 em{font-style:normal;color:var(--rose)}
+/* 2026-11-16 중간 배너: 다른 칸과 같은 좌우 여백 */
+.hm{margin-inline:0}.hm-row{padding:0;scroll-padding:0}
+/* 2026-11-16 병원찾기: 3,500+ 숫자 머리말 + 탭 2개 */
+.cd-big{margin:6px 0 0;display:flex;flex-direction:column;gap:2px;font-weight:500}
+.cd-big .num{font:600 clamp(2.6rem,13vw,3.4rem)/1 "Montserrat",var(--latin);letter-spacing:.01em;color:var(--rose)}
+.cd-big-t{font-size:clamp(.95rem,4.2vw,1.2rem);line-height:1.4;letter-spacing:.02em}
+.cd-h p.cd-src{margin:4px 0 0;font-size:.74rem;color:var(--muted)}
+.cd-tabs{display:flex;border-bottom:1px solid #D6D1C9}
+.cd-tab{flex:1;min-height:46px;padding:0 6px;border:0;background:none;font:500 .92rem var(--sans);color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer;white-space:nowrap}
+.cd-tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--rose)}
+.cd-tab .num{font-size:.8rem;margin-left:2px}
+.cd-tabs + .cd-rh{border-bottom:0;padding-bottom:0}
+/* 2026-11-16 체험단 카드 사진: 위아래 여백 없이 꽉 채움(4:3), 첫화면은 테마 카드와 같은 크기 */
+.cimg{aspect-ratio:4/3;border-radius:0;background:#E7E1D8}
+.cimg::before{display:none}
+.cimg img{object-fit:cover;display:block}
+.home3 .row{gap:10px}
+.home3 .row .camp{flex:0 0 46%;max-width:220px;width:auto;scroll-snap-align:start}
+@media(min-width:900px){.home3 .row .camp{flex-basis:220px}}
+/* 2026-11-16 테마 제목을 사진 줄(페이지 여백 16px)에 맞춤 + 로고 축소 */
+.th-h{padding:0}
+.th-row{padding:0 0 4px;scroll-padding:0}
+.hd .logo{font-size:1.3rem}
+.hd .logo small{font-size:.56rem;margin-top:4px}
+/* 2026-11-16 병원찾기 상단 압축: 병원 카드가 더 빨리 보이게 */
+.disc{gap:12px}
+.cd-top{min-height:40px;margin-bottom:-8px}
+.cd-back{min-height:36px;font-size:.95rem}
+.cd-back span{font-size:1.05rem}
+.cd-hero{gap:8px;padding-bottom:2px}
+.cd-h{gap:2px;padding-top:0}
+.cd-en{font-size:.62rem}
+.cd-big{margin-top:2px;gap:0}
+.cd-big .num{font-size:clamp(1.9rem,9vw,2.4rem)}
+.cd-big-t{font-size:clamp(.86rem,3.8vw,1rem)}
+.cd-h p.cd-src{margin-top:2px;font-size:.66rem}
+.cd-gl{min-height:30px;font-size:.76rem}
+.cd-search{min-height:42px;border-radius:14px;padding:0 14px;gap:8px}
+.cd-search input{font-size:.9rem;padding:8px 0}
+.dir-areas{flex-wrap:wrap;overflow:visible;gap:4px;margin-top:-4px}
+.dir-a{min-height:26px;padding:0 6px;font-size:.68rem;letter-spacing:0}
+.cd-fl{gap:6px}
+.cd-f{min-height:32px;padding:0 11px;font-size:.78rem}
+.cd-tab{min-height:38px;font-size:.84rem}
+.cd-rh p{font-size:.8rem}
+.cd-tabs + .cd-rh{padding-bottom:0;margin-top:-4px}
+/* 2026-11-30 병원 카드: 번호·PARTNER 줄 빼고 카드 전체 클릭, 체험단 배지 중국어 */
+.cl{position:relative}
+.cl-n a::after{content:"";position:absolute;inset:0;z-index:1}
+.cl-fav{z-index:2}
+.cl-bdg.exp{font:500 .72rem var(--sans);letter-spacing:.02em;color:#725C3E;border-color:#CDBFA9;background:none}
+.cl-bdg.exp.free{color:#fff;background:var(--rose);border-color:var(--rose)}
+.cd-h p.cd-pt{margin:6px 0 0;font-size:.8rem;color:var(--ink);font-weight:500}
+.cd-pt b{color:var(--rose);font-weight:600}

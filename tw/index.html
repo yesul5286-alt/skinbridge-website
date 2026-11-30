@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202611160050">
+<link rel="stylesheet" href="/tw/sb.css?v=202611301955">
 </head>
 <body>
 <header class="hd">
@@ -44,7 +44,7 @@
     <a href="#me" data-nav="me"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>我的</span></a>
 </nav>
 
-<script src="/tw/sb-common.js?v=202611140146"></script>
+<script src="/tw/sb-common.js?v=202611301955"></script>
 <script>
 /* ===== 화면 ===== */
 const HOME = {
@@ -73,7 +73,8 @@ const LI = {
   user: '<circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.6 4-5.5 7-5.5s5.8 1.9 7 5.5"/>',
   list: '<path d="M8 6h11M8 12h11M8 18h11"/><circle cx="4.5" cy="6" r=".8"/><circle cx="4.5" cy="12" r=".8"/><circle cx="4.5" cy="18" r=".8"/>',
   chat: '<path d="M5 5h14v10H9l-4 4z"/>',
-  price: '<path d="M4 12l8-8h7v7l-8 8z"/><circle cx="15" cy="8" r="1.2"/>'
+  price: '<path d="M4 12l8-8h7v7l-8 8z"/><circle cx="15" cy="8" r="1.2"/>',
+  car: '<path d="M4 16V9.5L6.5 5h11L20 9.5V16"/><path d="M3 16h18v2.5H3z"/><path d="M4 10h16"/>'
 };
 const lic = k => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${LI[k]}</svg>`;
 function selCard(c){
@@ -90,68 +91,165 @@ function selCard(c){
       <div class="scard-ft"><div><span class="partner">SKINBRIDGE PARTNER</span>${c.benefit ? `<span class="benefit">全療程 <em>9折</em> 專屬禮遇</span>` : ""}</div><span class="arr" aria-hidden="true">→</span></div>
     </div></a>`;
 }
+/* ===== 첫 화면 (2026-11-14 개편) =====
+   목표: LINE 상담. 위 기획전 배너(8장) → 검색 → 카테고리 → 시술 참고가 카드 → 중간 배너 → 신뢰 → 체험단 → 선택 서비스.
+   병원 홍보 카드·병원끼리 가격 비교표는 넣지 않음(싼 곳 쏠림 방지). 고급 말투: 最低價/比較 대신 價格公開/參考價格. 가격은 병원 메뉴에서 자동 계산. */
+const LINE_URL = () => "https://line.me/R/ti/p/" + encodeURIComponent(LINE_ID);
+const menuText = m => `${m.n || ""} ${m.s || ""}`;
+const PICKS = {
+  /* 대만 손님이 검색하는 이름(번체 통용어)으로. 병원 메뉴에서 최저가를 자동 계산 */
+  ulthera:  { n:"美國音波 Ultherapy PRIME", s:"100 發", q:"Ultherapy", test: t => /Ultherapy/i.test(t) && /100\s*發/.test(t) },
+  thermEye: { n:"鳳凰電波 眼周 Thermage", s:"225 發", q:"Thermage", test: t => /Thermage/i.test(t) && /眼/.test(t) && /225/.test(t) },
+  rejuran:  { n:"麗珠蘭 Rejuran Healer", s:"2cc", q:"Rejuran", test: t => /Rejuran Healer|麗珠蘭黑盒/i.test(t) && /2\s*cc/i.test(t) },
+  onda:     { n:"ONDA 超微波", s:"臉部", q:"ONDA", test: t => /ONDA/i.test(t) && !/Body|身體/i.test(t) },
+  botox:    { n:"小臉肉毒", s:"咬肌・瘦臉", q:"肉毒", test: t => /瘦臉肉毒|咬肌/.test(t) },
+  shurink:  { n:"海芙音波 Shurink", s:"100 發", q:"Shurink", test: t => /Shurink|舒麗可/i.test(t) && /100\s*發/.test(t) },
+  booster:  { n:"水光・膠原", s:"Juvelook・水光針", q:"水光", test: t => /水光/.test(t) }
+};
+/* 시술마다 병원별 최저가 [{c, krw, item}] (싼 순) */
+function offers(key){
+  const pk = PICKS[key]; if (!pk) return [];
+  return CLINICS.filter(c => !c.example).map(c => {
+    const xs = (c.menu || []).filter(m => m.krw && !/[＋+]/.test(m.n || "") && pk.test(menuText(m)));
+    if (!xs.length) return null;
+    const best = xs.reduce((a, b) => b.krw < a.krw ? b : a);
+    return { c, krw: best.krw, item: best };
+  }).filter(Boolean).sort((a, b) => a.krw - b.krw);
+}
+const ntOnly = n => "NT$" + (Math.round(n / TWD_RATE / 10) * 10).toLocaleString("en-US");
+const HIMG = "https://www.skinbridgekorea.com/tw/img/home/";
+/* 새 사진이 올라가기 전까지는 기존 사진으로 보이게 (onerror 대체) */
+const HFALL = { "camp-":"hero-3", "pick-":"texture", "cat-":"booster" };
+const himgFallback = u => { const k = Object.keys(HFALL).find(x => u.includes("/" + x)); return k ? HIMG + HFALL[k] + ".webp" : ""; };
+/* 기획전 8장 (2026-11-14 설계)
+   1 상시 차별점(10% 전용 혜택) → 2 시즌(연말 출국 전 리프팅) → 3·4 대만 검색 1·2위 시술(鳳凰電波·麗珠蘭)
+   → 5 여행자 고민(짧은 회복) → 6 첫 방한 불안(접송·통역, LINE 문의로 수동 연결) → 7 규모 신뢰(3,500+) → 8 처음 이용 안내(3단계)
+   병원 이름은 넣지 않음. 가격은 메뉴 최저가 자동, '最低/比較' 대신 '起'. */
+HOME.campaigns = [
+  { tag:"Skinbridge 專屬", title:"合作診所專屬禮遇<br>全療程 10%", li:["全部合作診所・名額不限", "選好診所，LINE 報名即可"], img:HIMG + "camp-privilege.webp", href:"#camps" },
+  { tag:"首次赴韓", title:"機場・飯店接送<br>＋中文陪同", li:["選購服務・費用另計", "預約時用 LINE 告訴我們"], img:HIMG + "camp-pickup.webp", line:true },
+  { tag:"首爾診所名錄", title:"首爾 25 區<br>3,500+ 間診所資訊", li:["地址・看診時間・最近車站", "資料來源：健康保險審查評價院（HIRA）"], img:HIMG + "camp-directory.webp", href:"#clinics" },
+  { tag:"第一次來韓國", title:"第一次做韓國醫美？<br>3 步驟完成預約", li:["了解療程與價格 → 中文 LINE 諮詢", "→ 預約並到診，前一天提醒"], img:HIMG + "camp-first.webp", href:"#book" },
+  { tag:"年末拉提季", title:"年末出國前<br>拉提一次到位", li:["鳳凰電波・美國音波・ONDA", "院長親自面診，依臉型規劃"], from:["ulthera", "onda", "thermEye"], img:HIMG + "camp-lifting.webp", gof:["concern", "拉提"] },
+  { tag:"眼周抗老", title:"鳳凰電波<br>眼周 225 發", li:["Thermage FLX 原廠療程", "價格事先公開・VAT 另計"], from:["thermEye"], img:HIMG + "camp-eye.webp", q:"Thermage" },
+  { tag:"台灣旅客常問", title:"麗珠蘭<br>在首爾怎麼做", li:["Rejuran Healer・HB・眼周", "劑量與價格事先說明"], from:["rejuran"], img:HIMG + "camp-rejuran.webp", q:"Rejuran" },
+  { tag:"旅行中也能做", title:"恢復期較短的<br>療程怎麼選", li:["海芙音波・水光・肉毒", "依行程與膚況，先用 LINE 問"], from:["shurink", "booster", "botox"], img:HIMG + "camp-travel.webp", line:true }
+];
+/* 고민별 동그라미 8개: 대만 손님이 쓰는 고민 말(시술명 아님) → 병원 찾기 필터 */
+HOME.cats = [["拉提緊緻", "concern", "拉提", "cat-lifting"], ["眼周", "q", "眼", "cat-eye"], ["小臉", "concern", "輪廓", "cat-vline"], ["水光保濕", "treat", "水光", "cat-glow"], ["毛孔", "concern", "毛孔", "cat-pore"], ["淡斑", "concern", "色素", "cat-tone"], ["痘疤", "concern", "痘疤", "cat-scar"], ["抗老", "concern", "皺紋", "cat-aging"]];
+/* 인기 시술 6개: 대만 수요 + 제휴 병원 2곳 이상 가격 있음 + 짧은 여행에 맞는 것 */
+HOME.picks = [["ulthera", "拉提", HIMG + "cat-lifting.webp"], ["thermEye", "眼周", HIMG + "cat-eye.webp"], ["rejuran", "膚質", HIMG + "cat-pore.webp"], ["onda", "拉提", HIMG + "cat-aging.webp"], ["botox", "小臉", HIMG + "cat-vline.webp"], ["booster", "保濕", HIMG + "cat-glow.webp"]];
+HOME.mid = [
+  { en:"EXPERIENCE", t:"合作診所專屬禮遇 <em>全療程 10%</em>", d:"體驗團・名額不限・每月更新", href:"#camps", cta:"立即報名" },
+  { en:"PICK-UP SERVICE", t:"機場・飯店 ↔ 診所 <em>專車接送</em>", d:"首次赴韓也安心・費用另計・LINE 洽詢", line:true, cta:"LINE 洽詢" },
+  { en:"CHINESE SUPPORT", t:"從諮詢到到診 <em>全程中文</em>", d:"不知道選哪個療程？先用 LINE 問我們", line:true, cta:"免費諮詢" }
+];
+/* 테마별 추천 병원 (2026-11-15 사용자 요청): 대만 여행객이 병원 고를 때 중요하게 보는 기준으로 미리 골라 준다.
+   [병원 id, 그 테마에서 내세울 한 줄 이유, (선택) 테마에 맞는 사진 tw/img/ 아래 경로] — 이유는 병원 데이터에 있는 사실만 */
+HOME.themes = [
+  /* 2026-11-16 사용자: 당연한 기준 대신 병원만의 강점으로 테마. 카드 이름·이유는 한 줄로 짧게 */
+  { en:"PRIVATE SALON", t:"像住進飯店的<em>私人沙龍</em>", d:"不排隊、不被打擾的 VIP 空間", items:[
+    ["drtunes", "VIP 專用休息室", "drtunes/interior-4"], ["arden", "VIP 獨立診療室", "arden/r-interior-07"], ["dadosan", "附淋浴 1 人室", "dadosan/r-prog-layered-body-lifting-private-suite"] ] },
+  { en:"DOCTORS' DOCTOR", t:"醫師們<em>也來學</em>的院長", d:"設備原廠指名的 Key Doctor・KOL", items:[
+    ["arden", "設備原廠 KOL", "arden/r-doctor-han-live-demo-1"], ["t1", "Thermage 指導醫師", "t1/mk-9"], ["selena", "Key Doctor 院長", "selena/prog-lifting"], ["ajour", "線雕 7,000+ 例", "ajour/r-prog-thread-global-seminar"] ] },
+  { en:"CELEB PICK", t:"<em>明星</em>也會去的診所", d:"韓國藝人到訪過的診所", items:[
+    ["sinsang", "藝人到訪照公開", "sinsang/mk-10"], ["selena", "藝人到訪"] ] },
+  { en:"SHOP AFTER", t:"做完直接<em>去逛街</em>", d:"療程結束，購物行程無縫接上", items:[
+    ["selena", "弘大站 1 分鐘", "selena/r-powder"], ["dasibom", "新村站地下直連", "dasibom/r-interior-powder-room"] ] },
+  { en:"DATA FIRST", t:"先看<em>數據</em>再決定", d:"先分析膚況，再決定療程", items:[
+    ["violacell", "AI 膚況分析", "violacell/r-prog-ai-skin-analysis"], ["oganacell", "1:1 診斷配療程", "oganacell/r-prog-personal-skin-revision"] ] },
+  { en:"ALL-IN-ONE TEAM", t:"<em>一間解決</em>，專科醫師團隊", d:"皮膚・整形・麻醉，一個團隊看完", items:[
+    ["oganacell", "專科醫師 8 位", "oganacell/team"], ["sinsang", "皮膚＋整形兩層", "home/team-sinsang"], ["dadosan", "三科協診", "home/team-dadosan"] ] }
+];
+function themeRows(){
+  const byId = id => CLINICS.find(c => c.id === id && !c.example);
+  return HOME.themes.map(th => {
+    const xs = th.items.map(([id, why, ph]) => ({ c: byId(id), why, ph })).filter(x => x.c);
+    if (!xs.length) return "";
+    return `<section class="th-sec"><div class="th-h"><div><span class="hx-en">${th.en}</span><h2>${th.t}</h2><p>${th.d}</p></div></div>
+      <div class="th-row">${xs.map(({ c, why, ph }) => { const img = ph ? "/tw/img/" + ph + ".webp" : (c.photos && c.photos[0]) || (c.interior && c.interior[0]) || "";   /* 2026-11-16 테마마다 제목에 맞는 사진 */
+        return `<a class="th-card" href="#c-${c.id}"><span class="th-img">${img ? `<img src="${esc(img)}" alt="${esc(c.name)}" loading="lazy">` : ""}</span>
+          <span class="th-loc">${esc(c.area || "")}</span><b>${esc(c.name)}</b><span class="th-why">${esc(why)}</span></a>`; }).join("")}</div></section>`;
+  }).join("");
+}
+function act(x){   // 배너·카드의 이동 방법
+  if (x.line) return `href="${LINE_URL()}" target="_blank" rel="noopener"`;
+  if (x.gof) return `href="#clinics" data-gof="${x.gof[0]}" data-v="${esc(x.gof[1])}"`;
+  if (x.q) return `href="#clinics" data-hq="${esc(x.q)}"`;
+  return `href="${x.href || "#clinics"}"`;
+}
 function viewHome(){
-  const rec = CLINICS.slice().sort((a, b) => (b.selected ? 1 : 0) - (a.selected ? 1 : 0)).slice(0, 4);
-  const open = openCamps().sort((a, b) => daysLeft(a.end) - daysLeft(b.end));
-  const regions = [...new Set(CLINICS.map(c => c.region))].map(r => ({ "首爾":"SEOUL", "濟州":"JEJU", "釜山":"BUSAN", "大邱":"DAEGU" }[r] || r)).join(" · ");
-  const hasBen = CLINICS.some(c => c.benefit);
-  const S = HOME.slides.filter(s => s.need === "benefit" ? hasBen : s.need === "noBenefit" ? !hasBen : true);
-  return `<div class="view home2">
-    <section class="mh" id="mh" aria-roledescription="carousel" aria-label="Skinbridge">
-      <div class="mh-top">
-        <button type="button" class="mh-ic" data-mmenu="1" aria-label="開啟選單" aria-expanded="false" aria-controls="msheet"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg></button>
-        <a class="mh-ic" href="#clinics" aria-label="搜尋診所"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></a>
-      </div>
-      ${S.map((s, i) => `<div class="mh-s${i ? "" : " on"}" role="group" aria-roledescription="slide" aria-label="${i + 1} / ${S.length}"${i ? ' aria-hidden="true"' : ""}>
-        <div class="mh-img"><img src="${s.img}" alt="${s.alt}"${i ? ' fetchpriority="low"' : ' fetchpriority="high"'}></div>
-        <div class="mh-tx">
-          <span class="mh-logo">Skinbridge</span>
-          <span class="mh-eb">${s.eyebrow}</span>
-          <i class="mh-ln" aria-hidden="true"></i>
-          <h${i ? 2 : 1} class="mh-t">${s.title}</h${i ? 2 : 1}>
-          ${s.cats ? `<p class="mh-cats">${s.cats}</p>` : ""}
-          ${s.gof ? `<button type="button" class="mh-cta" data-gof="${s.gof}" data-v="1"${i ? ' tabindex="-1"' : ""}>${s.cta} <span aria-hidden="true">→</span></button>`
-            : s.scroll ? `<button type="button" class="mh-cta" data-hscroll="${s.scroll}"${i ? ' tabindex="-1"' : ""}>${s.cta} <span aria-hidden="true">→</span></button>`
-            : `<a class="mh-cta" href="${s.href}"${i ? ' tabindex="-1"' : ""}>${s.cta} <span aria-hidden="true">→</span></a>`}
-        </div></div>`).join("")}
-      <div class="mh-dots">${S.map((s, i) => `<button type="button" data-mdot="${i}" aria-label="第 ${i + 1} 張"${i ? "" : ' aria-current="true"'}></button>`).join("")}</div>
+  const open = openCamps();
+  const low = keys => { const xs = (keys || []).flatMap(k => offers(k)).map(o => o.krw); return xs.length ? Math.min(...xs) : 0; };
+  const cps = HOME.campaigns;
+  const cpCard = (x, i) => { return `<a class="hc-card" ${act(x)} style="--bg:url('${x.img}'),url('${himgFallback(x.img)}')">
+      <span class="hc-pg">${i + 1} / ${cps.length}</span><span class="hc-tag">${x.tag}</span>
+      <b class="hc-t">${x.title}</b><ul class="hc-li">${x.li.map(l => `<li>${l}</li>`).join("")}</ul>
+</a>`; };   /* 배너 가격 표시는 뺌(2026-11-14 사용자 결정: 오해 소지·고급 브랜드) */
+  return `<div class="view home3">
+    <section class="hc" aria-label="Skinbridge 企劃">
+      <div class="hc-row" id="hcRow">${cps.map(cpCard).join("")}</div>
+      <div class="hc-dots" id="hcDots" aria-hidden="true">${cps.map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("")}</div>
     </section>
-    <div class="msheet" id="msheet" hidden><div class="msheet-in" role="dialog" aria-modal="true" aria-label="選單">
-      <button type="button" class="mh-ic msheet-x" data-mclose="1" aria-label="關閉選單"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
-      <span class="mh-logo">Skinbridge</span>
-      <nav><a href="#" data-mclose="1">首頁</a><a href="#clinics" data-mclose="1">找診所</a><a href="#camps" data-mclose="1">體驗團</a><a href="#guide" data-mclose="1">療程指南</a><a href="#book" data-mclose="1">預約</a><a href="#me" data-mclose="1">我的</a></nav></div></div>
-    <section class="h-hero">
-      <div class="h-hero-img"><img src="${HOME.hero}" alt="合作診所空間" fetchpriority="high"></div>
-      <div class="h-hero-tx">
-        <h1>精選韓國醫美，<br>找到真正適合你的選擇。</h1>
-        <span class="disp-s reg">${regions}</span>
-        <p class="h-sub">診所精選 / 療程規劃 / 預約諮詢 / 中文支援</p>
-        <a class="h-cta" href="#clinics">探索診所 <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
+    <form class="search big" id="hsearch" role="search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="hq" type="search" placeholder="搜尋療程，例如 Thermage" aria-label="搜尋療程或診所"><button type="submit" class="sgo" aria-label="搜尋">→</button></form>
+    ${themeRows()}
+    <section class="hm" aria-label="Skinbridge 服務"><div class="hm-row" id="hmRow">${HOME.mid.map(m => `<a class="hm-card" ${act(m)}><span class="hx-en">${m.en}</span><b>${m.t}</b><span>${m.d}</span><i>${m.cta} →</i></a>`).join("")}</div>
+      <div class="hc-dots" id="hmDots" aria-hidden="true">${HOME.mid.map((_, i) => `<i${i ? "" : ' class="on"'}></i>`).join("")}</div></section>
     <ul class="trust">
-      <li>${lic("shield")}<span>精選合作診所</span></li>
+      <li>${lic("shield")}<span>實地審核合作診所</span></li>
+      <li>${lic("price")}<span>價格事先公開</span></li>
       <li>${lic("user")}<span>醫師專業評估</span></li>
-      <li>${lic("price")}<span>價格透明</span></li>
-      <li>${lic("chat")}<span>中文全程支援</span></li>
+      <li>${lic("chat")}<span>中文 LINE 諮詢</span></li>
     </ul>
-    <form class="search big" id="hsearch" role="search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg><input id="hq" type="search" placeholder="搜尋診所、療程或肌膚問題" aria-label="搜尋診所"><button type="submit" class="sgo" aria-label="搜尋">→</button></form>
-    <section class="h-sec" id="h-cur">
-      <div class="h-head"><span class="disp">CURATED BY SKINBRIDGE</span><div class="row2"><p>依照你的需求，精選適合的療程與診所。</p><a class="more" href="#guide">查看全部 →</a></div></div>
-      <div class="cur">${HOME.curated.map(x => `<button type="button" class="cur-t" data-gof="${x.key}" data-v="${esc(x.v)}">
-        <span class="cur-img"><img src="${x.img}" alt="" loading="lazy"></span>
-        <span class="disp-s">${x.en}</span><b>${x.zh}</b></button>`).join("")}</div>
-    </section>
-    <section class="why">
-      <span class="disp big">WHY <br>SKINBRIDGE</span>
-      <ul class="why-l">${HOME.why.map(([ic, t, d]) => `<li title="${d.replace(/<br>/g, "")}">${lic(ic)}<b>${t}</b></li>`).join("")}</ul>
-    </section>
-    <section class="h-sec">
-      <div class="h-head row2"><div class="sel-t"><span class="disp">SELECTED CLINICS</span><span class="sel-zh">精選合作診所</span></div><a class="more" href="#clinics">查看全部 →</a></div>
-      <div class="scards">${rec.map(selCard).join("")}</div>
-    </section>
     ${open.length ? section("EXPERIENCE", "招募中的體驗團", "#camps", `<div class="row">${open.map(campCard).join("")}</div>`) : ""}
+    <section class="hx-sec"><div class="hx-h"><div><span class="hx-en">SERVICE</span><h2>加購服務</h2></div></div>
+      <a class="hx-svc" href="${LINE_URL()}" target="_blank" rel="noopener"><span class="hx-si">${lic("car")}</span><span><b>專車接送</b><small>機場・飯店 ↔ 診所・費用另計</small></span><em>LINE 洽詢</em></a>
+      <a class="hx-svc" href="${LINE_URL()}" target="_blank" rel="noopener"><span class="hx-si">${lic("chat")}</span><span><b>中文陪同翻譯</b><small>諮詢與療程陪同・費用另計</small></span><em>LINE 洽詢</em></a>
+    </section>
+    <a class="hx-fab" href="${LINE_URL()}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4C6.8 4 3 7.2 3 11.2c0 3.5 3 6.4 7.1 7l-.6 2.3 3.3-2.2c4.8-.3 8.2-3.4 8.2-7.1C21 7.2 17.2 4 12 4Z"/></svg>LINE 免費諮詢</a>
   </div>`;
+}
+/* 기획전 줄: 점 표시 + 자동 넘김(움직임 줄이기 설정이면 멈춤, 손대면 멈춤) */
+let hcTimer = null, hmTimer = null;
+function setupHomeCarousel(){
+  clearInterval(hcTimer); hcTimer = null;
+  clearInterval(hmTimer); hmTimer = null;
+  hmTimer = autoRow("hmRow", "hmDots", 4500);   /* 2026-11-16 중간 배너 3장: 한 장씩 자동 넘김 */
+  const row = document.getElementById("hcRow"), dots = document.getElementById("hcDots");
+  if (!row || !row.children.length) return;
+  const cards = [...row.children], ds = dots ? [...dots.children] : [];
+  const step = () => cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : row.clientWidth;
+  const cur = () => Math.round(row.scrollLeft / Math.max(1, step()));
+  const upd = () => { const i = Math.min(cur(), cards.length - 1); ds.forEach((d, k) => d.classList.toggle("on", k === i)); };
+  row.addEventListener("scroll", upd, { passive: true });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let paused = false;
+  row.addEventListener("pointerdown", () => { paused = true; });
+  hcTimer = setInterval(() => {
+    if (paused || document.hidden || !document.body.contains(row)) { if (!document.body.contains(row)) clearInterval(hcTimer); return; }
+    const atEnd = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4;
+    row.scrollTo({ left: atEnd ? 0 : row.scrollLeft + step(), behavior: "smooth" });
+  }, 5000);
+}
+
+/* 가로 줄 하나를 점 표시 + 자동 넘김으로(손대면 멈춤, 움직임 줄이기 설정이면 멈춤). 타이머를 돌려줌 */
+function autoRow(rowId, dotsId, ms){
+  const row = document.getElementById(rowId), dots = document.getElementById(dotsId);
+  if (!row || row.children.length < 2) { if (dots) dots.hidden = true; return null; }
+  const cards = [...row.children], ds = dots ? [...dots.children] : [];
+  const step = () => cards[1].offsetLeft - cards[0].offsetLeft;
+  const upd = () => { const i = Math.min(Math.round(row.scrollLeft / Math.max(1, step())), cards.length - 1); ds.forEach((d, k) => d.classList.toggle("on", k === i)); };
+  row.addEventListener("scroll", upd, { passive: true });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return null;
+  let paused = false;
+  row.addEventListener("pointerdown", () => { paused = true; });
+  const t = setInterval(() => {
+    if (!document.body.contains(row)) { clearInterval(t); return; }
+    if (paused || document.hidden) return;
+    const atEnd = row.scrollLeft + row.clientWidth >= row.scrollWidth - 4;
+    row.scrollTo({ left: atEnd ? 0 : row.scrollLeft + step(), behavior: "smooth" });
+  }, ms);
+  return t;
 }
 
 const GUIDE = {
@@ -328,7 +426,7 @@ function clinicCard(c, i){
   const cats = tagsOf(c).slice(0, 3);
   const cur = c.curation || c.oneliner || "";
   const fav = favs.has(c.id);
-  const facts = [langs.length ? `${icon("chat")}<span>${langs.slice(0, 2).join("・")}諮詢</span>` : "", (c.traits && c.traits[0]) ? `${icon("shield")}<span>${esc(c.traits[0])}</span>` : ""].filter(Boolean);
+  const facts = [langs.length ? `${icon("chat")}<span>${langs.slice(0, 2).join("・")}諮詢</span>` : "", (() => { const t = (c.traits || []).find(x => !(langs.length && x.includes("諮詢"))); return t ? `${icon("shield")}<span>${esc(t)}</span>` : ""; })()].filter(Boolean);   /* 2026-11-30 언어와 겹치는 '중국어 상담'은 뺌 */
   return `<article class="cl">
     <div class="cl-img${img ? "" : " none"}">
       <a href="#c-${c.id}" tabindex="-1" aria-hidden="true">${img
@@ -337,16 +435,12 @@ function clinicCard(c, i){
       <button type="button" class="cl-fav" data-fav="${c.id}" aria-pressed="${fav}" aria-label="${fav ? "取消收藏" : "收藏這間診所"}">${HEART}</button>
     </div>
     <div class="cl-bd">
-      <div class="cl-meta"><span class="cl-no">${String(i + 1).padStart(2, "0")}</span><span class="cl-loc">${REGION_EN[c.region] || esc(c.region)} · ${esc(c.area)}</span></div>
+      <div class="cl-meta"><span class="cl-loc">${REGION_EN[c.region] || esc(c.region)} · ${esc(c.area)}</span></div>
       <h2 class="cl-n"><a href="#c-${c.id}">${esc(c.name)}</a>${exTag(c)}</h2>
       ${cur ? `<p class="cl-cur">${esc(cur)}</p>` : ""}
       ${cats.length ? `<div class="cl-tags">${cats.map(x => `<span>${esc(x)}</span>`).join("")}</div>` : ""}
       ${facts.length ? `<div class="cl-facts">${facts.map(f => `<span>${f}</span>`).join("")}</div>` : ""}
-      ${c.selected || k ? `<div class="cl-bdgs">${c.selected ? `<span class="cl-bdg sel">SKINBRIDGE SELECTED</span>` : ""}${k ? `<span class="cl-bdg">EXPERIENCE OPEN</span>` : ""}</div>` : ""}
-      <div class="cl-ft">
-        <div><span class="cl-pt">SKINBRIDGE PARTNER</span>${c.benefit ? `<span class="cl-ben">全療程 <i class="k9">9折</i> 專屬禮遇</span>` : ""}</div>
-        <a class="cl-go" href="#c-${c.id}" aria-label="查看 ${esc(c.name)}"><span aria-hidden="true">→</span></a>
-      </div>
+      ${c.selected || k || c.benefit ? `<div class="cl-bdgs">${c.selected ? `<span class="cl-bdg sel">SKINBRIDGE SELECTED</span>` : ""}${k ? `<span class="cl-bdg exp">體驗團招募中</span>${k.tiers.map(t => `<span class="cl-bdg exp${t.type === "free" ? " free" : ""}">${tierLabel(t)}</span>`).join("")}` : ""}${c.benefit ? `<span class="cl-bdg exp">全療程 9折</span>` : ""}</div>` : ""}
     </div></article>`;
 }
 function lineReco(){
@@ -406,7 +500,7 @@ function sendWant(o){
 /* 검색어·지역 버튼에 맞는 名錄 결과 */
 function dirHits(){
   const q = state.cq.trim(), area = state.dirArea;
-  if (!DIR || (!q && !area)) return [];
+  if (!DIR || (!q && !area && !state.dirTab)) return [];
   const ql = q.toLowerCase(), qr = /[a-z]/i.test(q) && q.replace(/[^a-z0-9]/gi, "").length >= 3 ? dirLoose(q) : "";
   const areaKeys = q ? Object.keys(DIR.areas).filter(k => k.split("・").some(p => p.includes(q) || q.includes(p))) : [];
   return DIR.rows.filter(r => !r[9] && (!area || dirInArea(r, area)) && (!q ||
@@ -476,11 +570,11 @@ function dirRow(r){
 }
 function dirSection(){
   const q = state.cq.trim(), area = state.dirArea;
-  if (!q && !area) return "";
+  if (!q && !area && !state.dirTab) return "";
   if (!DIR) { loadDir(); return `<p class="dir-note" style="padding:16px 0">正在載入其他診所資料…</p>`; }
   const hits = dirHits(), n = state.dirN || 20, rest = hits.length - n;
   return `<section class="dir" aria-label="其他診所">
-    <h2 class="dir-h">其他診所 <small>尚未合作 · <span class="num">${hits.length}</span> 間</small></h2>
+    <h2 class="dir-h">${state.dirTab && !q && !area ? "首爾診所名錄" : "其他診所"} <small>尚未合作 · <span class="num">${hits.length}</span> 間</small></h2>
     ${hits.length ? `<p class="dir-note">以下為公開資料，這些診所尚未與 Skinbridge 合作，暫時無法透過我們預約。按「想去」，想去的人多了，我們會優先邀請這間診所合作。英文與中文名稱為參考譯名，到診時請以韓文名稱為準；營業時間可能變動，出發前請再確認。</p>
       <ul class="drs${wants.size ? "" : " hint"}">${hits.slice(0, n).map(dirRow).join("")}</ul>
       ${rest > 0 ? `<button type="button" class="dir-more" data-dirmore="1">載入更多（還有 <span class="num">${rest}</span> 間）</button>` : ""}` : ""}
@@ -514,23 +608,29 @@ function viewClinics(){
   return `<div class="view disc">
     <div class="cd-hero">
     <div class="cd-top"><a class="cd-back" href="#" aria-label="回到首頁">← <span>Skinbridge</span></a></div>
-    <header class="cd-h"><h1>診所探索</h1><span class="cd-en">CLINIC DISCOVERY</span>
-      <p>合作診所可用中文預約諮詢；首爾其他診所也能搜尋。</p><a class="cd-gl" href="#guide">不知道從哪開始？看療程指南 <span aria-hidden="true">→</span></a></header>
+    <header class="cd-h"><span class="cd-en">CLINIC DISCOVERY</span>
+      <h1 class="cd-big"><span class="num">3,500+</span><span class="cd-big-t">首爾皮膚科・整形外科診所，一次搜尋</span></h1>
+      <p class="cd-src">名稱・位置・地圖｜資料來源：韓國 HIRA 公開資料</p>
+      <p class="cd-pt">其中 <b class="num">${CLINICS.filter(x => !x.example).length}</b> 間合作診所・可中文預約・體驗團享 10% OFF</p><a class="cd-gl" href="#guide">不知道從哪開始？看療程指南 <span aria-hidden="true">→</span></a></header>
     </div>
     <label class="cd-search">${'<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>'}<input id="cq" type="search" placeholder="搜尋診所、地區或療程" value="${esc(state.cq)}" aria-label="搜尋診所、地區或療程"></label>
     ${dirAreas()}
-    <div class="cd-fl" role="group" aria-label="篩選">
+    <div class="cd-fl" role="group" aria-label="篩選"${state.dirTab ? ' style="display:none"' : ""}>
       ${FKEYS.map(([key, label]) => `<button type="button" class="cd-f${f[key] ? " on" : ""}" data-fsheet="${key}" aria-haspopup="dialog">${esc(f[key] || label)} <span aria-hidden="true">⌄</span></button>`).join("")}
       <button type="button" class="cd-f${f.camp ? " on" : ""}" data-fcamp="1" aria-pressed="${f.camp}">體驗團招募中</button>
       ${f.ben || CLINICS.some(c => c.benefit) ? `<button type="button" class="cd-f${f.ben ? " on" : ""}" data-f="ben" data-v="1" aria-pressed="${!!f.ben}">9折禮遇</button>` : ""}
       ${any ? `<button type="button" class="cd-f clear" data-fclear="1">清除</button>` : ""}
     </div>
-    <div class="cd-rh">
+    <div class="cd-tabs" role="tablist" aria-label="診所清單">
+      <button type="button" role="tab" class="cd-tab" data-dirtab="0" aria-selected="${!state.dirTab}">合作診所 <span class="num">${list.length}</span></button>
+      <button type="button" role="tab" class="cd-tab" data-dirtab="1" aria-selected="${state.dirTab}">首爾診所名錄 <span class="num">3,500+</span></button>
+    </div>
+    ${state.dirTab ? "" : `<div class="cd-rh">
       <p>${where ? `${esc(where)} · ` : ""}<span class="num">${list.length}</span> 間合作診所</p>
       <label class="cd-sort"><span class="sr-only">排序</span><select data-fsel="sort"><option value="rec" ${f.sort !== "new" ? "selected" : ""}>推薦順</option><option value="new" ${f.sort === "new" ? "selected" : ""}>最新合作</option></select></label>
     </div>
     ${list.length ? `<div class="cls">${rows.join("")}</div>`
-      : (q || state.dirArea ? `<p class="empty">合作診所中沒有符合的結果。</p>` : `<p class="empty">找不到符合條件的診所。可以減少篩選條件，或直接用 LINE 告訴我們你的需求，我們幫你推薦。</p>${lineReco()}`)}
+      : (q || state.dirArea ? `<p class="empty">合作診所中沒有符合的結果。</p>` : `<p class="empty">找不到符合條件的診所。可以減少篩選條件，或直接用 LINE 告訴我們你的需求，我們幫你推薦。</p>${lineReco()}`)}`}
     ${dirSection()}
     ${filterSheet()}
   </div>`;
@@ -1030,6 +1130,7 @@ function route(){
   document.body.classList.toggle("mhome", !!document.getElementById("mh"));
   document.body.classList.remove("past-hero");
   setupHero();
+  setupHomeCarousel();
 }
 
 /* ===== 가로로 긴 줄: 스크롤바 대신 좌우 화살표 ===== */
@@ -1116,10 +1217,12 @@ document.addEventListener("click", e => {
   if (t.dataset.fsheetx) { const k = state.sheet; state.sheet = ""; route(); const b = document.querySelector(`[data-fsheet="${k}"]`); if (b) b.focus(); return; }
   if (t.dataset.mclose) { mSheet(false); if (t.tagName === "BUTTON") return; }
   if (t.dataset.hscroll) { const el = document.getElementById(t.dataset.hscroll); if (el) el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); return; }
+  if (t.dataset.hq) { e.preventDefault(); state.f = { area:"", concern:"", treat:"", lang:"", trait:"", camp:false, ben:"", sort:state.f.sort }; state.dirArea = ""; state.cq = t.dataset.hq; go("clinics"); return; }
   if (t.dataset.gof) { state.f = { area:"", concern:"", treat:"", lang:"", trait:"", camp:false, ben:"", sort:state.f.sort }; state.cq = ""; state.f[t.dataset.gof] = t.dataset.v; go("clinics"); return; }
   if (t.dataset.f) { const k = t.dataset.f; state.f[k] = state.f[k] === t.dataset.v ? "" : t.dataset.v; route(); return; }
   if (t.dataset.fcamp) { state.f.camp = !state.f.camp; route(); return; }
   if (t.dataset.fclear) { state.f = { area:"", concern:"", treat:"", lang:"", trait:"", camp:false, ben:"", sort:state.f.sort }; state.cq = ""; state.dirArea = ""; route(); return; }
+  if (t.dataset.dirtab) { state.dirTab = t.dataset.dirtab === "1"; state.dirN = 20; if (state.dirTab) loadDir(); route(); return; }
   if (t.dataset.dirarea) { state.dirArea = state.dirArea === t.dataset.dirarea ? "" : t.dataset.dirarea; state.dirN = 20; loadDir(); route(); return; }
   if (t.dataset.gp) { gpToggle(t); return; }
   if (t.dataset.share) {   // 병원별 공유 주소 /tw/c/{id}/ (링크 미리보기용 정적 페이지 → 상세로 이동)
