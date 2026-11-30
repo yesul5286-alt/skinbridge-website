@@ -37,13 +37,23 @@
 
 <div class="bar" id="bar" hidden><div class="bar-in" id="barIn"></div></div>
 
-<script src="/tw/sb-common.js?v=202611301955"></script>
+<script src="/tw/sb-common.js?v=20261130-p0"></script>
 <script>
 function viewApply(){
   const p = state.prefill || { type:"booking", clinic:"selena", item:"" };
   const opts = CLINICS.map(c => `<option value="${c.id}" ${c.id === p.clinic ? "selected" : ""}>${esc(c.name)}（${c.region}）</option>`).join("");
   const min = new Date(Date.now() + 864e5).toISOString().slice(0,10);
   const head = `<a class="back" href="${HOME_URL}">← 回到首頁</a><div class="sh" style="border:0;padding:0"><div><span class="en">APPLY</span><h2>預約諮詢・報名體驗團</h2></div></div>`;
+  if (p.type === "camp") {
+    const k = campOf(p.clinic);
+    if (!k || (p.tier && !k.tiers.some(t => tierKey(t) === p.tier))) {
+      return `<div class="view">${head}<div class="gate">
+        <h3>此體驗方案目前無法申請</h3>
+        <p>請返回診所頁面查看目前開放的方案，不會自動替換成其他優惠。</p>
+        <a class="btn light" href="/tw/#c-${encodeURIComponent(p.clinic)}">返回診所頁面</a>
+      </div></div>`;
+    }
+  }
   if (!me && p.type !== "camp") return viewBookGate(p);
   if (me && p.type !== "camp") return viewBooking(p);
 
@@ -435,6 +445,7 @@ function setupForm(){
   const login = $("#lineLogin");
   if (login) { login.addEventListener("click", lineLogin); return; }
   if (document.getElementById("bk")) { setupBooking(); return; }
+  if (!$("#form")) return;
 
   let type = (state.prefill && state.prefill.type) || "booking";
   const fClinic = $("#fClinic"), fItem = $("#fItem"), fW1 = $("#fWish1"), fW2 = $("#fWish2");
@@ -499,6 +510,9 @@ function setupForm(){
     $("#err").textContent = "";
 
     const c = clinicOf(v("#fClinic")), k = campOf(c.id);
+    if (type === "camp" && (!tierOf(k, v("#fWish1")) || (v("#fWish2") && !tierOf(k, v("#fWish2"))))) {
+      $("#err").textContent = "此體驗方案目前無法申請，請重新選擇。"; return;
+    }
     const label = key => { const t = tierOf(k, key); return t ? tierLabel(t) : ""; };
     const item = type === "camp"
       ? `${k.target}｜第一志願 ${label(v("#fWish1"))}｜第二志願 ${label(v("#fWish2")) || "無"}`
