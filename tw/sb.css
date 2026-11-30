@@ -936,6 +936,9 @@ details.pi[open] .pi-h::after{content:"−"}
 .bk-flow li+li::before{content:"→";margin-right:10px;color:#B99E7E}
 .bk-note{margin:0;font-size:.84rem;line-height:1.75;color:var(--muted)}
 .bk-done{text-align:center}
+.bk-done .rid{margin:4px auto 12px;padding:10px 14px;border-radius:12px;background:#FBF1F2;font-size:.92rem;line-height:1.5;max-width:320px}
+.bk-done .rid b{font-size:1.08rem;letter-spacing:.04em}
+.bk-done .rid small{color:#8A7B7E;font-size:.78rem}
 .bk-done .acts{display:flex;flex-direction:column;gap:10px;margin-top:10px}
 .bk-done .btn{flex:none;min-height:48px}
 .mine{display:flex;flex-direction:column;gap:12px}
