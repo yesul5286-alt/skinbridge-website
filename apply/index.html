@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612020232">
+<link rel="stylesheet" href="/tw/sb.css?v=202612020242">
 </head>
 <body>
 <header class="hd">
@@ -37,7 +37,7 @@
 
 <div class="bar" id="bar" hidden><div class="bar-in" id="barIn"></div></div>
 
-<script src="/tw/sb-common.js?v=202612020232"></script>
+<script src="/tw/sb-common.js?v=202612020242"></script>
 <script>
 function viewApply(){
   const p = state.prefill || { type:"booking", clinic:"", item:"" };
@@ -52,6 +52,15 @@ function viewApply(){
   /* 2026-12-02: 최신 병원 데이터(서버·보관본)가 없으면 이 파일의 옛 데이터로 예약을 받지 않고 '다시 불러오기' 안내 */
   if (typeof DATA_STATE !== "undefined" && !DATA_STATE.ok && p.clinic) return viewNoClinic(p);
   if (!clinicOf(p.clinic)) return viewNoClinic(p);
+  if (p.type === "camp") {
+    const k = campOf(p.clinic);
+    if (!k || (p.tier && !k.tiers.some(t => tierKey(t) === p.tier))) {
+      return `<div class="view bk"><a class="back" href="/tw/#c-${esc(p.clinic)}">← 回到診所頁面</a><div class="gate">
+        <h3>此體驗方案目前無法申請</h3>
+        <p>這個方案已結束或連結已失效。請返回診所頁面查看目前開放的方案，我們不會自動換成其他優惠。</p>
+        <a class="btn light" href="/tw/#c-${esc(p.clinic)}">返回診所頁面</a></div></div>`;
+    }
+  }
   const opts = CLINICS.map(c => `<option value="${c.id}" ${c.id === p.clinic ? "selected" : ""}>${esc(c.name)}（${c.region}）</option>`).join("");
   const min = new Date(Date.now() + 864e5).toISOString().slice(0,10);
   const head = `<a class="back" href="${HOME_URL}">← 回到首頁</a><div class="sh" style="border:0;padding:0"><div><span class="en">APPLY</span><h2>預約諮詢・報名體驗團</h2></div></div>`;
@@ -643,6 +652,7 @@ function setupForm(){
     if (!v("#fName")) miss.push("姓名");
     if (!/^(19|20)\d{2}$/.test(v("#fYear"))) miss.push("出生年（4 位數）");
     if (miss.length) { $("#err").textContent = "請填寫：" + miss.join("、"); return; }
+    if (type === "camp" && (!tierOf(campOf(v("#fClinic")), v("#fWish1")) || (v("#fWish2") && !tierOf(campOf(v("#fClinic")), v("#fWish2"))))) { $("#err").textContent = "此體驗方案目前無法申請，請重新選擇。"; return; }
     if (type === "camp" && v("#fWish2") && v("#fWish2") === v("#fWish1")) { $("#err").textContent = "第二志願請選擇和第一志願不同的方案，或選「不需要」。"; return; }
     if (!$("#fAgree").checked) { $("#err").textContent = "請勾選同意事項後再送出。"; return; }
     $("#err").textContent = "";
