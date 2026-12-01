@@ -24,4 +24,7 @@ jobs:
       - run: node --check admin/clinic-review/app.mjs
       - run: node --check admin/clinic-review/facility-photo-scout.mjs
       - run: node --check admin/clinic-review/run-facility-photo-scout.mjs
-      - run: node --test admin/clinic-review/core.test.mjs admin/clinic-review/pilot100.test.mjs admin/clinic-review/facility-photo-scout.test.mjs
+      - run: node --check admin/clinic-review/research-ops.mjs
+      - run: node --check admin/clinic-review/research-queue.mjs
+      - run: node --test admin/clinic-review/core.test.mjs admin/clinic-review/pilot100.test.mjs admin/clinic-review/facility-photo-scout.test.mjs admin/clinic-review/research-ops.test.mjs
+      - run: node admin/clinic-review/research-queue.mjs
