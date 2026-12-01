@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202611302317">
+<link rel="stylesheet" href="/tw/sb.css?v=202612020001">
 </head>
 <body>
 <header class="hd">
@@ -45,7 +45,7 @@
     <a href="#me" data-nav="me"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>我的</span></a>
 </nav>
 
-<script src="/tw/sb-common.js?v=202611302317"></script>
+<script src="/tw/sb-common.js?v=202612020001"></script>
 <script>
 /* ===== 화면 ===== */
 const HOME = {
@@ -567,7 +567,7 @@ function dirRow(r){
       ${r[16] ? `<span class="dr-bd">皮膚科專科醫師 <span class="num">${r[16]}</span> 位</span>` : ""}
       <span class="dr-act"><a class="dr-map" href="${map}" target="_blank" rel="noopener">地圖 ↗</a><button type="button" class="dr-map dr-copy" data-copy="${esc(addr)}">複製韓文地址</button>${GP_ON ? `<button type="button" class="dr-map dr-copy" data-gp="${id}" aria-expanded="false">Google 資訊 ⌄</button>` : ""}</span></div>
     ${partner ? `<a class="dr-p" href="#c-${esc(partner)}">合作診所 →</a>`
-      : `<button type="button" class="dr-want" data-want="${id}" aria-pressed="${on}">${on ? "✓ 已收到" : "♡ 想去"}</button>`}</li>`;
+      : `<button type="button" class="dr-want" data-want="${id}" aria-pressed="${on}">${on ? "✓ 已登記" : "想預約"}</button>`}</li>`;
 }
 function dirSection(){
   const q = state.cq.trim(), area = state.dirArea;
@@ -576,15 +576,126 @@ function dirSection(){
   const hits = dirHits(), n = state.dirN || 20, rest = hits.length - n;
   return `<section class="dir" aria-label="其他診所">
     <h2 class="dir-h">${state.dirTab && !q && !area ? "首爾診所名錄" : "其他診所"} <small>尚未合作 · <span class="num">${hits.length}</span> 間</small></h2>
-    ${hits.length ? `<p class="dir-note">以下為公開資料，這些診所尚未與 Skinbridge 合作，暫時無法透過我們預約。按「想去」，想去的人多了，我們會優先邀請這間診所合作。英文與中文名稱為參考譯名，到診時請以韓文名稱為準；營業時間可能變動，出發前請再確認。</p>
+    ${hits.length ? `<p class="dir-note">以下為公開資料，這些診所尚未與 Skinbridge 合作。按「想預約」，我們會幫您聯繫診所；若日後開放預約或體驗團，將優先通知您。英文與中文名稱為參考譯名，到診時請以韓文名稱為準；營業時間可能變動，出發前請再確認。</p>
       <ul class="drs${wants.size ? "" : " hint"}">${hits.slice(0, n).map(dirRow).join("")}</ul>
-      ${rest > 0 ? `<button type="button" class="dir-more" data-dirmore="1">載入更多（還有 <span class="num">${rest}</span> 間）</button>` : ""}` : ""}
+      ${rest > 0 ? `<button type="button" class="dir-more" data-dirmore="1">載入更多（還有 <span class="num">${rest}</span> 間）</button>` : ""}
+      ${wishRec(hits.slice(0, n))}` : ""}
     <div class="dir-ask"><p>找不到你想去的診所？告訴我們名稱，我們會去詢問合作。</p>
       <div><input id="dirAsk" maxlength="80" placeholder="診所名稱或 Instagram 帳號" aria-label="想去的診所名稱"><button type="button" data-wantask="1">告訴我們</button></div>
       <p class="dir-done" id="dirDone" hidden>已收到，謝謝！</p></div>
     <p class="dir-src">其他診所資料來源：健康保險審查評價院（HIRA）醫療機構公開資料</p>
   </section>`;
 }
+
+/* ===== 2026-12-01 名錄 '想預約'(C안): 비제휴 병원엔 예약·체험단을 약속하지 않고 '연락해 보고 열리면 먼저 알림'만.
+   아래에는 가까운 제휴 병원(지금 바로 예약 + 10% 體驗團)을 보여 준다. ===== */
+const WISH_TREATS = ["電波・音波", "水光・保濕", "肉毒", "玻尿酸", "雷射・皮秒", "還沒決定"];
+const geoKm = (a, b, c, d) => { const R = 6371, x = (d - b) * Math.PI / 180 * Math.cos((a + c) / 2 * Math.PI / 180), y = (c - a) * Math.PI / 180; return R * Math.hypot(x, y); };
+/* 좌표 근처 제휴 병원(名錄에 연결된 공개 제휴 병원만) */
+function nearPartners(lat, lng, n){
+  if (!DIR || !isFinite(lat) || !isFinite(lng)) return [];
+  const seen = {}, out = [];
+  DIR.rows.filter(r => r[9] && clinicOf(r[9]))
+    .map(r => ({ c: clinicOf(r[9]), km: geoKm(lat, lng, Number(r[7]), Number(r[8])) }))
+    .filter(x => isFinite(x.km)).sort((a, b) => a.km - b.km)
+    .forEach(x => { if (!seen[x.c.id]) { seen[x.c.id] = 1; out.push(x); } });
+  return out.slice(0, n || 3);
+}
+function wishRec(rows, compact){
+  const pts = (rows || []).filter(r => r && !r[9] && isFinite(Number(r[7])) && isFinite(Number(r[8])));
+  if (!pts.length) return "";
+  const lat = pts.reduce((s, r) => s + Number(r[7]), 0) / pts.length, lng = pts.reduce((s, r) => s + Number(r[8]), 0) / pts.length;
+  const all = nearPartners(lat, lng, 3);
+  if (!all.length) return "";
+  let ps = all.filter(x => x.km <= 5);   /* 너무 먼 병원(예: 홍대 → 신사)은 빼고, 5km 안에 없으면 가까운 2곳 */
+  if (!ps.length) ps = all.slice(0, 2);
+  const near = ps[0].km <= 2.5;
+  return `<div class="wrec">
+    <h4>${compact ? "想現在就去？" : "這間診所尚未開放線上預約。想現在就去？"}</h4>
+    <p>以下${near ? "同地區" : "鄰近"}合作診所可立即預約＋10% 體驗團</p>
+    <div class="wrec-l">${ps.map(({ c }) => `<a class="wrec-c" href="#c-${esc(c.id)}" data-wsx="1">
+      <div class="wrec-ph">${c.logo ? `<img src="${esc(c.logo)}" alt="" loading="lazy">` : `<span>${esc(c.name)}</span>`}</div>
+      <div class="wrec-bd"><b>${esc(c.name)}</b><small>${esc(c.area || "")}${c.station ? ` · ${esc((String(c.station).match(/^[^・,，]*?站/) || [String(c.station).split(/[・,，\s]/)[0]])[0])}` : ""}</small>
+        ${campOf(c.id) ? `<span class="wrec-tag">10% 體驗團</span>` : ""}<span class="wrec-go">立即預約 →</span></div></a>`).join("")}</div>
+  </div>`;
+}
+/* 방문 시기 선택지: 이번 달부터 12개월 */
+function wishMonths(){
+  const d = new Date(), out = [];
+  for (let i = 0; i < 12; i++) { const m = new Date(d.getFullYear(), d.getMonth() + i, 1); out.push(`${m.getFullYear()} 年 ${m.getMonth() + 1} 月`); }
+  return out.concat(["還沒決定"]);
+}
+let wish = null;   /* { id, name, ko, row, treats:[], when } */
+function wishClose(){ document.querySelectorAll(".ws").forEach(x => x.remove()); document.body.classList.remove("ws-open"); wish = null; }
+function wishSheet(done){
+  document.querySelectorAll(".ws").forEach(x => x.remove());
+  const w = wish; if (!w) return;
+  const el = document.createElement("div"); el.className = "ws"; el.dataset.wsx = "1";
+  const body = done
+    ? `<div class="ws-done"><div class="ck" aria-hidden="true">✓</div><h3>已收到您的預約意願</h3><p>我們會幫您聯繫診所。<br>若日後開放預約或體驗團，將透過 LINE 優先通知您。</p></div>`
+    : `<div class="ws-msg">我們會幫您聯繫診所。<br><b>若日後開放預約或體驗團，將優先通知您。</b></div>
+      <div class="ws-lbl" id="wsT">想做的療程（可複選）</div>
+      <div class="ws-chips" role="group" aria-labelledby="wsT">${WISH_TREATS.map(t => `<button type="button" data-wst="${esc(t)}" aria-pressed="${w.treats.includes(t)}">${esc(t)}</button>`).join("")}</div>
+      <label class="ws-lbl" for="wsWhen" style="display:block">預計到韓國的時間</label>
+      <select id="wsWhen" class="ws-sel">${wishMonths().map(m => `<option${m === w.when ? " selected" : ""}>${esc(m)}</option>`).join("")}</select>
+      <button type="button" class="ws-go" data-wsgo="1">${viewer ? "送出" : "LINE 登入並送出"}</button>
+      <p class="ws-fine">送出後不代表預約成功。診所是否合作、能否預約，我們會透過 LINE 告訴您。</p>`;
+  el.innerHTML = `<div class="ws-in" role="dialog" aria-modal="true" aria-labelledby="wsH">
+    <div class="ws-top"><div><h3 id="wsH">${done ? "預約意願已送出" : "想透過 Skin Bridge 預約這間"}</h3><div class="ws-ko"><span>${esc(w.name)}</span>${w.ko && w.ko !== w.name ? ` · <span lang="ko">${esc(w.ko)}</span>` : ""}</div></div>
+      <button type="button" class="ws-x" data-wsx="1" aria-label="關閉">✕</button></div>
+    ${body}
+    ${wishRec(w.row ? [w.row] : [], !done)}
+  </div>`;
+  document.body.appendChild(el); document.body.classList.add("ws-open");
+  const f = el.querySelector(done ? ".ws-x" : "[data-wst]"); if (f) f.focus({ preventScroll:true });
+}
+function wishOpen(r){
+  wish = { id:r[0], name:r[11] || r[1], ko:r[1], gu:DIR.gu[r[2]], dong:r[3], row:r, treats:[], when:"還沒決定" };
+  if (!wants.has(r[0])) { wants.add(r[0]); sendWant({ id:r[0], name:r[1], gu:DIR.gu[r[2]], dong:r[3], src:"list" }); }   /* 로그인 전에도 수요 1건은 남김 */
+  document.querySelectorAll(`[data-want="${r[0]}"]`).forEach(b => { b.setAttribute("aria-pressed", "true"); b.textContent = "✓ 已登記"; });
+  document.querySelectorAll(".drs.hint").forEach(x => x.classList.remove("hint"));
+  wishSheet(false);
+  if (onSite()) viewerReady().then(v => { const g = document.querySelector("[data-wsgo]"); if (v && g) g.textContent = "送出"; });
+}
+async function wishSend(btn){
+  const w = wish; if (!w) return;
+  const sel = document.getElementById("wsWhen"); if (sel) w.when = sel.value;
+  if (!onSite()) { wishSheet(true); return; }   /* 미리보기: 화면만 시연 */
+  btn.disabled = true; btn.textContent = "處理中…";
+  const v = await viewerReady();
+  if (!v) {   /* LINE 로그인으로 갔다가 돌아오면 resumeWish 가 이어서 보냄 */
+    try { sessionStorage.setItem("sb-wish", JSON.stringify({ id:w.id, name:w.ko, gu:w.gu, dong:w.dong, treats:w.treats, when:w.when, cur })); } catch (_) {}
+    try { await lineSdk(); await liff.init({ liffId: LIFF_ID }); liff.login({ redirectUri: location.href.split("#")[0] }); }
+    catch (_) { btn.disabled = false; btn.textContent = "LINE 登入暫時無法使用"; }
+    return;
+  }
+  sendWant({ id:w.id, name:w.ko, gu:w.gu, dong:w.dong, src:"wish", treat:w.treats.join("、") || "未選", when:w.when, idToken:v.idToken, lineName:v.name || "" });
+  wishSheet(true);
+}
+/* LINE 로그인에서 돌아왔을 때: 남겨 둔 예약 희망을 보내고 완료 화면 */
+async function resumeWish(){
+  let p = null; try { p = JSON.parse(sessionStorage.getItem("sb-wish") || "null"); } catch (_) {}
+  if (!p) return;
+  try { sessionStorage.removeItem("sb-wish"); } catch (_) {}
+  const v = await viewerReady(); if (!v) return;
+  sendWant({ id:p.id, name:p.name, gu:p.gu, dong:p.dong, src:"wish", treat:(p.treats || []).join("、") || "未選", when:p.when || "", idToken:v.idToken, lineName:v.name || "" });
+  if (!DIR) { loadDir(); await new Promise(ok => { const t = setInterval(() => { if (DIR) { clearInterval(t); ok(); } }, 200); setTimeout(() => { clearInterval(t); ok(); }, 8000); }); }
+  const r = DIR && DIR.rows.find(x => x[0] === p.id);
+  wish = { id:p.id, name:(r && r[11]) || p.name, ko:p.name, row:r || null, treats:p.treats || [], when:p.when };
+  wishSheet(true);
+}
+setTimeout(() => { try { if (sessionStorage.getItem("sb-wish") && onSite()) resumeWish(); } catch (_) {} }, 0);
+document.addEventListener("click", e => {
+  const t = e.target;
+  if (t.closest("[data-wsgo]")) { wishSend(t.closest("[data-wsgo]")); return; }
+  const c = t.closest("[data-wst]");
+  if (c && wish) { const v = c.dataset.wst, on = !wish.treats.includes(v);
+    wish.treats = on ? (v === "還沒決定" ? [v] : wish.treats.filter(x => x !== "還沒決定").concat(v)) : wish.treats.filter(x => x !== v);
+    document.querySelectorAll("[data-wst]").forEach(b => b.setAttribute("aria-pressed", String(wish.treats.includes(b.dataset.wst)))); return; }
+  const x = t.closest("[data-wsx]");
+  if (x && (x.classList.contains("ws") ? t === x : true)) wishClose();
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape" && document.querySelector(".ws")) wishClose(); });
 
 function viewClinics(){
   const f = state.f, q = state.cq.trim().toLowerCase();
@@ -1235,7 +1346,7 @@ document.addEventListener("click", e => {
   }
   if (t.dataset.copy) { const v = t.dataset.copy; const done = () => { t.textContent = "已複製"; setTimeout(() => { t.textContent = "複製韓文地址"; }, 1800); }; try { navigator.clipboard.writeText(v).then(done, done); } catch (_) { done(); } return; }
   if (t.dataset.dirmore) { state.dirN = (state.dirN || 20) + 20; reroute(); return; }
-  if (t.dataset.want) { const r = DIR && DIR.rows.find(x => x[0] === t.dataset.want); if (r && !wants.has(r[0])) { wants.add(r[0]); sendWant({ id:r[0], name:r[1], gu:DIR.gu[r[2]], dong:r[3], src:"list" }); } t.setAttribute("aria-pressed", "true"); t.textContent = "✓ 已收到"; document.querySelectorAll(".drs.hint").forEach(x => x.classList.remove("hint")); wantToast(); return; }
+  if (t.dataset.want) { const r = DIR && DIR.rows.find(x => x[0] === t.dataset.want); if (r) wishOpen(r); return; }
   if (t.dataset.wantask) { const i = $("#dirAsk"), v = i ? i.value.trim() : ""; if (!v) { if (i) i.focus(); return; } sendWant({ id:"typed", name:v, src:"typed" }); i.value = ""; const d = $("#dirDone"); if (d) d.hidden = false; return; }
   if (t.dataset.region) { state.region = t.dataset.region; route(); }
   else if (t.dataset.cat) { state.cat = t.dataset.cat; route(); }
