@@ -32,7 +32,18 @@
     "official_homepage_first": true,
     "external_search_discovery_candidates_only": true,
     "never_invent_missing_fields": true,
-    "do_not_use_search_result_snippets_as_source": true
+    "do_not_use_search_result_snippets_as_source": true,
+    "selection_mode": "weighted_priority_full_census",
+    "priority_planner": "admin/clinic-review/priority-planner.mjs",
+    "priority_quota_per_30": {
+      "dermatology_name": 18,
+      "aesthetic_name_candidate_unverified": 8,
+      "plastic_surgery_name": 4,
+      "other": 0
+    },
+    "fallback": "Exhaust a higher priority tier, then use remaining slots for lower tiers. Ultimately all 3513 unpartnered clinic IDs must be processed.",
+    "priority_integrity": "Build completed ID set from all batch records, select from 3513 nonpartner IDs only, preserve source SHA, do not double count. 'aesthetic name candidate' is not a verified medical category.",
+    "next_row_index_semantics": "Legacy contiguous DB scan checkpoint for audit only; never select next batch using cursor when priority_mode active. Do not set this checkpoint to highest priority-selected row index."
   },
   "batches": [
     {
@@ -61,5 +72,5 @@
       "at": "2026-12-02"
     }
   ],
-  "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance."
+  "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance.\n2026-12-02: Whole-directory objective retained, with website-usefulness priority 18 dermatologist-name + 8 aesthetic-name-candidate (unverified) + 4 plastic-surgery-name per 30-clinic batch. Priority queue is a discovery order, not medical advertising classification or a change to the approved site design."
 }
