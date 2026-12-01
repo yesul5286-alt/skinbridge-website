@@ -35,6 +35,8 @@ jobs:
       - run: node --check admin/clinic-review/homepage-evidence.mjs
       - run: node --check admin/clinic-review/run-homepage-throughput.mjs
       - run: node --test admin/clinic-review/homepage-throughput.test.mjs
+      - run: node --check admin/clinic-review/verify-pending-homepage-candidates.mjs
+      - run: node --test admin/clinic-review/verify-pending-homepage-candidates.test.mjs
       - run: node --check admin/clinic-review/priority-planner.mjs
       - run: node --test admin/clinic-review/priority-planner.test.mjs
       - run: node --test admin/clinic-review/bulk-queue.test.mjs
