@@ -11,7 +11,7 @@ export async function generateQueue({today=new Date().toISOString().slice(0,10),
  const ledger=JSON.parse(await readFile(join(baseDir,"research-ledger-v1.json"),"utf8"));
  const batches=[];
  for(const spec of ledger.batches){
-   if(!/^\d{8}_rows\d{4}-\d{4}$/.test(spec.batch_id))throw new Error("안전하지 않은 배치 ID: "+spec.batch_id);
+   if(!/^\d{8}_(?:rows\d{4}-\d{4}|priority\d{4})$/.test(spec.batch_id))throw new Error("안전하지 않은 배치 ID: "+spec.batch_id);
    const b=JSON.parse(await readFile(join(baseDir,"research-batches",spec.batch_id+".json"),"utf8"));
    batches.push(b);
  }
@@ -27,7 +27,7 @@ export async function generateQueue({today=new Date().toISOString().slice(0,10),
   next_first_pass_row_index:ledger.progress.next_row_index,
   summary:index.stats,
   priorities:{
-   first_pass:"Continue from ledger.next_row_index; skip partner-coded clinics, preserve ID",
+   first_pass:"Use priority-planner.mjs (18 dermatologist-name / 8 aesthetic-name candidate / 4 plastic surgery per 30), remove all previously researched IDs; legacy next_row_index is audit-only",
    retry:"Retry unverified official homepages after >=7 days; verify official source and conflicts",
    enrich:"For verified sites, fill missing official Instagram, hours, services, or photo candidate",
    refresh:"Recheck official site after >=30 days, flag changed hours/treatments/status for approval",
