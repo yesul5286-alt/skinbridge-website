@@ -13,12 +13,12 @@
   "progress": {
     "next_row_index": 70,
     "inspected_rows": 70,
-    "nonpartner_processed": 150,
-    "nonpartner_remaining": 3363,
-    "official_homepage_verified": 63,
+    "nonpartner_processed": 180,
+    "nonpartner_remaining": 3333,
+    "official_homepage_verified": 71,
     "official_instagram_verified": 8,
     "photo_candidate_found": 3,
-    "last_batch": "20261202_priority0005",
+    "last_batch": "20261202_priority0006",
     "completed": false
   },
   "run_policy": {
@@ -45,7 +45,7 @@
     "priority_integrity": "Build completed ID set from all batch records, select from 3513 nonpartner IDs only, preserve source SHA, do not double count. 'aesthetic name candidate' is not a verified medical category.",
     "next_row_index_semantics": "Legacy contiguous DB scan checkpoint for audit only; never select next batch using cursor when priority_mode active. Do not set this checkpoint to highest priority-selected row index.",
     "full_census_queue_path": "admin/clinic-review/full-census-queue-20261202.json",
-    "bulk_queue_scope": 3363,
+    "bulk_queue_scope": 3333,
     "bulk_queue_semantics": "All 3423 targets are queued, none are counted researched until official-source research batch committed and ledger updated.",
     "max_batches_per_automation_run": 4,
     "effective_batch_target": "Up to 120 clinics per run in four independently committed 30-clinic sub-batches IF source verification and tool limits permit; quality before speed.",
@@ -146,7 +146,21 @@
       "photo_candidate_found": 0,
       "source": "30 hospital exact-name/address web searches; 8 sites directly opened and identity checked; 7 candidate URLs remained unverified; 4 records flagged review or price policy issues",
       "at": "2026-12-02"
+    },
+    {
+      "batch_id": "20261202_priority0006",
+      "path": "admin/clinic-review/research-batches/20261202_priority0006.json",
+      "selection_mode": "weighted_priority_full_census",
+      "nonpartner_processed": 30,
+      "website_verified": 8,
+      "website_candidates": 13,
+      "hours_verified": 8,
+      "services_verified": 8,
+      "instagram_verified": 0,
+      "photo_candidate_found": 0,
+      "source": "30 exact-name/address website searches; only 8 readable official clinic pages counted verified; 13 inaccessible or unverified candidates; no photo rights/IG claims",
+      "at": "2026-12-02"
     }
   ],
-  "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance.\n2026-12-02: Whole-directory objective retained, with website-usefulness priority 18 dermatologist-name + 8 aesthetic-name-candidate (unverified) + 4 plastic-surgery-name per 30-clinic batch. Priority queue is a discovery order, not medical advertising classification or a change to the approved site design.\n2026-12-02: User requested all unresearched 3423 clinics at once. Registered full-census queue; this is NOT research completion. Continue bounded, resumable research and verification. Do not inflate progress from queue entries.\n2026-12-02: Added partial batch of six priority targets with official identity evidence; 1 network homepage confirmed, no clinic-specific time/IG/photos validated. 3417 still awaiting first pass.\n2026-12-02: Four new first-pass clinic records saved from direct official sources. One original DB mismatch explicitly flagged. Remaining 3413; not all verified.\n2026-12-02: 20 additional first-pass clinic records committed with 6 direct official website checks, 8 unverified official site candidates (blocked/inaccessible), 14 without direct clinic-site verification. 5 clinic-specific hours/services found; photo rights and IG not verified. Original directory and production untouched.\n2026-12-02: Homepage-first first-pass batch priority0005 committed for 30 unique nonpartner IDs. 8 official clinic websites opened, 7 additional candidate URLs not confirmed, 15 no verified website. Official-page-linked Instagram URLs recorded but profiles inaccessible. Conflicting DB contacts/buildings and overseas visitor pricing flagged. Remaining 3363; operation main not touched."
+  "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance.\n2026-12-02: Whole-directory objective retained, with website-usefulness priority 18 dermatologist-name + 8 aesthetic-name-candidate (unverified) + 4 plastic-surgery-name per 30-clinic batch. Priority queue is a discovery order, not medical advertising classification or a change to the approved site design.\n2026-12-02: User requested all unresearched 3423 clinics at once. Registered full-census queue; this is NOT research completion. Continue bounded, resumable research and verification. Do not inflate progress from queue entries.\n2026-12-02: Added partial batch of six priority targets with official identity evidence; 1 network homepage confirmed, no clinic-specific time/IG/photos validated. 3417 still awaiting first pass.\n2026-12-02: Four new first-pass clinic records saved from direct official sources. One original DB mismatch explicitly flagged. Remaining 3413; not all verified.\n2026-12-02: 20 additional first-pass clinic records committed with 6 direct official website checks, 8 unverified official site candidates (blocked/inaccessible), 14 without direct clinic-site verification. 5 clinic-specific hours/services found; photo rights and IG not verified. Original directory and production untouched.\n2026-12-02: Homepage-first first-pass batch priority0005 committed for 30 unique nonpartner IDs. 8 official clinic websites opened, 7 additional candidate URLs not confirmed, 15 no verified website. Official-page-linked Instagram URLs recorded but profiles inaccessible. Conflicting DB contacts/buildings and overseas visitor pricing flagged. Remaining 3363; operation main not touched.\n2026-12-02: User requested 1000 next clinics. First 30 official-site-first clinic searches committed as priority0006 (8 verified official pages, 13 unverified candidates). No unscreened clinics counted, no photo rights or booking status presumed."
 }
