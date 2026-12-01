@@ -72,3 +72,49 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
 
 .cks{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:6px;font-size:.85rem}
 .cks label{display:flex;align-items:center;gap:4px}
+
+/* 2026-12-02 예약 CS 작업함 */
+.cs-on{grid-template-columns:1fr;max-width:1400px}
+.cs-on>aside{display:none}
+.cs-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+.cs-top h2{margin:0}
+.cs-top #csReload{margin-left:auto}
+.cs-warnbox{background:#FFF4D6;color:#5C4300;border-radius:8px;padding:10px 12px;margin:0 0 10px;font-size:13px}
+.cs-grid{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:16px;align-items:start}
+@media (max-width:900px){.cs-grid{grid-template-columns:1fr}}
+.cs-side{border:1px solid var(--line);border-radius:10px;overflow:hidden;max-height:calc(100vh - 160px);overflow-y:auto;background:var(--bg)}
+.cs-fil{display:flex;flex-wrap:wrap;gap:6px;padding:10px;position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line)}
+.cs-fil button{font:inherit;font-size:12px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px;cursor:pointer;color:var(--ink)}
+.cs-fil button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.cs-item{display:flex;flex-direction:column;gap:3px;width:100%;text-align:left;font:inherit;color:inherit;background:#fff;border:0;border-bottom:1px solid var(--line);padding:10px 12px;cursor:pointer}
+.cs-item:hover{background:#FBF8F9}
+.cs-item.on{box-shadow:inset 3px 0 0 var(--rose);background:var(--rose-soft)}
+.cs-l1{display:flex;gap:6px;align-items:baseline}
+.cs-due{margin-left:auto;font-size:12px;white-space:nowrap}
+.cs-l2{font-size:12px;color:var(--muted)}
+.cs-late,.cs-bad{color:var(--warn);font-weight:700}
+.cs-chip{display:inline-block;font-size:11px;border:1px solid var(--line);border-radius:999px;padding:0 7px;margin-right:4px;background:#fff;color:var(--ink);font-weight:400}
+.cs-chip.st{background:var(--ink);border-color:var(--ink);color:#fff}
+.cs-chip.np{background:#FFF4D6;border-color:#D9B45A;color:#5C4300}
+.cs-chip.bad{border-color:var(--warn);color:var(--warn)}
+.cs-det{min-width:0}
+.cs-head h3{margin:0 0 4px;font-size:18px}
+.cs-steps{list-style:none;display:flex;flex-wrap:wrap;gap:4px;padding:0;margin:10px 0 14px}
+.cs-steps li{font-size:12px;padding:3px 10px;border-radius:6px;background:#EEE6E9;color:var(--muted)}
+.cs-steps li.done{background:#E0D2D7;color:var(--ink)}
+.cs-steps li.cur{background:var(--rose);color:#fff}
+.cs-steps li.end{background:var(--warn)}
+.cs-boxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px;margin-bottom:12px}
+.cs-box{border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:10px;background:#fff;display:flex;flex-direction:column;gap:6px}
+.cs-boxes .cs-box{margin:0}
+.cs-box h4{margin:0;font-size:12px;color:var(--muted);font-weight:600}
+.cs-box.next{border:2px solid var(--rose)}
+.cs-box pre,.cs-tl{white-space:pre-wrap;margin:0;font:inherit;font-size:13px}
+.cs-cust{border-color:#D9B45A;background:#FFFBEF}
+.cs-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:6px}
+.cs-fill{margin-top:4px;align-self:flex-start}
+.cs-moves{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 14px}
+.cs-tl{list-style:none;padding:0;display:flex;flex-direction:column;gap:4px}
+.cs-modal{max-width:560px;width:100%}
+.cs-modal h3{margin:0}
+.cs-bubble{background:#E6F7EC;border:1px solid #9FD8B2;color:#13321D;border-radius:14px 14px 14px 4px;padding:12px 14px;white-space:pre-wrap;font:inherit;margin:0;max-height:50vh;overflow:auto}

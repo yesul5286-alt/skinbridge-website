@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612020102">
+<link rel="stylesheet" href="/tw/sb.css?v=202612020155">
 </head>
 <body>
 <header class="hd">
@@ -37,7 +37,7 @@
 
 <div class="bar" id="bar" hidden><div class="bar-in" id="barIn"></div></div>
 
-<script src="/tw/sb-common.js?v=202612020102"></script>
+<script src="/tw/sb-common.js?v=202612020155"></script>
 <script>
 function viewApply(){
   const p = state.prefill || { type:"booking", clinic:"", item:"" };
@@ -136,8 +136,8 @@ function relogin(){
 document.addEventListener("click", e => { if (e.target.closest("[data-relogin]")) relogin(); });
 
 /* ===== 예약 신청 3단계 ===== */
-const BK_YN = [["沒有","없음"],["有","있음"],["不確定","미확인"]];
-const BK_PERSON = () => ({ name:"", birth:"", past:"", pastT:"", allergy:"", allergyT:"", meds:"", medsT:"", treats:[] });
+/* 2026-12-02 예약 CS: 생년월일·과거 시술·알레르기·복용약(건강정보)은 받지 않는다 — 필요하면 진료 때 병원에 직접 */
+const BK_PERSON = () => ({ name:"", treats:[] });
 let bk = null;
 function bkKey(id){ return "sb-bk-" + id; }
 function bkLoad(p){
@@ -199,20 +199,11 @@ function viewBookGate(p){
     </div></div>`;
 }
 const bkChips = (key, list, sel) => `<div class="bk-chips" role="group">${list.map(x => `<button type="button" data-bkm="${key}" data-v="${esc(x)}" aria-pressed="${sel.includes(x)}">${esc(x)}</button>`).join("")}</div>`;
-const bkYN = (pre, key, label, ph) => { const k = pre + key, v = bkGet(k);
-  return `<div class="bk-f" id="f-${k.replace(/\./g, "-")}"><span class="bk-l">${label} <i>*</i></span>
-    <div class="bk-seg" role="group" aria-label="${label}">${BK_YN.map(([y]) => `<button type="button" data-bks="${k}" data-v="${y}" aria-pressed="${v === y}">${y}</button>`).join("")}</div>
-    ${v === "有" ? `<input data-bki="${k}T" value="${esc(bkGet(k + "T") || "")}" maxlength="60" placeholder="${ph}" aria-label="${label}內容">` : ""}
-    <p class="bk-err" data-err="${k.replace(/\./g, "-")}"></p></div>`; };
 /* 한 사람 정보(본인 pre="" / 동행 pre="comp.0.") */
 function bkPerson(pre, treatList){
   const id = s => (pre + s).replace(/\./g, "-");
   return `<label class="bk-f" id="f-${id("name")}"><span class="bk-l">姓名 <i>*</i><small>請填寫與護照相同的英文姓名</small></span><input data-bki="${pre}name" value="${esc(bkGet(pre + "name") || "")}" maxlength="40" placeholder="例：WANG XIAO MEI"><p class="bk-err" data-err="${id("name")}"></p></label>
-    <label class="bk-f" id="f-${id("birth")}"><span class="bk-l">出生日期 <i>*</i></span><input type="date" data-bki="${pre}birth" value="${esc(bkGet(pre + "birth") || "")}" max="${new Date().toISOString().slice(0, 10)}"><p class="bk-err" data-err="${id("birth")}"></p></label>
-    ${treatList ? `<div class="bk-f" id="f-${id("treats")}"><span class="bk-l">想做的療程<small>可複選</small></span>${bkChips(pre + "treats", treatList, bkGet(pre + "treats") || [])}<p class="bk-err" data-err="${id("treats")}"></p></div>` : ""}
-    ${bkYN(pre, "past", "過往醫美療程", "療程名稱與大約時間，例：Ultherapy 2025 年")}
-    ${bkYN(pre, "allergy", "過敏史", "例：麻醉藥、特定藥物")}
-    ${bkYN(pre, "meds", "目前服用藥物", "藥物名稱")}`;
+    ${treatList ? `<div class="bk-f" id="f-${id("treats")}"><span class="bk-l">想做的療程<small>可複選</small></span>${bkChips(pre + "treats", treatList, bkGet(pre + "treats") || [])}<p class="bk-err" data-err="${id("treats")}"></p></div>` : ""}`;
 }
 function bkTreatList(c){ return [...new Set([...(bk.extra ? [bk.extra] : []), ...(c.treats || []), "還沒決定"])]; }
 function viewBooking(p){
@@ -242,14 +233,12 @@ function viewBooking(p){
       ${bkPerson("", null)}
       ${bk.comp.map((_, i) => `<h2 class="bk-sec">同行者 ${i + 1}</h2>${bkPerson(`comp.${i}.`, bkTreatList(c))}`).join("")}
       <label class="bk-f"><span class="bk-l">其他備註<small>選填</small></span><textarea data-bki="note" maxlength="150" rows="3" placeholder="例：希望同一時段一起看診">${esc(bk.note)}</textarea></label>
-      <div class="bk-info"><p>還沒決定療程也沒關係。<br>實際療程會在到診當天由診所醫師諮詢後決定。</p></div>
+      <div class="bk-info"><p>還沒決定療程也沒關係。<br>實際療程會在到診當天由診所醫師諮詢後決定。<br>過敏、用藥等健康相關資料不需要在這裡填寫，到診時請直接告訴診所醫師。</p></div>
       <div class="bk-cta two"><button type="button" class="btn light" data-bkgo="1">上一步</button><button type="button" class="btn rose" data-bkgo="3">下一步 →</button></div>`;
   } else {
-    const yn = (o, k) => o[k] === "有" ? `有（${esc(o[k + "T"] || "")}）` : esc(o[k]);
     const RI = { "預約診所":"shield", "希望時間":"cal", "預約人數":"list", "改善需求":"tag", "想做的療程":"list", "姓名":"chat", "出生日期":"cal", "過往醫美療程":"list", "過敏史":"shield", "目前服用藥物":"tag", "其他備註":"chat" };
     const row = (l, v) => `<div class="bk-r"><dt>${icon(RI[l] || "list")}<span>${l}</span></dt><dd>${v}</dd></div>`;
-    const person = (o, t) => row("姓名", esc(o.name)) + row("出生日期", esc(o.birth.replace(/-/g, "/"))) + (t ? row("想做的療程", esc(t)) : "")
-      + row("過往醫美療程", yn(o, "past")) + row("過敏史", yn(o, "allergy")) + row("目前服用藥物", yn(o, "meds"));
+    const person = (o, t) => row("姓名", esc(o.name)) + (t ? row("想做的療程", esc(t)) : "");
     body = `<dl class="bk-sum">
         ${row("預約診所", `${esc(c.name)} · ${esc(c.area)}`)}
         ${row("希望時間", `${esc(bk.date.replace(/-/g, "/"))}（${DAYS[(new Date(bk.date + "T00:00:00").getDay() + 6) % 7]}）${esc(bk.time)}`)}
@@ -263,8 +252,9 @@ function viewBooking(p){
       ${bk.note ? `<dl class="bk-sum">${row("其他備註", esc(bk.note))}</dl>` : ""}
       ${c.benefit ? `<div class="bk-ben"><span>SKINBRIDGE PRIVILEGE</span><p>本診所享專屬 <b>9折</b> 禮遇</p><small>${esc(c.benefitScope || "實際適用範圍以診所諮詢為準。")}</small></div>` : ""}
       <p class="bk-note">送出後，Skinbridge 會依你的希望時間向診所確認是否能預約，確認結果會透過 LINE 通知你。<b>在收到確認通知前，預約尚未成立</b>；若時段已滿，我們會用 LINE 和你調整時間。</p>
-      <label class="agree" id="f-agree"><input type="checkbox" data-bkc="agree" ${bk.agree ? "checked" : ""}><span>我同意 Skinbridge 為安排預約，將以上資料（含所有預約者的療程史、過敏史、用藥）提供給本次預約的診所，並以 LINE 與我聯絡。實際療程由醫師諮詢後判斷。</span></label>
+      <label class="agree" id="f-agree"><input type="checkbox" data-bkc="agree" ${bk.agree ? "checked" : ""}><span>（必填）我同意 Skinbridge 為安排預約，將以上資料提供給本次預約的診所，並以 LINE 與我聯絡預約相關事項。實際療程由醫師諮詢後判斷。</span></label>
       <p class="bk-err" data-err="agree"></p>
+      <label class="agree"><input type="checkbox" data-bkc="optin" ${bk.optin ? "checked" : ""}><span>（選填）我願意收到 Skinbridge 的活動與評價邀請。不勾選也不影響預約。</span></label>
       <p class="bk-err" id="bkSendErr" role="alert"></p>
       <div class="bk-cta col"><button type="button" class="btn rose" data-bksend="1">送出預約</button><button type="button" class="btn light" data-bkgo="2">返回修改</button></div>`;
   }
@@ -276,6 +266,7 @@ function viewBookDone(c){
       <h3>已收到預約需求</h3>
       ${bk.id ? `<p class="rid">申請編號 <b>${esc(bk.id)}</b><br><small>詢問時告訴我們這個編號，會更快查到你的預約。</small></p>` : ""}
       <p>Skinbridge 會依你的希望時間向診所確認，<br>確認後透過 LINE 通知你結果。收到確認前，預約尚未成立。</p>
+      <p class="note">這個畫面就是收件確認，我們不會另外傳 LINE 收件通知。進度可以隨時在「我的預約」查看。</p>
       ${me && me.friend ? "" : `<p class="note">請先加入 Skinbridge LINE 好友，才收得到預約通知。</p><a class="btn line" href="${friendUrl()}" target="_blank" rel="noopener">加入 LINE 好友</a>`}
       <div class="acts"><a class="btn rose" href="/apply/?mode=mine">查看我的預約</a><a class="btn light" href="/tw/">回到首頁</a></div>
     </div></div>`;
@@ -285,8 +276,6 @@ function bkCheck(step){
   const person = (o, pre) => {
     const id = s => (pre + s).replace(/\./g, "-");
     if (!o.name.trim()) errs[id("name")] = "請填寫姓名";
-    if (!o.birth) errs[id("birth")] = "請選擇出生日期";
-    ["past", "allergy", "meds"].forEach(k => { if (!o[k]) errs[id(k)] = "請選擇一項"; else if (o[k] === "有" && !String(o[k + "T"] || "").trim()) errs[id(k)] = "請簡單填寫內容"; });
   };
   if (step === 1) {
     if (!bk.concerns.length) errs.concerns = "請至少選一項，不確定可以選「還不確定」";
@@ -308,17 +297,11 @@ function bkCheck(step){
 function bkBlock(){
   const kday = ["일","월","화","수","목","금","토"];
   const d = bk.date ? new Date(bk.date + "T00:00:00") : null;
-  const ko = v => (BK_YN.find(x => x[0] === v) || ["", v])[1];
-  const yn = (o, k) => ko(o[k]) + (o[k] === "有" ? `（${o[k + "T"]}）` : "");
   const when = d ? `${d.getMonth() + 1}/${d.getDate()}(${kday[d.getDay()]}) ${bk.time}` : "";
   const one = (o, t, head) => [
     ...(head ? [head] : []),
     `① 顧客姓名 고객성함: ${o.name.trim()}`,
-    `② 出生日期 생년월일: ${o.birth.replace(/-/g, "/")}`,
-    `③ 希望時間 희망시간(미확정): ${when}`,
-    `④ 過往療程 과거시술이력: ${yn(o, "past")}`,
-    `⑤ 過敏史 알레르기: ${yn(o, "allergy")}`,
-    `⑥ 目前服用藥物 복용중인약: ${yn(o, "meds")}`,
+    `② 希望時間 희망시간(미확정): ${when}`,
     `*관심시술: ${t}`
   ].join("\n");
   const n = bk.comp.length + 1;
@@ -361,7 +344,7 @@ function setupBooking(){
       const n = bk.comp.length + 1;
       const data = { type: c.benefit ? "9折預約" : "預約", clinic: c.name, clinicId: c.id,
         item: bk.treats.join(" / ") + (n > 1 ? `｜共 ${n} 人` : ""),
-        date: bk.date, time: bk.time, name: bk.name.trim() + (n > 1 ? ` 外 ${n - 1} 人` : ""), year: bk.birth.replace(/-/g, "/"), ig: "",
+        date: bk.date, time: bk.time, name: bk.name.trim() + (n > 1 ? ` 外 ${n - 1} 人` : ""), year: "", ig: "", optin: bk.optin ? "1" : "",
         concern: bkBlock(), userId: me.userId, lineName: me.name, idToken: me.idToken || "", skey: bk.sid };
       if (SHEET_URL && me.userId !== "DEMO-USER") {
         try { bk.id = (await submitApplication(data)).id || ""; }
@@ -389,39 +372,127 @@ function setupBooking(){
 }
 
 /* ===== 내 예약 ===== */
-const BK_STATUS = [
-  ["새 신청", "預約申請", 1], ["병원 확인 중", "診所確認中", 2], ["예약 확정", "預約確認", 3], ["방문 완료", "已完成", 4],
-  ["취소", "已取消", 0], ["선정", "體驗團入選", 3], ["미선정", "體驗團未入選", 0]
-];
+/* 2026-12-02 예약 CS: 상태·확정 정보는 서버가 정해 준 것만 보여 주고(상태 이름도 서버가 번체로 줌),
+   고객 버튼(補充資料·選擇時間·改期·取消·想看推薦·關閉通知)은 서버가 허락한 것만 나온다. 결과도 서버가 저장했다고 답해야 표시. */
 function viewMine(){
   const head = `<a class="back" href="/tw/">← 回到首頁</a><header class="bk-h"><h1>我的預約</h1><span class="bk-en">MY BOOKINGS</span></header>`;
   if (!me) return `<div class="view bk">${head}<div class="gate"><h3>用 LINE 登入後查看預約</h3>
       <button class="btn line" type="button" id="lineLogin">用 LINE 登入</button>
       ${IS_SITE ? "" : `<p class="note">示範模式：正式上線後，這個按鈕會開啟 LINE 登入畫面。</p>`}</div></div>`;
   return `<div class="view bk">${head}<div id="mineBox"><p class="note">載入中…</p></div>
-    <p class="note">預約的修改或取消，請直接在 <a class="link" href="${friendUrl()}" target="_blank" rel="noopener">LINE 聊天室</a> 告訴我們。</p></div>`;
+    <p class="note">其他問題也可以直接在 <a class="link" href="${friendUrl()}" target="_blank" rel="noopener">LINE 聊天室</a> 告訴我們。</p></div>`;
+}
+const MI_STEPS = ["已收到需求", "確認中", "預約已確認", "已到診"];
+const MI_ACT = {
+  more:   { b: "補充資料", ask: "請填寫需要補充的內容", ph: "例：希望時段、同行人數" },
+  pick:   { b: "選擇時間" },
+  change: { b: "想改時間", ask: "想改到什麼時候？", ph: "例：12/20 下午或 12/21 都可以" },
+  cancel: { b: "取消預約", ask: "確定要取消這筆預約嗎？（可選填原因）", ph: "選填", danger: true },
+  alt:    { b: "想看推薦", ask: "我們會依你原本的需求，介紹附近的合作診所。原本的申請會保留。" },
+  mute:   { b: "關閉這筆預約的 LINE 通知", ask: "關閉後，這筆預約不會再傳 LINE 通知給你（確認、提醒都不會）。" }
+};
+const MI_DONE = { more:"已收到你補充的資料，我們確認後會再通知你。", pick:"已收到你選的時間，我們向診所確認後會再通知你。確認完成才算預約成功。",
+  change:"已收到你的改期需求，我們會向診所確認新的時間。原本的預約是否保留，以診所回覆為準。", cancel:"已為你取消這筆預約，之後不會再傳這筆預約的通知。",
+  alt:"已收到，我們會整理附近的合作診所再用 LINE 告訴你。", mute:"已關閉這筆預約的 LINE 通知。" };
+let MINE = [];
+function miCard(x){
+  const ok = x.step > 0;
+  const acts = (x.acts || []).filter(a => a !== "mute");
+  return `<article class="mi" data-rid="${esc(x.rid)}">
+    <div class="mi-h"><b>${esc(x.clinic)}</b><span class="mi-st${ok ? "" : " off"}">${esc(x.status)}</span></div>
+    <p>${esc(x.type)}${x.item ? "・" + esc(x.item) : ""}</p>
+    ${x.visit ? `<p class="mi-v"><b>到診時間</b> ${esc(x.visit)}（韓國時間）<br><small>台灣時間 ${esc(x.visitTw)}</small></p>` : `<p class="note">希望日期：${esc(x.date)} ${esc(x.time)}・申請於 ${esc(x.at)}</p>`}
+    ${x.address ? `<p class="mi-v"><b>地址</b> ${esc(x.address)}</p>` : ""}
+    ${x.fee ? `<p class="mi-v"><b>諮詢費／訂金</b> ${esc(x.fee)}</p>` : ""}
+    ${x.prep ? `<p class="mi-v"><b>請準備</b> ${esc(x.prep)}</p>` : ""}
+    ${x.need ? `<div class="mi-need"><b>需要你補充</b><p>${esc(x.need).replace(/\n/g, "<br>")}</p></div>` : ""}
+    ${x.proposals && x.proposals.length ? `<div class="mi-need"><b>診所可以的時間（請選一個）</b>${x.proposals.map(p => `<label class="mi-pick"><input type="radio" name="pk-${esc(x.rid)}" value="${esc(p)}"> ${esc(p)}</label>`).join("")}<label class="mi-pick"><input type="radio" name="pk-${esc(x.rid)}" value="other"> 都不行，我想提其他時間</label></div>` : ""}
+    ${x.nonpartner && x.step && x.step < 3 ? `<p class="note">這間診所目前不是 Skinbridge 合作診所，我們會先確認診所能否合作與預約；確認前不代表預約成功，也沒有合作優惠。</p>` : ""}
+    ${x.rid ? `<p class="note">申請編號 ${esc(x.rid)}</p>` : ""}
+    ${ok ? `<ol class="mi-flow">${MI_STEPS.map((s, i) => `<li class="${i + 1 <= x.step ? "on" : ""}">${s}</li>`).join("")}</ol>` : ""}
+    ${acts.length ? `<div class="mi-acts">${acts.map(a => `<button type="button" class="btn ${a === "more" || a === "pick" || a === "alt" ? "rose" : "light"}" data-mi="${a}">${MI_ACT[a].b}</button>`).join("")}</div>` : ""}
+    ${(x.acts || []).includes("mute") ? `<button type="button" class="mi-mute" data-mi="mute">${MI_ACT.mute.b}</button>` : x.muted ? `<p class="note">這筆預約的 LINE 通知已關閉。</p>` : ""}
+    <div class="mi-form" hidden></div>
+    <p class="mi-msg" role="status"></p>
+  </article>`;
+}
+function drawMine(){
+  const box = $("#mineBox"); if (!box) return;
+  box.innerHTML = MINE.length ? `<div class="mine">${MINE.map(miCard).join("")}</div>` : `<p class="empty">目前沒有預約紀錄。</p><a class="btn rose" href="/tw/#clinics">探索診所</a>`;
+}
+async function miSend(rid, op, text){
+  const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 30000);
+  try {
+    const r = await fetch(SHEET_URL, { method:"POST", signal:ctl.signal, body:new URLSearchParams({ action:"bk", op, rid, text: text || "", idToken: me.idToken || "" }) });
+    if (!r.ok) throw new Error("http");
+    const j = JSON.parse((await r.text()).trim());
+    if (!j || !j.ok) throw new Error((j && j.error) || "not saved");
+    return j;
+  } finally { clearTimeout(timer); }
 }
 async function setupMine(){
   const login = $("#lineLogin");
   if (login) { login.addEventListener("click", lineLogin); return; }
   const box = $("#mineBox"); if (!box) return;
-  if (me.userId === "DEMO-USER") { box.innerHTML = `<p class="empty">（示範畫面）正式網站登入後會顯示你的預約。</p>`; return; }
+  if (me.userId === "DEMO-USER" && !window.MINE_DEMO) { box.innerHTML = `<p class="empty">（示範畫面）正式網站登入後會顯示你的預約。</p>`; return; }
   try {
-    const r = await fetch(SHEET_URL, { method:"POST", body:new URLSearchParams({ action:"mine", idToken: me.idToken || "" }) });
-    const j = await r.json();
-    if (!j.ok) throw new Error(j.error);
-    if (!j.list.length) { box.innerHTML = `<p class="empty">目前沒有預約紀錄。</p><a class="btn rose" href="/tw/#clinics">探索診所</a>`; return; }
-    const steps = ["預約申請", "診所確認中", "預約確認", "已完成"];
-    box.innerHTML = `<div class="mine">${j.list.map(x => {
-      const st = BK_STATUS.find(s => s[0] === x.status) || (x.visit ? ["", "預約確認", 3] : ["", "預約申請", 1]);
-      return `<article class="mi">
-        <div class="mi-h"><b>${esc(x.clinic)}</b><span class="mi-st${st[2] ? "" : " off"}">${st[1]}</span></div>
-        <p>${esc(x.type)}${x.item ? "・" + esc(x.item) : ""}</p>
-        <p class="note">${x.visit ? `確定到診：${esc(x.visit)}` : `希望日期：${esc(x.date)} ${esc(x.time)}`}・申請於 ${esc(x.at)}</p>
-        ${st[2] ? `<ol class="mi-flow">${steps.map((s, i) => `<li class="${i + 1 <= st[2] ? "on" : ""}">${s}</li>`).join("")}</ol>` : ""}
-      </article>`; }).join("")}</div>`;
+    if (window.MINE_DEMO) MINE = window.MINE_DEMO;   /* 로컬 화면 점검용(운영 서버에 보내지 않음) */
+    else {
+      const r = await fetch(SHEET_URL, { method:"POST", body:new URLSearchParams({ action:"mine", idToken: me.idToken || "" }) });
+      const j = await r.json();
+      if (!j.ok) throw new Error(j.error);
+      MINE = j.list;
+    }
+    drawMine();
   } catch (_) {
     box.innerHTML = `<p class="empty">預約紀錄暫時無法載入，請在 <a class="link" href="${friendUrl()}" target="_blank" rel="noopener">LINE 聊天室</a> 查看。</p>`;
+    return;
+  }
+  if (box.dataset.on) return; box.dataset.on = "1";
+  box.addEventListener("click", async e => {
+    const b = e.target.closest("button"); if (!b) return;
+    const card = b.closest("[data-rid]"), rid = card && card.dataset.rid; if (!rid) return;
+    const form = card.querySelector(".mi-form"), msg = card.querySelector(".mi-msg");
+    const ask = (op, A) => {
+      form.dataset.op = op;
+      form.innerHTML = `<p class="bk-l">${esc(A.ask)}</p>${A.ph ? `<textarea maxlength="300" rows="2" placeholder="${esc(A.ph)}"></textarea>` : ""}
+        <div class="mi-acts"><button type="button" class="btn ${A.danger ? "light" : "rose"}" data-go="1">${op === "cancel" ? "確定取消" : op === "mute" ? "確定關閉" : "送出"}</button><button type="button" class="btn light" data-x="1">先不要</button></div>`;
+      form.hidden = false; const t = form.querySelector("textarea"); if (t) t.focus();
+    };
+    if (b.dataset.mi) {
+      const op = b.dataset.mi;
+      msg.textContent = "";
+      if (op === "pick") {
+        const sel = card.querySelector(`input[name="pk-${CSS.escape(rid)}"]:checked`);
+        if (!sel) { msg.textContent = "請先選一個時間。"; return; }
+        if (sel.value !== "other") return miGo(card, rid, "pick", sel.value, b);
+        return ask("pick", { ask: "想改到什麼時候？", ph: MI_ACT.change.ph });
+      }
+      return ask(op, MI_ACT[op]);
+    }
+    if (b.dataset.x) { form.hidden = true; form.innerHTML = ""; return; }
+    if (b.dataset.go) {
+      const op = form.dataset.op, t = form.querySelector("textarea"), text = t ? t.value.trim() : "";
+      if (t && !text && op !== "cancel") { msg.textContent = "請填寫內容。"; t.focus(); return; }
+      return miGo(card, rid, op, op === "pick" ? "其他時間：" + text : text, b);
+    }
+  });
+}
+async function miGo(card, rid, op, text, btn){
+  const msg = card.querySelector(".mi-msg");
+  if (btn.disabled) return;
+  btn.disabled = true; const label = btn.textContent; btn.textContent = "送出中…";
+  try {
+    const j = window.MINE_DEMO ? { item: Object.assign({}, MINE.find(x => x.rid === rid), { acts: [] }) } : await miSend(rid, op, text);
+    const i = MINE.findIndex(x => x.rid === rid); if (i >= 0 && j.item) MINE[i] = j.item;
+    drawMine();
+    const nc = document.querySelector(`[data-rid="${CSS.escape(rid)}"] .mi-msg`); if (nc) nc.textContent = MI_DONE[op];
+  } catch (err) {
+    btn.disabled = false; btn.textContent = label;
+    const m = err && err.message;
+    if (m === "login") msg.innerHTML = RELOGIN_HTML;
+    else if (m === "state") msg.textContent = "這筆預約的狀態已經更新，請重新整理頁面再試一次。";
+    else msg.textContent = "送出失敗，資料還沒有送到 Skinbridge。請確認網路後再按一次；若一直失敗，請直接用 LINE 聯繫我們。";
   }
 }
 

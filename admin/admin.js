@@ -467,6 +467,12 @@ $("#editor").addEventListener("click", async e => {
 });
 function alertBox(text){ confirmBox(text); }
 
+/* 2026-12-02 예약 CS 작업함(cs.js)을 같은 곳에서 불러온다 */
+(function loadCs(){
+  const me = document.currentScript, base = me && me.src ? me.src.replace(/admin\.js(\?.*)?$/, "") : "/admin/";
+  const s = document.createElement("script"); s.src = base + "cs.js?v=" + Date.now(); document.body.appendChild(s);
+})();
+
 boot();
 
 })();

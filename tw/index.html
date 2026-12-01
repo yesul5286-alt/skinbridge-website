@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612020102">
+<link rel="stylesheet" href="/tw/sb.css?v=202612020155">
 </head>
 <body>
 <header class="hd">
@@ -45,7 +45,7 @@
     <a href="#me" data-nav="me"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>我的</span></a>
 </nav>
 
-<script src="/tw/sb-common.js?v=202612020102"></script>
+<script src="/tw/sb-common.js?v=202612020155"></script>
 <script>
 /* ===== 화면 ===== */
 const HOME = {
@@ -650,7 +650,7 @@ function wishSheet(done){
   const w = wish; if (!w) return;
   const el = document.createElement("div"); el.className = "ws"; el.dataset.wsx = "1";
   const body = done
-    ? `<div class="ws-done"><div class="ck" aria-hidden="true">✓</div><h3>已收到您的預約意願</h3><p>我們會幫您聯繫診所。<br>若日後開放預約或體驗團，將透過 LINE 優先通知您。</p></div>`
+    ? `<div class="ws-done"><div class="ck" aria-hidden="true">✓</div><h3>已收到您的預約意願</h3><p>我們會先確認這間診所能否合作與預約，結果會透過 LINE 通知您。<br>送出不代表預約成功。若日後開放預約或體驗團，也會透過 LINE 通知您。</p>${w.rid ? `<p class="ws-fine">申請編號 <b>${esc(w.rid)}</b></p>` : ""}<a class="ws-go" href="/apply/?mode=mine">查看處理進度</a></div>`
     : `<div class="ws-msg">我們會幫您聯繫診所。<br><b>若日後開放預約或體驗團，將優先通知您。</b></div>
       <div class="ws-lbl" id="wsT">想做的療程（可複選）</div>
       <div class="ws-chips" role="group" aria-labelledby="wsT">${WISH_TREATS.map(t => `<button type="button" data-wst="${esc(t)}" aria-pressed="${w.treats.includes(t)}">${esc(t)}</button>`).join("")}</div>
@@ -709,8 +709,9 @@ const LOGIN_AGAIN = "LINE 登入已過期，資料還沒有送出。你選的內
 function dropViewer(){ try { if (window.liff && liff.isLoggedIn()) liff.logout(); } catch (_) {} viewer = null; viewerP = null; }
 async function wishPost(w, v){
   try {
-    await postWant({ id:w.id, name:w.ko, gu:w.gu || "", dong:w.dong || "", src:"wish",
-      treat:w.treats.join("、") || "未選", when:w.when || "", idToken:v.idToken, lineName:v.name || "" });
+    const j = await postWant({ id:w.id, name:w.ko, gu:w.gu || "", dong:w.dong || "", src:"wish",
+      treat:w.treats.join("、") || "未選", when:w.when || "", idToken:v.idToken, lineName:v.name || "", disp:w.name || "" });
+    w.rid = (j && j.id) || "";             /* 2026-12-02 예약 CS: 비제휴 예약 작업 접수번호 */
     wants.add(w.id);                       /* 서버 저장을 확인한 뒤에만 '✓ 已登記' */
     document.querySelectorAll(`[data-want="${w.id}"]`).forEach(b => { b.setAttribute("aria-pressed", "true"); b.textContent = "✓ 已登記"; });
     w.err = ""; wishSheet(true);
