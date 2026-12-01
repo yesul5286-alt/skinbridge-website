@@ -17,6 +17,29 @@
 - 100곳 시범 조사에서는 사진 수집 칸 100개를 생성했고 공식 홈페이지에서 실내 사진 후보 2건을 확인했습니다. **나머지 98곳은 사진 미조사이며, 후보 2건의 이용허락도 아직 확보되지 않았습니다.**
 - 사용자 요청 범위는 **향후 전체 비제휴 병원 수집**에 동일하게 적용합니다. 외부 광고·의료진·환자 사진을 병원 대표 사진으로 임의 대체하지 않습니다.
 
+### 다음 조사부터 시설 사진 후보 자동 탐색
+
+공식 홈페이지 URL과 진료 항목·운영시간을 수집해 \`skinbridge.clinic-research.v1\` JSON으로 저장한 뒤 **같은 조사 회차에서 사진 후보까지 자동 수집**합니다.
+
+\`\`\`sh
+node admin/clinic-review/run-facility-photo-scout.mjs \
+  --input admin/clinic-review/pilot-100-20261202.json \
+  --output ./clinic-research-with-photo-candidates.json \
+  --csv-input admin/clinic-review/pilot-100-20261202.csv \
+  --csv-output ./clinic-research-with-photo-candidates.csv \
+  --limit 100 \
+  --max-pages 3 \
+  --delay-ms 1500
+\`\`\`
+
+- **대상**: \`website_status=official_site_checked\`이고 \`fields.key=website\`가 확인된 병원만. 아직 사이트가 확인되지 않은 병원과 사진 후보가 이미 존재하는 병원은 건너뜁니다.
+- **탐색 순서**: 공식 웹사이트의 메인 HTML → 공식 도메인 내 시설·병원환경·내부·갤러리 페이지(최대 3페이지). 이미지 파일은 내려받지 않고 HTML의 URL·alt 등 메타데이터만 확인합니다. 사람/모델/시술 전후/이벤트 이미지와 로고는 후보에서 제외합니다.
+- **결과**: 병원마다 \`representative_photo\` 1개 객체를 유지합니다. \`candidate_url\`, \`source_page_url\`, \`photo_type\`, \`selection_status\`를 저장하고 \`rights_status=unverified\`로 처리합니다. \`auto_candidate_needs_visual_review\` 상태는 **시설 사진이라고 시각적으로 확정한 상태가 아닙니다**.
+- **접근 제한**: 공식 도메인이 아닌 링크를 열지 않고, \`robots.txt\` 금지·접속 실패·DNS 안전 검사 실패를 우회하지 않습니다. 이 경우 \`robots_blocked\`, \`robots_unavailable\`, \`fetch_failed\`, \`dns_not_public_or_unavailable\`, \`not_found\` 등으로 남깁니다. 자바스크립트에서만 렌더링되는 사진은 탐지하지 못할 수 있습니다.
+- **서버 부하 배려**: 한 병원 최대 3개 HTML 페이지, 페이지 사이 기본 1.5초 이상 간격(\`robots.txt\`의 crawl-delay가 있으면 그 값 우선), 요청당 기본 8초 제한, HTML 최대 2MB입니다. 병원별·사이트별 접근 정책과 이용조건은 별도 확인합니다.
+- **검수와 저작권**: 후보 URL을 발견한 것만으로 상업적 복제/재호스팅/직접 링크 허가가 생기지 않습니다. 실제 이미지 시각 검수와 이용 허가 증빙을 마치기 전에는 관리자 승인 및 홈페이지 게재를 차단합니다. 실물 사진이 불명확하면 \`not_found\`로 남기며 생성/임의 대체하지 않습니다.
+- **쓰기 위치**: \`--output\`과 \`--csv-output\`은 새로운 검수용 파일을 만들어야 합니다. 기존 원본 JSON/CSV와 \`tw/data/dir.json\`은 덮어쓰지 않습니다. GitHub main 병합·배포·실서비스 업로드는 하지 않습니다.
+
 ### 주의
 - **운영 DB·홈페이지·Google Sheet·Apps Script를 자동 수정하지 않습니다.** 승인 JSON도 운영에 직접 적용 가능한 패치가 아닙니다. 실제 반영은 별도 서버측 검증·관리자 승인 및 배포 검토가 필요합니다.
 - 이 페이지는 GitHub Pages에 포함되어 접근할 수 있게 될 경우 URL을 아는 사람이 열 수 있습니다. 현재는 별도 계정 로그인/권한 부여를 구현하지 않았으므로 **환자 개인정보·계약서·미공개 사진/가격**을 입력하지 마세요. 파일 입력은 브라우저 메모리에서만 처리하고 서버에 전송하지 않습니다.
