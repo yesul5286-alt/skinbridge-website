@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612020326">
+<link rel="stylesheet" href="/tw/sb.css?v=202612020338">
 </head>
 <body>
 <header class="hd">
@@ -37,7 +37,7 @@
 
 <div class="bar" id="bar" hidden><div class="bar-in" id="barIn"></div></div>
 
-<script src="/tw/sb-common.js?v=202612020326"></script>
+<script src="/tw/sb-common.js?v=202612020338"></script>
 <script>
 function viewApply(){
   const p = state.prefill || { type:"booking", clinic:"", item:"" };
@@ -428,6 +428,7 @@ function viewMine(){
 }
 const MI_STEPS = ["已收到需求", "確認中", "預約已確認", "已到診"];
 const MI_ACT = {
+  attend: { b: "會到診", ask: "確定會準時到診嗎？若會遲到或需要改期，請直接在 LINE 告訴我們。" },   /* 2026-12-02 참석 확인(서버 v>=2일 때만 acts 맨 앞에) */
   more:   { b: "補充資料", ask: "請填寫需要補充的內容", ph: "例：希望時段、同行人數" },
   pick:   { b: "選擇時間" },
   change: { b: "想改時間", ask: "想改到什麼時候？", ph: "例：12/20 下午或 12/21 都可以" },
@@ -437,7 +438,8 @@ const MI_ACT = {
 };
 const MI_DONE = { more:"已收到你補充的資料，我們確認後會再通知你。", pick:"已收到你選的時間，我們向診所確認後會再通知你。確認完成才算預約成功。",
   change:"已收到你的改期需求，我們會向診所確認新的時間。原本的預約是否保留，以診所回覆為準。", cancel:"已為你取消這筆預約，之後不會再傳這筆預約的通知。",
-  alt:"已收到，我們會整理附近的合作診所再用 LINE 告訴你。", mute:"已關閉這筆預約的 LINE 通知。" };
+  alt:"已收到，我們會整理附近的合作診所再用 LINE 告訴你。", mute:"已關閉這筆預約的 LINE 通知。",
+  attend:"謝謝！我們已收到您的到診確認。" };
 let MINE = [];
 function miCard(x){
   const ok = x.step > 0;
@@ -446,6 +448,7 @@ function miCard(x){
     <div class="mi-h"><b>${esc(x.clinic)}</b><span class="mi-st${ok ? "" : " off"}">${esc(x.status)}</span></div>
     <p>${esc(x.type)}${x.item ? "・" + esc(x.item) : ""}</p>
     ${x.visit ? `<p class="mi-v"><b>到診時間</b> ${esc(x.visit)}（韓國時間）<br><small>台灣時間 ${esc(x.visitTw)}</small></p>` : `<p class="note">希望日期：${esc(x.date)} ${esc(x.time)}・申請於 ${esc(x.at)}</p>`}
+    ${x.attended ? `<p class="mi-v"><b>已確認會到診 ✓</b></p>` : ""}
     ${x.address ? `<p class="mi-v"><b>地址</b> ${esc(x.address)}</p>` : ""}
     ${x.fee ? `<p class="mi-v"><b>諮詢費／訂金</b> ${esc(x.fee)}</p>` : ""}
     ${x.prep ? `<p class="mi-v"><b>請準備</b> ${esc(x.prep)}</p>` : ""}
@@ -454,7 +457,7 @@ function miCard(x){
     ${x.nonpartner && x.step && x.step < 3 ? `<p class="note">這間診所目前不是 Skinbridge 合作診所，我們會先確認診所能否合作與預約；確認前不代表預約成功，也沒有合作優惠。</p>` : ""}
     ${x.rid ? `<p class="note">申請編號 ${esc(x.rid)}</p>` : ""}
     ${ok ? `<ol class="mi-flow">${MI_STEPS.map((s, i) => `<li class="${i + 1 <= x.step ? "on" : ""}">${s}</li>`).join("")}</ol>` : ""}
-    ${acts.length ? `<div class="mi-acts">${acts.map(a => `<button type="button" class="btn ${a === "more" || a === "pick" || a === "alt" ? "rose" : "light"}" data-mi="${a}">${MI_ACT[a].b}</button>`).join("")}</div>` : ""}
+    ${acts.length ? `<div class="mi-acts">${acts.map(a => `<button type="button" class="btn ${a === "attend" || a === "more" || a === "pick" || a === "alt" ? "rose" : "light"}" data-mi="${a}">${MI_ACT[a].b}</button>`).join("")}</div>` : ""}
     ${(x.acts || []).includes("mute") ? `<button type="button" class="mi-mute" data-mi="mute">${MI_ACT.mute.b}</button>` : x.muted ? `<p class="note">這筆預約的 LINE 通知已關閉。</p>` : ""}
     <div class="mi-form" hidden></div>
     <p class="mi-msg" role="status"></p>
@@ -467,7 +470,7 @@ function drawMine(){
 async function miSend(rid, op, text){
   const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 30000);
   try {
-    const r = await fetch(SHEET_URL, { method:"POST", signal:ctl.signal, body:new URLSearchParams({ action:"bk", op, rid, text: text || "", idToken: me.idToken || "" }) });
+    const r = await fetch(SHEET_URL, { method:"POST", signal:ctl.signal, body:new URLSearchParams({ action:"bk", v:"2", op, rid, text: text || "", idToken: me.idToken || "" }) });
     if (!r.ok) throw new Error("http");
     const j = JSON.parse((await r.text()).trim());
     if (!j || !j.ok) throw new Error((j && j.error) || "not saved");
@@ -482,7 +485,7 @@ async function setupMine(){
   try {
     if (window.MINE_DEMO) MINE = window.MINE_DEMO;   /* 로컬 화면 점검용(운영 서버에 보내지 않음) */
     else {
-      const r = await fetch(SHEET_URL, { method:"POST", body:new URLSearchParams({ action:"mine", idToken: me.idToken || "" }) });
+      const r = await fetch(SHEET_URL, { method:"POST", body:new URLSearchParams({ action:"mine", v:"2", idToken: me.idToken || "" })   /* v2: 서버가 '會到診' 버튼(attend)을 줄 수 있음 */ });
       const j = await r.json();
       if (!j.ok) throw new Error(j.error);
       MINE = j.list;
@@ -500,7 +503,7 @@ async function setupMine(){
     const ask = (op, A) => {
       form.dataset.op = op;
       form.innerHTML = `<p class="bk-l">${esc(A.ask)}</p>${A.ph ? `<textarea maxlength="300" rows="2" placeholder="${esc(A.ph)}"></textarea>` : ""}
-        <div class="mi-acts"><button type="button" class="btn ${A.danger ? "light" : "rose"}" data-go="1">${op === "cancel" ? "確定取消" : op === "mute" ? "確定關閉" : "送出"}</button><button type="button" class="btn light" data-x="1">先不要</button></div>`;
+        <div class="mi-acts"><button type="button" class="btn ${A.danger ? "light" : "rose"}" data-go="1">${op === "cancel" ? "確定取消" : op === "mute" ? "確定關閉" : op === "attend" ? "確定會到診" : "送出"}</button><button type="button" class="btn light" data-x="1">先不要</button></div>`;
       form.hidden = false; const t = form.querySelector("textarea"); if (t) t.focus();
     };
     if (b.dataset.mi) {
