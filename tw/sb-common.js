@@ -182,6 +182,17 @@ let DATA_CACHED = false;
 const bg = (c, i) => { const u = c.photos && c.photos[i || 0]; return u ? ` style="background-image:url('${String(u).replace(/['"()\\]/g, "")}')"` : ""; };
 const openCamps = () => CAMPS.filter(k => daysLeft(k.end) >= 0);
 const campOf = id => openCamps().find(k => k.clinic === id);
+/* 2026-12-02 체험단 카드 문구(A1 시안 선택): 시트 campHook·campSub 칸이 있으면 그것, 없으면 아래 기본값, 그것도 없으면 특색 시술 첫 줄·특징 첫 줄.
+   문구는 시트의 특징·요약 칸에서 뽑음(최상급 표현 빼기). 숫자 주장은 병원 상세에 '院方統計' 표시가 있음. */
+const CAMP_HOOK = { selena:["Potenza Key Doctor 院長","弘大站 1 分鐘・365 天看診"], drtunes:["清潭獨棟・全預約制","分層拉提・慢齡理念"],
+  ajour:["線雕 7,000+ 例","江南站地下直達・平日至 21:00"], t1:["Thermage 指導委員院長","設備 20 多種・可辦退稅"],
+  violacell:["到院 1:1 AI 膚況分析","可當天施術・正品用量證明"], dasibom:["正直・正品・正量","新村站直連・與韓國人同價"],
+  arden:["院長 100% 親自操作","VIP 獨立診療室・可中文翻譯"], sinsang:["皮膚＋整形 兩層一次看","週五夜診至 21:00"],
+  dadosan:["5 層獨棟・一人一間診室","3 科專科醫師團隊"], oganacell:["皮膚科專科醫師 8 位","1:1 客製皮膚矯正"] };
+const campHook = c => c.campHook || (CAMP_HOOK[c.id] || [])[0] || (c.programs && c.programs[0] && c.programs[0].title) || "全療程 10% OFF";
+const campSub = c => c.campSub || (CAMP_HOOK[c.id] || [])[1] || (c.features && c.features[0] && (c.features[0].label || c.features[0])) || "";
+/* 마감 표시: 7일 이내일 때만 'M/D 截止'(매달 반복되는 D-day는 진짜 마감처럼 안 보여서 뺌) */
+const campDue = k => { const d = daysLeft(k.end); if (d > 7) return ""; const m = String(k.end).match(/\d{4}-(\d{2})-(\d{2})/); return d === 0 ? "今天截止" : m ? `${+m[1]}/${+m[2]} 截止` : "D-" + d; };
 
 const state = { sheet:"", region:"全部", cat:"全部", q:"", cq:"", dirArea:"", dirTab:false, dirN:20, tab:"price", prefill:null, f:{ area:"", concern:"", treat:"", lang:"", trait:"", camp:false, ben:"", sort:"rec" } };
 
@@ -194,10 +205,11 @@ function campCard(k){
     ${c.photos && c.photos.length
       ? `<div class="cimg" style="--bg:url('${esc(c.photos[0]).replace(/'/g, "")}')"><img src="${esc(c.photos[0])}" alt="${esc(c.name)}" loading="lazy"></div>`
       : `<div class="cimg ph ${k.tone}"></div>`}
-    <div class="cchips"><span class="dd2 ${d <= 2 ? "hot" : ""}">${ddLabel(k)}</span>${k.tiers.map(t => `<span class="best">${tierLabel(t)}</span>`).join("")}</div>
+    <div class="cchips">${campDue(k) ? `<span class="dd2 hot">${campDue(k)}</span>` : ""}${k.tiers.map(t => `<span class="best">${tierLabel(t)}</span>`).join("")}</div>
     <span class="loc">${c.region} · ${esc(c.area)}</span>
-    <div class="t">${esc(k.target)}${k.example ? '<span class="ex">範例</span>' : ""}</div>
-    <div class="m">${esc(c.name)} · ${k.tiers.length > 1 ? `${k.tiers.length} 種方案 · ` : ""}${k.quota ? `共 <span class="num">${k.quota}</span> 名` : "名額不限"}${inf ? `（網紅 ${inf}）` : ""}</div>
+    <div class="t">${esc(campHook(c))}${k.example ? '<span class="ex">範例</span>' : ""}</div>
+    ${campSub(c) ? `<div class="s">${esc(campSub(c))}</div>` : ""}
+    <div class="m">${esc(c.name)}${k.quota ? ` · 共 <span class="num">${k.quota}</span> 名` : ""}${inf ? `（網紅 ${inf}）` : ""}</div>
   </a>`;
 }
 function clinicCard(c){

@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612020414">
+<link rel="stylesheet" href="/tw/sb.css?v=202612020446">
 </head>
 <body>
 <header class="hd">
@@ -48,7 +48,7 @@
     <a href="#me" data-nav="me"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>我的</span></a>
 </nav>
 
-<script src="/tw/sb-common.js?v=202612020414"></script>
+<script src="/tw/sb-common.js?v=202612020446"></script>
 <script>
 /* ===== 화면 ===== */
 const HOME = {
@@ -405,7 +405,7 @@ function viewCamps(){
     ${pgHead("體驗團", "EXPERIENCE", "合作診所的體驗團招募中。選擇方案報名，診所審核後以 LINE 通知結果。", "hero-2")}
     ${regs.length > 1 ? chips(regs, reg, "region") : ""}
     ${cats.length > 1 ? chips(cats, cat, "cat") : ""}
-    <p class="cd-rh" style="margin:0"><span>招募中 <span class="num">${list.length}</span> 個體驗團</span></p>
+    <p class="cd-rh" style="margin:0"><span><span class="num">${new Date().getMonth() + 1}</span> 月招募中・全療程 10% OFF・名額不限・每月更新（<span class="num">${list.length}</span> 間）</span></p>
     ${list.length ? `<div class="grid">${list.map(campCard).join("")}</div>` : `<p class="empty">目前沒有招募中的體驗團，可以先看看合作診所，或用 LINE 告訴我們你的需求。</p>${lineReco()}`}
   </div>`;
 }
