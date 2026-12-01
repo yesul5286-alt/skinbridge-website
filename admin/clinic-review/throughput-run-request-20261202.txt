@@ -1,0 +1,6 @@
+Skinbridge homepage throughput pilot
+requested_at: 2026-12-02
+scope: admin/clinic-review/research-cohort-1000-20261202.json
+mode: OSM one bounded discovery query, <=120 bounded direct official site checks
+approval: research-only, no operational main or production DB changes
+outcome: write report only; never count source candidates as completed clinic verification
