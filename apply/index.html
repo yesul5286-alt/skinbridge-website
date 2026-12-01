@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612020155">
+<link rel="stylesheet" href="/tw/sb.css?v=202612020219">
 </head>
 <body>
 <header class="hd">
@@ -37,7 +37,7 @@
 
 <div class="bar" id="bar" hidden><div class="bar-in" id="barIn"></div></div>
 
-<script src="/tw/sb-common.js?v=202612020155"></script>
+<script src="/tw/sb-common.js?v=202612020219"></script>
 <script>
 function viewApply(){
   const p = state.prefill || { type:"booking", clinic:"", item:"" };
@@ -45,8 +45,7 @@ function viewApply(){
   const opts = CLINICS.map(c => `<option value="${c.id}" ${c.id === p.clinic ? "selected" : ""}>${esc(c.name)}（${c.region}）</option>`).join("");
   const min = new Date(Date.now() + 864e5).toISOString().slice(0,10);
   const head = `<a class="back" href="${HOME_URL}">← 回到首頁</a><div class="sh" style="border:0;padding:0"><div><span class="en">APPLY</span><h2>預約諮詢・報名體驗團</h2></div></div>`;
-  if (!me && p.type !== "camp") return viewBookGate(p);
-  if (me && p.type !== "camp") return viewBooking(p);
+  if (p.type !== "camp") return viewBooking(p);   /* 2026-12-02 v3: 로그인 전에도 양식을 먼저 보여 줌(LINE 로그인은 보낼 때) */
 
   if (!me) {
     return `<div class="view">${head}
@@ -135,38 +134,34 @@ function relogin(){
 }
 document.addEventListener("click", e => { if (e.target.closest("[data-relogin]")) relogin(); });
 
-/* ===== 예약 신청 3단계 ===== */
-/* 2026-12-02 예약 CS: 생년월일·과거 시술·알레르기·복용약(건강정보)은 받지 않는다 — 필요하면 진료 때 병원에 직접 */
-const BK_PERSON = () => ({ name:"", treats:[] });
+/* ===== 예약 요청 한 화면 (2026-12-02 시안 v3 승인) =====
+ * - 필수: 희망 날짜(최대 3) · 희망 시각(30분 단위 하나 또는 '時間都可以') · 동의
+ * - 선택: 인원(상한 없음) · 관심 시술/기타 요청 자유 입력(대표 시술 4개 바로 넣기)
+ * - LINE 로그인은 맨 끝: 로그인 안 했으면 입력을 보관(sessionStorage)하고 로그인 → 돌아오면 자동으로 이어서 보냄
+ * - 서버가 저장했다고 답할 때만 완료(submitApplication), 실패·로그인 만료면 입력 유지
+ * - 생년월일·병력·여권 영문명·동행자 정보는 받지 않음(예약 CS 결정) */
+const BK_ANY = "時間都可以";
+const BK_MAX_DATES = 3;
 let bk = null;
-function bkKey(id){ return "sb-bk-" + id; }
+function bkKey(id){ return "sb-bk2-" + id; }     /* 예전 3단계 화면의 저장값(sb-bk-)과 섞이지 않게 새 키 */
 function bkLoad(p){
   const c = clinicOf(p.clinic);   /* viewApply 가 없는 병원은 미리 막음 — 다른 병원으로 대체하지 않음 */
   let s = null; try { s = JSON.parse(sessionStorage.getItem(bkKey(c.id))); } catch (_) {}
-  const base = Object.assign(BK_PERSON(), { clinic:c.id, step:1, concerns:[], treats:p.item ? [p.item] : [], extra:p.item || "",
-    date:"", time:"", people:"1", comp:[], note:"", agree:false, done:false });
-  bk = Object.assign(base, s || {});
-  if (!Array.isArray(bk.comp)) bk.comp = [];
-  if (p.item) bk.extra = bk.extra || p.item;
-  if (!bk.name && me && me.name) bk.name = me.name;
+  bk = Object.assign({ clinic:c.id, dates:[], time:"", people:1, note:p.item || "", agree:false, optin:false, done:false, pending:false }, s || {});
+  if (!Array.isArray(bk.dates)) bk.dates = [];
+  bk.people = Math.max(1, parseInt(bk.people, 10) || 1);
   return c;
 }
 function bkSave(){ try { sessionStorage.setItem(bkKey(bk.clinic), JSON.stringify(bk)); } catch (_) {} }
-/* 경로("comp.0.name") 로 값 읽기/쓰기 */
-function bkGet(path){ return path.split(".").reduce((o, k) => o == null ? o : o[k], bk); }
-function bkSet(path, v){ const ks = path.split("."), last = ks.pop(); ks.reduce((o, k) => o[k], bk)[last] = v; }
-/* 진료 시간 안에서 30분 단위 (점심시간·마감 1시간 전 이후 제외).
-   2026-12-02: 진료시간 데이터가 없으면 시간을 지어내지 않고(예전엔 10:00-19:00 가정) 시간대(上午/下午/傍晚/都可以)만 고르게 한다.
-   어느 경우든 고객이 고른 시간은 '희망 시간'이지 확정된 빈자리가 아니다. */
-const BK_PERIODS = ["上午（10–13 點）", "下午（13–17 點）", "傍晚（17 點後）", "時間都可以"];
-function bkSlots(c, date){
-  if (!date) return { slots: [], closed: false };
-  if (!c.hours) return { slots: BK_PERIODS, closed: false, periods: true };
-  const d = new Date(date + "T00:00:00"), idx = (d.getDay() + 6) % 7;
+const bkDay = d => DAYS[(new Date(d + "T00:00:00").getDay() + 6) % 7];
+const bkMD = d => { const x = new Date(d + "T00:00:00"); return (x.getMonth() + 1) + "/" + x.getDate(); };
+/* 하루 진료 시간 안 30분 단위(점심·마감 1시간 전 이후 제외). 진료시간 데이터가 없으면 null(지어내지 않음), 휴진이면 [] */
+function bkDaySlots(c, idx){
+  if (!c.hours) return null;
   const h = c.hours[idx];
-  if (!h) return { slots: [], closed: true };
+  if (!h) return [];
   const m = String(h).match(/(\d{1,2}):(\d{2})\s*[-~]\s*(\d{1,2}):(\d{2})/);
-  if (!m) return { slots: BK_PERIODS, closed: false, periods: true };
+  if (!m) return null;
   const toMin = (a, b) => (+a) * 60 + (+b);
   const open = toMin(m[1], m[2]), close = toMin(m[3], m[4]);
   const lm = String(c.lunch || "").match(/(\d{1,2}):(\d{2})\s*[-~]\s*(\d{1,2}):(\d{2})/);
@@ -176,199 +171,171 @@ function bkSlots(c, date){
     if (lm && t >= l0 && t < l1) continue;
     out.push(String(Math.floor(t / 60)).padStart(2, "0") + ":" + String(t % 60).padStart(2, "0"));
   }
-  return out.length ? { slots: out, closed: false } : { slots: BK_PERIODS, closed: false, periods: true };
+  return out;
 }
-function bkHead(c, step){
+const bkClosed = (c, d) => { const s = bkDaySlots(c, (new Date(d + "T00:00:00").getDay() + 6) % 7); return Array.isArray(s) && !s.length; };
+/* 시각 목록: 날짜를 골랐으면 고른 날 모두에 가능한 시각(같은 시각을 모든 날짜에 쓰므로 교집합),
+   안 골랐으면 진료하는 요일 전체의 합집합. 진료시간 데이터가 없으면 null → '時間都可以'만 + 요청 칸 안내 */
+function bkSlots(c){
+  const per = (bk.dates.length ? bk.dates.map(d => (new Date(d + "T00:00:00").getDay() + 6) % 7) : [0, 1, 2, 3, 4, 5, 6])
+    .map(i => bkDaySlots(c, i)).filter(s => s && s.length);
+  if (!per.length) return bk.dates.length && c.hours ? [] : null;
+  const union = [...new Set(per.flat())].sort();
+  if (!bk.dates.length) return union;
+  const both = union.filter(t => per.every(s => s.includes(t)));
+  return both.length ? both : union;
+}
+function bkHead(c){
   const img = (c.photos && c.photos[0]) || (c.interior && c.interior[0]) || "";
-  const title = c.benefit ? "9折預約" : "預約診所";
-  const steps = ["需求與療程", "預約資料", "確認送出"];
   return `<a class="back" href="/tw/#c-${c.id}">← 回到診所頁面</a>
-    <header class="bk-h"><h1>${step === 2 ? "預約資料" : step === 3 ? "確認送出" : title}</h1>
-      <span class="bk-en">${c.benefit ? "SKINBRIDGE PRIVILEGE · 專屬 9折禮遇" : "SKINBRIDGE BOOKING"}</span></header>
-    ${step ? `<ol class="bk-steps" aria-label="步驟 ${step} / 3">${steps.map((s, i) => `<li class="${i + 1 === step ? "on" : i + 1 < step ? "ok" : ""}"${i + 1 === step ? ' aria-current="step"' : ""}><span>${i + 1 < step ? "✓" : i + 1}</span><b>${s}</b></li>`).join("")}</ol>` : ""}
+    <header class="bk-h"><h1>預約需求</h1><span class="bk-en">SKINBRIDGE BOOKING REQUEST</span></header>
     <div class="bk-cl">${img ? `<img src="${esc(img)}" alt="">` : ""}<div><b>${esc(c.name)}</b><span>${esc(c.area)} · ${esc(c.region)}</span>${c.benefit ? `<em>SKINBRIDGE PRIVILEGE · 專屬 9折禮遇</em>` : ""}</div></div>`;
 }
-function viewBookGate(p){
-  const c = clinicOf(p.clinic);
-  return `<div class="view bk">${bkHead(c, 0)}
-    <div class="gate">
-      <h3>用 LINE 登入後即可預約</h3>
-      <p>不需要另外註冊。登入時會一併加入 Skinbridge LINE 好友，預約確認與到診提醒都會用 LINE 以中文通知你。</p>
-      <button class="btn line" type="button" id="lineLogin">用 LINE 登入</button>
-      ${IS_SITE ? "" : `<p class="note">示範模式：正式上線後，這個按鈕會開啟 LINE 登入畫面。</p>`}
-    </div></div>`;
-}
-const bkChips = (key, list, sel) => `<div class="bk-chips" role="group">${list.map(x => `<button type="button" data-bkm="${key}" data-v="${esc(x)}" aria-pressed="${sel.includes(x)}">${esc(x)}</button>`).join("")}</div>`;
-/* 한 사람 정보(본인 pre="" / 동행 pre="comp.0.") */
-function bkPerson(pre, treatList){
-  const id = s => (pre + s).replace(/\./g, "-");
-  return `<label class="bk-f" id="f-${id("name")}"><span class="bk-l">姓名 <i>*</i><small>請填寫與護照相同的英文姓名</small></span><input data-bki="${pre}name" value="${esc(bkGet(pre + "name") || "")}" maxlength="40" placeholder="例：WANG XIAO MEI"><p class="bk-err" data-err="${id("name")}"></p></label>
-    ${treatList ? `<div class="bk-f" id="f-${id("treats")}"><span class="bk-l">想做的療程<small>可複選</small></span>${bkChips(pre + "treats", treatList, bkGet(pre + "treats") || [])}<p class="bk-err" data-err="${id("treats")}"></p></div>` : ""}`;
-}
-function bkTreatList(c){ return [...new Set([...(bk.extra ? [bk.extra] : []), ...(c.treats || []), "還沒決定"])]; }
+const LINE_ICO = `<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 3C6.5 3 2 6.6 2 11c0 3.9 3.5 7.2 8.3 7.9.3.1.8.2.9.5.1.3.1.7 0 1l-.1.9c0 .3-.2 1 .9.5s5.9-3.5 8-6C21.4 14.2 22 12.7 22 11c0-4.4-4.5-8-10-8z"/></svg>`;
 function viewBooking(p){
   const c = bk && bk.clinic === p.clinic ? clinicOf(bk.clinic) : bkLoad(p);
   if (bk.done) return viewBookDone(c);
   const min = new Date(Date.now() + 864e5).toISOString().slice(0, 10);
-  let body = "";
-  if (bk.step === 1) {
-    body = `<div class="bk-f" id="f-concerns"><span class="bk-l">你想改善什麼？<small>可複選</small></span>${bkChips("concerns", [...CONCERNS, "還不確定"], bk.concerns)}<p class="bk-err" data-err="concerns"></p></div>
-      <div class="bk-f" id="f-treats"><span class="bk-l">有想做的療程嗎？<small>可複選</small></span>${bkChips("treats", bkTreatList(c), bk.treats)}<p class="bk-err" data-err="treats"></p></div>
-      <div class="bk-cta"><button type="button" class="btn rose" data-bkgo="2">下一步 →</button></div>`;
-  } else if (bk.step === 2) {
-    const sl = bkSlots(c, bk.date);
-    const n = +bk.people;
-    while (bk.comp.length < n - 1) bk.comp.push(BK_PERSON());
-    bk.comp.length = Math.max(0, n - 1);
-    body = `<div class="bk-line"><span class="bk-ok">LINE</span><div><b>已連動 LINE 帳號</b><span>${esc(me.name)}・預約確認會用 LINE 通知你</span></div></div>
-      <h2 class="bk-sec">希望到診時間</h2>
-      <p class="note">以下是你的<b>希望時間</b>，不是已確定的預約。Skinbridge 會向診所確認，確定後用 LINE 通知你。</p>
-      <label class="bk-f" id="f-date"><span class="bk-l">希望日期 <i>*</i></span><input type="date" data-bki="date" data-re="1" value="${esc(bk.date)}" min="${min}"><p class="bk-err" data-err="date"></p></label>
-      <div class="bk-f" id="f-time"><span class="bk-l">${sl.periods ? "希望時段" : "希望時間"} <i>*</i><small>${sl.periods ? "這間診所的營業時間尚未確認，請選擇大概的時段" : "依診所公開的營業時間列出，實際可預約時間以診所確認為準"}</small></span>
-        ${!bk.date ? `<p class="note">請先選擇日期。</p>` : sl.closed ? `<p class="bk-err">這天診所休診，請選擇其他日期。</p>`
-          : `<div class="bk-times${sl.periods ? " per" : ""}" role="group" aria-label="希望時間">${sl.slots.map(s => `<button type="button" data-bks="time" data-v="${s}" aria-pressed="${bk.time === s}">${s}</button>`).join("")}</div>`}
-        <p class="bk-err" data-err="time"></p></div>
-      <label class="bk-f"><span class="bk-l">預約人數</span><select data-bki="people" data-re="1">${[1,2,3,4,5].map(v => `<option value="${v}" ${+bk.people === v ? "selected" : ""}>${v === 1 ? "只有我" : `共 ${v} 人（含我）`}</option>`).join("")}</select></label>
-      <h2 class="bk-sec">${n > 1 ? "本人資料" : "預約者資料"}</h2>
-      ${bkPerson("", null)}
-      ${bk.comp.map((_, i) => `<h2 class="bk-sec">同行者 ${i + 1}</h2>${bkPerson(`comp.${i}.`, bkTreatList(c))}`).join("")}
-      <label class="bk-f"><span class="bk-l">其他備註<small>選填</small></span><textarea data-bki="note" maxlength="150" rows="3" placeholder="例：希望同一時段一起看診">${esc(bk.note)}</textarea></label>
-      <div class="bk-info"><p>還沒決定療程也沒關係。<br>實際療程會在到診當天由診所醫師諮詢後決定。<br>過敏、用藥等健康相關資料不需要在這裡填寫，到診時請直接告訴診所醫師。</p></div>
-      <div class="bk-cta two"><button type="button" class="btn light" data-bkgo="1">上一步</button><button type="button" class="btn rose" data-bkgo="3">下一步 →</button></div>`;
-  } else {
-    const RI = { "預約診所":"shield", "希望時間":"cal", "預約人數":"list", "改善需求":"tag", "想做的療程":"list", "姓名":"chat", "出生日期":"cal", "過往醫美療程":"list", "過敏史":"shield", "目前服用藥物":"tag", "其他備註":"chat" };
-    const row = (l, v) => `<div class="bk-r"><dt>${icon(RI[l] || "list")}<span>${l}</span></dt><dd>${v}</dd></div>`;
-    const person = (o, t) => row("姓名", esc(o.name)) + (t ? row("想做的療程", esc(t)) : "");
-    body = `<dl class="bk-sum">
-        ${row("預約診所", `${esc(c.name)} · ${esc(c.area)}`)}
-        ${row("希望時間", `${esc(bk.date.replace(/-/g, "/"))}（${DAYS[(new Date(bk.date + "T00:00:00").getDay() + 6) % 7]}）${esc(bk.time)}`)}
-        ${row("預約人數", bk.people === "1" ? "1 人" : `${bk.people} 人`)}
-        ${row("改善需求", esc(bk.concerns.join(" / ")))}
-        ${row("想做的療程", esc(bk.treats.join(" / ")))}
-      </dl>
-      <h2 class="bk-sec">${bk.comp.length ? "本人資料" : "預約者資料"}</h2>
-      <dl class="bk-sum">${person(bk)}</dl>
-      ${bk.comp.map((o, i) => `<h2 class="bk-sec">同行者 ${i + 1}</h2><dl class="bk-sum">${person(o, o.treats.join(" / "))}</dl>`).join("")}
-      ${bk.note ? `<dl class="bk-sum">${row("其他備註", esc(bk.note))}</dl>` : ""}
-      ${c.benefit ? `<div class="bk-ben"><span>SKINBRIDGE PRIVILEGE</span><p>本診所享專屬 <b>9折</b> 禮遇</p><small>${esc(c.benefitScope || "實際適用範圍以診所諮詢為準。")}</small></div>` : ""}
-      <p class="bk-note">送出後，Skinbridge 會依你的希望時間向診所確認是否能預約，確認結果會透過 LINE 通知你。<b>在收到確認通知前，預約尚未成立</b>；若時段已滿，我們會用 LINE 和你調整時間。</p>
-      <label class="agree" id="f-agree"><input type="checkbox" data-bkc="agree" ${bk.agree ? "checked" : ""}><span>（必填）我同意 Skinbridge 為安排預約，將以上資料提供給本次預約的診所，並以 LINE 與我聯絡預約相關事項。實際療程由醫師諮詢後判斷。</span></label>
-      <p class="bk-err" data-err="agree"></p>
-      <label class="agree"><input type="checkbox" data-bkc="optin" ${bk.optin ? "checked" : ""}><span>（選填）我願意收到 Skinbridge 的活動與評價邀請。不勾選也不影響預約。</span></label>
-      <p class="bk-err" id="bkSendErr" role="alert"></p>
-      <div class="bk-cta col"><button type="button" class="btn rose" data-bksend="1">送出預約</button><button type="button" class="btn light" data-bkgo="2">返回修改</button></div>`;
-  }
-  return `<div class="view bk" id="bk">${bkHead(c, bk.step)}<div class="bk-body">${body}</div></div>`;
+  const slots = bkSlots(c);
+  const sugg = (c.treats || []).slice(0, 4);
+  const body = `<p class="rq-lead">填寫希望的時間就好，Skinbridge 會用中文幫你向診所確認。</p>
+
+    <div class="bk-f" id="f-dates"><span class="bk-l">希望日期 <i>*</i><small>最多 ${BK_MAX_DATES} 天，選越多天越容易安排</small></span>
+      <div class="rq-dates">${bk.dates.map(d => `<span class="rq-date${bkClosed(c, d) ? " off" : ""}">${bkMD(d)}<small>${bkDay(d)}${bkClosed(c, d) ? "・休診" : ""}</small><button type="button" data-bkdel="${d}" aria-label="刪除 ${bkMD(d)}">✕</button></span>`).join("")}
+        ${bk.dates.length < BK_MAX_DATES ? `<label class="rq-add">＋ 新增日期<input type="date" data-bkdate="1" min="${min}" aria-label="新增希望日期"></label>` : ""}</div>
+      <p class="bk-err" data-err="dates"></p></div>
+
+    <div class="bk-f" id="f-time"><span class="bk-l">希望時間 <i>*</i><small>${slots ? "依診所公開的營業時間列出（午休時間除外）。這是希望時間，實際能否預約由診所確認" : "這間診所的營業時間尚未確認。可以選「時間都可以」，或在下方需求欄寫下希望的時間"}</small></span>
+      ${slots ? `<div class="bk-times" role="radiogroup" aria-label="希望時間">${slots.map(s => `<button type="button" role="radio" data-bktime="${s}" aria-pressed="${bk.time === s}">${s}</button>`).join("")}</div>` : ""}
+      <button type="button" class="rq-any" role="radio" data-bktime="${BK_ANY}" aria-pressed="${bk.time === BK_ANY}">${BK_ANY}</button>
+      <p class="bk-err" data-err="time"></p></div>
+
+    <div class="bk-f"><span class="bk-l">預約人數<small>同行者的資料，確認預約後再填寫</small></span>
+      <div class="rq-step"><button type="button" data-bkpp="-1" aria-label="減少" ${bk.people <= 1 ? "disabled" : ""}>−</button><output id="bkPeople">${bk.people} 人</output><button type="button" data-bkpp="1" aria-label="增加">＋</button></div></div>
+
+    <label class="bk-f"><span class="bk-l">想了解的療程或其他需求<span class="rq-opt">選填</span><small>還不確定也沒關係，診所醫師會在諮詢時一起討論</small></span>
+      <textarea id="bkNote" data-bki="note" rows="3" maxlength="200" placeholder="例：想做 Ultherapy、在意毛孔；想和朋友同一時段">${esc(bk.note)}</textarea></label>
+    ${sugg.length ? `<div class="rq-sugg" role="group" aria-label="常見療程"><span>常見療程</span>${sugg.map(t => `<button type="button" data-bkadd="${esc(t)}">＋ ${esc(t)}</button>`).join("")}</div>` : ""}
+
+    <div class="rq-promise">
+      <p><b>這是預約需求，還不是預約確認。</b>Skinbridge 會依你的希望時間向診所確認，結果用 LINE 通知你。收到確認前，預約尚未成立。</p>
+      <ol class="rq-flow"><li class="on"><b>01</b>送出需求</li><li><b>02</b>向診所確認</li><li><b>03</b>LINE 通知結果</li></ol>
+    </div>
+    ${c.benefit ? `<div class="bk-ben"><span>SKINBRIDGE PRIVILEGE</span><p>本診所享專屬 <b>9折</b> 禮遇</p><small>${esc(c.benefitScope || "實際適用範圍以診所諮詢為準。")}</small></div>` : ""}
+
+    <label class="agree" id="f-agree"><input type="checkbox" data-bkc="agree" ${bk.agree ? "checked" : ""}><span>（必填）我同意 Skinbridge 為安排預約，使用以上資料與我的 LINE 帳號，並提供給本次預約的診所（<a class="link" href="/tw/#privacy" target="_blank" rel="noopener">隱私權政策</a>）。實際療程由醫師諮詢後判斷。</span></label>
+    <p class="bk-err" data-err="agree"></p>
+    <label class="agree"><input type="checkbox" data-bkc="optin" ${bk.optin ? "checked" : ""}><span>（選填）我願意收到 Skinbridge 的活動與評價邀請。不勾選也不影響預約。</span></label>
+    <p class="bk-err" id="bkSendErr" role="alert">${bk.loginMiss ? "LINE 登入未完成，資料還沒有送出。你填的內容都還在，可以再按一次。" : ""}</p>
+
+    ${me ? `<div class="bk-line"><span class="bk-ok">LINE</span><div><b>已用 LINE 登入：${esc(me.name)}</b><span>確認結果會傳到這個 LINE 帳號</span></div></div>` : ""}
+    <div class="bk-cta rq-cta">
+      <button type="button" class="btn rose rq-send" data-bksend="1">${LINE_ICO}${me ? "送出預約需求" : "用 LINE 送出預約需求"}</button>
+      ${me ? "" : `<small>下一步開啟 LINE 登入，填好的內容會保留</small>`}
+    </div>`;
+  return `<div class="view bk" id="bk">${bkHead(c)}<div class="bk-body">${body}</div></div>`;
 }
 function viewBookDone(c){
-  return `<div class="view bk" id="bk">${bkHead(c, 0)}
+  return `<div class="view bk" id="bk">${bkHead(c)}
     <div class="done bk-done">
-      <h3>已收到預約需求</h3>
+      <h3>已收到你的預約需求</h3>
       ${bk.id ? `<p class="rid">申請編號 <b>${esc(bk.id)}</b><br><small>詢問時告訴我們這個編號，會更快查到你的預約。</small></p>` : ""}
-      <p>Skinbridge 會依你的希望時間向診所確認，<br>確認後透過 LINE 通知你結果。收到確認前，預約尚未成立。</p>
+      <div class="rq-done-st"><span>目前狀態</span><b>正在向診所確認</b>
+        <span>確認結果會用 LINE 通知你。收到確認前，預約尚未成立；若時段已滿，我們會用 LINE 和你調整。</span></div>
       <p class="note">這個畫面就是收件確認，我們不會另外傳 LINE 收件通知。進度可以隨時在「我的預約」查看。</p>
       ${me && me.friend ? "" : `<p class="note">請先加入 Skinbridge LINE 好友，才收得到預約通知。</p><a class="btn line" href="${friendUrl()}" target="_blank" rel="noopener">加入 LINE 好友</a>`}
-      <div class="acts"><a class="btn rose" href="/apply/?mode=mine">查看我的預約</a><a class="btn light" href="/tw/">回到首頁</a></div>
+      <div class="acts"><a class="btn ${me && me.friend ? "rose" : "light"}" href="/apply/?mode=mine">查看我的預約</a><a class="btn light" href="/tw/">回到首頁</a></div>
     </div></div>`;
 }
-function bkCheck(step){
-  const errs = {};
-  const person = (o, pre) => {
-    const id = s => (pre + s).replace(/\./g, "-");
-    if (!o.name.trim()) errs[id("name")] = "請填寫姓名";
-  };
-  if (step === 1) {
-    if (!bk.concerns.length) errs.concerns = "請至少選一項，不確定可以選「還不確定」";
-    if (!bk.treats.length) errs.treats = "請至少選一項，沒決定可以選「還沒決定」";
-  }
-  if (step === 2) {
-    if (!bk.date) errs.date = "請選擇希望日期";
-    else if (bkSlots(clinicOf(bk.clinic), bk.date).closed) errs.date = "這天診所休診，請選擇其他日期";
-    if (!bk.time) errs.time = "請選擇希望時間";
-    person(bk, "");
-    bk.comp.forEach((o, i) => { person(o, `comp.${i}.`); if (!o.treats.length) errs[`comp-${i}-treats`] = "請至少選一項，沒決定可以選「還沒決定」"; });
-  }
-  if (step === 3 && !bk.agree) errs.agree = "請勾選同意事項後再送出";
+function bkCheck(){
+  const c = clinicOf(bk.clinic), errs = {};
+  if (!bk.dates.length) errs.dates = "請至少選一天希望日期";
+  else if (bk.dates.some(d => bkClosed(c, d))) errs.dates = "有選到診所休診的日期，請刪除或換一天";
+  if (!bk.time) errs.time = "請選擇希望時間，不確定可以選「時間都可以」";
+  if (!bk.agree) errs.agree = "請勾選同意事項後再送出";
   document.querySelectorAll("[data-err]").forEach(p => p.textContent = errs[p.dataset.err] || "");
   const first = Object.keys(errs)[0];
   if (first) { const el = document.getElementById("f-" + first); if (el) el.scrollIntoView({ block: "center" }); }
   return !first;
 }
+/* 병원에 전달할 한국어 요약(시트 '피부 고민' 칸) */
 function bkBlock(){
   const kday = ["일","월","화","수","목","금","토"];
-  const d = bk.date ? new Date(bk.date + "T00:00:00") : null;
-  const when = d ? `${d.getMonth() + 1}/${d.getDate()}(${kday[d.getDay()]}) ${bk.time}` : "";
-  const one = (o, t, head) => [
-    ...(head ? [head] : []),
-    `① 顧客姓名 고객성함: ${o.name.trim()}`,
-    `② 希望時間 희망시간(미확정): ${when}`,
-    `*관심시술: ${t}`
-  ].join("\n");
-  const n = bk.comp.length + 1;
+  const ds = bk.dates.map(d => { const x = new Date(d + "T00:00:00"); return `${x.getMonth() + 1}/${x.getDate()}(${kday[x.getDay()]})`; });
   return [
-    one(bk, bk.treats.join(" / "), n > 1 ? "【본인】" : ""),
-    ...bk.comp.map((o, i) => one(o, o.treats.join(" / "), `【동행 ${i + 1}】`)),
-    `*고민: ${bk.concerns.join(" / ")}`,
-    `*특별사항: ${n > 1 ? `${n}명 동반 예약` : "본인 1명"}${bk.note ? " / " + bk.note : ""}`,
+    `① 희망 날짜(미확정): ${ds.join(" / ")}`,
+    `② 희망 시각(미확정): ${bk.time === BK_ANY ? "아무 때나(時間都可以)" : bk.time}${ds.length > 1 && bk.time !== BK_ANY ? " — 위 날짜 공통" : ""}`,
+    `③ 인원: ${bk.people}명`,
+    `④ 관심 시술·요청: ${bk.note.trim() || "없음(상담 때 결정)"}`,
     ...(clinicOf(bk.clinic).benefit ? ["*9折 적용 병원"] : [])
-  ].join("\n\n").replace(/\n\n(\*)/g, "\n$1");
+  ].join("\n");
+}
+async function bkSend(b){
+  if (!bkCheck()) { bk.pending = false; bkSave(); return; }
+  const errEl = document.getElementById("bkSendErr");
+  if (!me) {                       /* 로그인 전: 입력 보관 → LINE 로그인 → 돌아오면 setupBooking 이 이어서 보냄 */
+    if (IS_SITE && (!liffOk || !window.liff)) {   /* 홈페이지인데 LINE 로그인을 못 불러온 경우 */
+      if (errEl) errEl.innerHTML = `LINE 登入暫時無法使用，資料還沒有送出。請稍後再試，或直接<a class="link" href="${friendUrl()}" target="_blank" rel="noopener">加入 LINE 好友</a>聯繫我們。`;
+      return;
+    }
+    bk.pending = true; bk.loginMiss = false; bkSave();
+    lineLogin();
+    return;
+  }
+  const c = clinicOf(bk.clinic);
+  if (b.disabled) return;
+  b.disabled = true; b.lastChild.textContent = "送出中…"; if (errEl) errEl.textContent = "";
+  if (!bk.sid) { bk.sid = newSid(); }        // 다시 보내도 같은 키 → 서버에 한 줄만
+  bk.pending = false; bkSave();
+  const n = bk.people;
+  const data = { type: c.benefit ? "9折預約" : "預約", clinic: c.name, clinicId: c.id,
+    item: (bk.note.trim() || "未填") + (n > 1 ? `｜共 ${n} 人` : ""),
+    date: bk.dates.join(" / "), time: bk.time, people: String(n),
+    name: (me.name || "") + (n > 1 ? ` 外 ${n - 1} 人` : ""), year: "", ig: "", optin: bk.optin ? "1" : "",
+    concern: bkBlock(), userId: me.userId, lineName: me.name, idToken: me.idToken || "", skey: bk.sid };
+  if (SHEET_URL && me.userId !== "DEMO-USER") {
+    try { bk.id = (await submitApplication(data)).id || ""; }
+    catch (err) {                                       // 실패: 입력 내용은 그대로 두고 다시 누를 수 있게
+      b.disabled = false; b.lastChild.textContent = "再送出一次";
+      if (errEl) { if (err && err.message === "login") errEl.innerHTML = RELOGIN_HTML; else errEl.textContent = SEND_FAIL; errEl.scrollIntoView({ block: "center" }); }
+      return;
+    }
+  }
+  bk.done = true; try { sessionStorage.removeItem(bkKey(bk.clinic)); } catch (_) {}
+  $("#app").innerHTML = viewApply(); setupBooking(); scrollTo(0, 0);
 }
 function setupBooking(){
   const box = document.getElementById("bk");
   if (!box || box.dataset.on) return;
   box.dataset.on = "1";
   const rerender = () => { const y = scrollY; $("#app").innerHTML = viewApply(); setupBooking(); scrollTo(0, y); };
-  box.addEventListener("click", async e => {
+  box.addEventListener("click", e => {
     const b = e.target.closest("button"); if (!b) return;
-    if (b.dataset.bkm) {
-      const k = b.dataset.bkm, v = b.dataset.v, a = bkGet(k);
-      const none = v === "還不確定" || v === "還沒決定";
-      if (a.includes(v)) a.splice(a.indexOf(v), 1);
-      else { if (none) a.length = 0; else { const i = a.findIndex(x => x === "還不確定" || x === "還沒決定"); if (i >= 0) a.splice(i, 1); } a.push(v); }
-      box.querySelectorAll(`[data-bkm="${k}"]`).forEach(x => x.setAttribute("aria-pressed", a.includes(x.dataset.v)));
-      bkSave(); return;
-    }
-    if (b.dataset.bks) { bkSet(b.dataset.bks, b.dataset.v); bkSave(); rerender(); return; }
-    if (b.dataset.bkgo) {
-      const to = +b.dataset.bkgo;
-      if (to > bk.step && !bkCheck(bk.step)) return;
-      bk.step = to; bkSave(); $("#app").innerHTML = viewApply(); setupBooking(); scrollTo(0, 0); return;
-    }
-    if (b.dataset.bksend) {
-      if (!bkCheck(3)) return;
-      const c = clinicOf(bk.clinic);
-      if (b.disabled) return;
-      const errEl = document.getElementById("bkSendErr");
-      b.disabled = true; b.textContent = "送出中…"; if (errEl) errEl.textContent = "";
-      if (!bk.sid) { bk.sid = newSid(); bkSave(); }       // 다시 보내도 같은 키 → 서버에 한 줄만
-      const n = bk.comp.length + 1;
-      const data = { type: c.benefit ? "9折預約" : "預約", clinic: c.name, clinicId: c.id,
-        item: bk.treats.join(" / ") + (n > 1 ? `｜共 ${n} 人` : ""),
-        date: bk.date, time: bk.time, name: bk.name.trim() + (n > 1 ? ` 外 ${n - 1} 人` : ""), year: "", ig: "", optin: bk.optin ? "1" : "",
-        concern: bkBlock(), userId: me.userId, lineName: me.name, idToken: me.idToken || "", skey: bk.sid };
-      if (SHEET_URL && me.userId !== "DEMO-USER") {
-        try { bk.id = (await submitApplication(data)).id || ""; }
-        catch (err) {                                       // 실패: 입력 내용은 그대로 두고 다시 누를 수 있게
-          b.disabled = false; b.textContent = "再送出一次";
-          if (errEl) { if (err && err.message === "login") errEl.innerHTML = RELOGIN_HTML; else errEl.textContent = SEND_FAIL; errEl.scrollIntoView({ block: "center" }); }
-          return;
-        }
-      }
-      bk.done = true; try { sessionStorage.removeItem(bkKey(bk.clinic)); } catch (_) {}
-      $("#app").innerHTML = viewApply(); setupBooking(); scrollTo(0, 0);
-    }
+    if (b.dataset.bktime) { bk.time = b.dataset.bktime; bkSave();
+      box.querySelectorAll("[data-bktime]").forEach(x => x.setAttribute("aria-pressed", x === b)); return; }
+    if (b.dataset.bkdel) { bk.dates = bk.dates.filter(d => d !== b.dataset.bkdel); bkSave(); rerender(); return; }
+    if (b.dataset.bkpp) { bk.people = Math.max(1, bk.people + +b.dataset.bkpp); bkSave();
+      $("#bkPeople").textContent = bk.people + " 人"; box.querySelector('[data-bkpp="-1"]').disabled = bk.people <= 1; return; }
+    if (b.dataset.bkadd) { const t = $("#bkNote"), v = b.dataset.bkadd;   /* 이미 있으면 다시 넣지 않음 */
+      if (!t.value.includes(v)) t.value = t.value.trim() ? t.value.trim().replace(/[、，,]$/, "") + "、" + v : v;
+      bk.note = t.value; bkSave(); t.focus(); return; }
+    if (b.dataset.bksend) { bkSend(b); return; }
   });
-  box.addEventListener("input", e => { const k = e.target.dataset.bki; if (k && !e.target.dataset.re) { bkSet(k, e.target.value); bkSave(); } });
+  box.addEventListener("input", e => { const k = e.target.dataset.bki; if (k) { bk[k] = e.target.value; bkSave(); } });
   box.addEventListener("change", e => {
-    const k = e.target.dataset.bki;
-    if (k) {
-      bkSet(k, e.target.value);
-      if (k === "date") bk.time = "";
-      bkSave();
-      if (e.target.dataset.re) rerender();
+    if (e.target.dataset.bkdate) {
+      const d = e.target.value; e.target.value = "";
+      if (d && !bk.dates.includes(d) && bk.dates.length < BK_MAX_DATES) { bk.dates.push(d); bk.dates.sort(); }
+      const s = bkSlots(clinicOf(bk.clinic)); if (s && bk.time && bk.time !== BK_ANY && !s.includes(bk.time)) bk.time = "";   /* 고른 시각이 없는 날이면 다시 고르게 */
+      bkSave(); rerender(); return;
     }
     if (e.target.dataset.bkc) { bk[e.target.dataset.bkc] = e.target.checked; bkSave(); }
   });
+  /* LINE 로그인에서 돌아옴: 보내던 중이었으면 이어서 보냄 / 로그인 못 했으면 안내 */
+  if (bk.pending && !bk.done) {
+    if (me) { const sb = box.querySelector("[data-bksend]"); if (sb) bkSend(sb); }
+    else if (liffOk) { bk.pending = false; bk.loginMiss = true; bkSave(); rerender(); }
+  }
 }
 
 /* ===== 내 예약 ===== */

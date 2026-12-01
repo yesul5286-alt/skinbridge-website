@@ -941,6 +941,40 @@ details.pi[open] .pi-h::after{content:"−"}
 .bk-done .rid small{color:#8A7B7E;font-size:.78rem}
 .bk-done .acts{display:flex;flex-direction:column;gap:10px;margin-top:10px}
 .bk-done .btn{flex:none;min-height:48px}
+/* ===== 예약 요청 한 화면 (2026-12-02 시안 v3) — 기존 토큰만 사용 ===== */
+.rq-lead{margin:-6px 0 0;font-size:.9rem;color:var(--muted);line-height:1.7}
+.rq-dates{display:flex;flex-wrap:wrap;gap:8px}
+.rq-date{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 4px 0 14px;border:1px solid var(--rose);background:#ECE5DC;color:var(--rose-deep);font:500 .92rem var(--latin)}
+.rq-date small{font:400 .8rem var(--sans);color:var(--rose-deep)}
+.rq-date.off{border-color:#A0302A;background:#FBF1F0;color:#A0302A}
+.rq-date.off small{color:#A0302A}
+.rq-date button{width:34px;height:34px;border:0;background:none;color:inherit;font-size:1rem;cursor:pointer}
+.rq-add{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px dashed #B9AEA2;background:var(--white);color:var(--ink);font-size:.9rem;cursor:pointer;overflow:hidden}
+.rq-add input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0;padding:0;min-height:0}
+.rq-any{margin-top:2px;min-height:44px;border:1px solid #D9D3C9;background:var(--white);color:var(--ink);font:inherit;font-size:.9rem;cursor:pointer}
+.rq-any[aria-pressed=true]{background:#ECE5DC;border-color:var(--rose);color:var(--rose-deep);font-weight:500}
+.rq-step{display:inline-flex;align-items:center;border:1px solid #D9D3C9;background:var(--white);align-self:flex-start}
+.rq-step button{width:48px;height:46px;border:0;background:none;font-size:1.2rem;color:var(--ink);cursor:pointer}
+.rq-step button:disabled{color:#C9C2B8;cursor:default}
+.rq-step output{min-width:64px;text-align:center;font:500 .98rem var(--sans)}
+.rq-opt{font-weight:400;font-size:.8rem;color:var(--muted);margin-left:4px}
+.rq-sugg{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:-14px}
+.rq-sugg span{font-size:.78rem;color:var(--muted);margin-right:2px}
+.rq-sugg button{min-height:34px;padding:0 12px;border:1px solid #D9D3C9;border-radius:999px;background:var(--white);color:var(--ink);font:inherit;font-size:.82rem;cursor:pointer}
+.rq-sugg button:active{background:#ECE5DC}
+.rq-promise{background:#EAE3D8;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.rq-promise p{margin:0;font-size:.88rem;line-height:1.75}
+.rq-flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;font-size:.78rem;color:var(--muted);text-align:center}
+.rq-flow li{background:var(--white);padding:8px 4px;line-height:1.4}
+.rq-flow li b{display:block;font:500 .72rem var(--latin);color:var(--rose);margin-bottom:2px}
+.rq-flow li.on{outline:1px solid var(--rose);color:var(--ink)}
+.rq-cta{flex-direction:column;gap:6px}
+.rq-cta small{text-align:center;font-size:.76rem;color:var(--muted)}
+.rq-send{gap:8px}
+.rq-send svg{flex:none}
+.rq-done-st{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--white);border:1px solid var(--rule);padding:12px 14px;margin:4px 0}
+.rq-done-st span{font-size:.78rem;color:var(--muted)}
+.rq-done-st b{font-weight:500}
 .mine{display:flex;flex-direction:column;gap:12px}
 .mi{background:var(--white);border:1px solid var(--rule);padding:14px 16px;display:flex;flex-direction:column;gap:4px}
 .mi p{margin:0}
