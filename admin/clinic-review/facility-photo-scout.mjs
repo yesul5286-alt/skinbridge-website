@@ -53,7 +53,7 @@ function pngOrPhoto(url) {
   return true;
 }
 function imageScore(candidate,page) {
-  const tokens=[candidate.alt,candidate.title,candidate.className,candidate.url].join(" ");
+  const tokens=[candidate.alt,candidate.title,candidate.className,new URL(candidate.url).pathname].join(" ");
   if(NEGATIVE.test(tokens))return null;
   const hasFacilityToken=POSITIVE.test(tokens),facilityPage=FACILITY_PAGE.test(page);
   if(!hasFacilityToken&&!facilityPage)return null;
@@ -80,7 +80,7 @@ export function findFacilityLinks(html,pageUrl,{limit=3}={}) {
     const href=officialLink(pageUrl,attr.href||"");
     if(!href||seen.has(href)||href===pageUrl)continue;
     const text=decode(m[2].replace(/<[^>]+>/g," ")).replace(/\s+/g," ");
-    const hint=href+" "+text+" "+(attr.title||"");
+    const hint=new URL(href).pathname+" "+text+" "+(attr.title||"");
     if(!FACILITY_ANCHOR.test(hint)||BAD_PAGE.test(hint))continue;
     seen.add(href);
     const score=FACILITY_PAGE.test(hint)?10:3;
