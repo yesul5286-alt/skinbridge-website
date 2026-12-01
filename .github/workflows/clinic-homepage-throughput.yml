@@ -29,8 +29,11 @@ jobs:
       - name: Run offline integrity tests
         run: |
           node --test admin/clinic-review/homepage-throughput.test.mjs
+          node --test admin/clinic-review/homepage-hira-source.test.mjs
           node --test admin/clinic-review/research-continuation.test.mjs
-      - name: One bounded OpenStreetMap discovery and official-site check
+      - name: One bounded official HIRA or OSM discovery and direct clinic-site check
+        env:
+          HIRA_SERVICE_KEY: ${{ secrets.HIRA_SERVICE_KEY }}
         shell: bash
         run: |
           set -euo pipefail
@@ -44,7 +47,17 @@ jobs:
             git add admin/clinic-review/homepage-scout-results/osm-1000-20261202.json
             if ! git diff --cached --quiet; then
               git -c user.name='skinbridge-research-bot' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'research: save bounded homepage candidate screening report (not ledger progress)'
-              git push origin HEAD:feature/nonpartner-clinic-review-pilot
+              for attempt in 1 2 3; do
+                git fetch origin feature/nonpartner-clinic-review-pilot
+                git rebase origin/feature/nonpartner-clinic-review-pilot
+                if git push origin HEAD:feature/nonpartner-clinic-review-pilot; then
+                  break
+                fi
+                if [[ "$attempt" == "3" ]]; then
+                  echo "::error::Research report push rejected after safe retry"
+                  exit 1
+                fi
+              done
             fi
           fi
           exit "$code"
