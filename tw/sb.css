@@ -1025,6 +1025,7 @@ details.pi[open] .pi-h::after{content:"−"}
 .mi-pick input{margin-top:4px;accent-color:var(--rose)}
 .mi-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .mi-acts .btn{flex:1 1 auto;min-height:44px}
+.mi-acts a.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 .mi-mute{align-self:flex-start;background:none;border:0;padding:8px 0;color:var(--muted);font:inherit;font-size:.8rem;text-decoration:underline;cursor:pointer}
 .mi-form{display:flex;flex-direction:column;gap:6px;margin-top:6px}
 .mi-form textarea{font:inherit;border:1px solid var(--rule);padding:8px 10px;width:100%}
