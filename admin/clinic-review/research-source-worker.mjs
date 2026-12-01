@@ -133,9 +133,9 @@ export function buildBatch(snapshot,records,date){
  const done=new Set(snapshot.batches.flatMap(b=>b.records.map(r=>r.clinic_id)));
  const ids=new Set(records.map(r=>r.clinic_id));
  assert(ids.size===records.length&&records.every(r=>!done.has(r.clinic_id)),"DUPLICATE_BATCH_ID");
- const seq=1+Math.max(0,...snapshot.ledger.batches.map(b=>Number(/_autorun(\d{4})/.exec(b.batch_id)?.[1]||0)));
+ const seq=1+Math.max(0,...snapshot.ledger.batches.map(b=>Number(/_priority(\d{4})/.exec(b.batch_id)?.[1]||0)));
  assert(seq<=9999,"BATCH_SEQUENCE_LIMIT");
- const batch_id=date.replaceAll("-","")+"_autorun"+String(seq).padStart(4,"0");
+ const batch_id=date.replaceAll("-","")+"_priority"+String(seq).padStart(4,"0");
  const path=BASE+"research-batches/"+batch_id+".json";
  const count=records.filter(r=>r.official_homepage.status==="verified_direct").length;
  const stats={nonpartner_processed:records.length,website_verified:count,website_candidates:records.length-count,
