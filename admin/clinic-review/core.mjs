@@ -16,6 +16,18 @@ export function canonicalName(v) {
     .replace(/\s+/g, "").toLowerCase();
 }
 const normNumber = s => BLANK(s).replace(/\D/g, "");
+function normalizePhoto(p) {
+  p=p && typeof p==="object" ? p : {};
+  return {
+    candidate_url:safeHttpUrl(p.candidate_url),
+    source_page_url:safeHttpUrl(p.source_page_url),
+    photo_type:BLANK(p.photo_type),
+    rights_status:BLANK(p.rights_status)||"unverified",
+    permission_evidence_url:safeHttpUrl(p.permission_evidence_url),
+    selection_status:BLANK(p.selection_status)||"not_found",
+    note:BLANK(p.note)
+  };
+}
 
 export function parseCsv(text) {
   const result=[]; let row=[],value="",quoted=false;
@@ -46,6 +58,7 @@ export function normalizeRecords(input) {
       clinic_id:BLANK(r.clinic_id),clinic_name:BLANK(r.clinic_name),region:BLANK(r.region),
       source_date:BLANK(r.source_date), notes:BLANK(r.notes),
       website_status:BLANK(r.website_status),
+      photo:normalizePhoto(r.representative_photo||r.photo),
       fields:r.fields.filter(f=>f&&typeof f.key==="string").map(f=>({
         key:BLANK(f.key),label:BLANK(f.label),value:BLANK(f.value),source_url:safeHttpUrl(f.source_url),origin:BLANK(f.origin),evidence_grade:BLANK(f.evidence_grade)
       }))
@@ -73,7 +86,16 @@ export function normalizeRecords(input) {
     DAY_KEYS.forEach((d,j)=>add("hours."+d,DAYS[j]+" 진료시간",get(DAYS[j]),hoursSource,"공식 진료시간",hs));
     add("lunch","점심시간",get("점심시간"),hoursSource,"공식 진료시간",hs);
     add("hours_exception","공휴일·접수 예외",get("공휴일·예외·접수 관련")||get("예외·접수 안내"),hoursSource,"진료시간 안내",hs);
-    return {clinic_id:id,clinic_name:name,region:get("지역"),source_date:get("정보 수집일"),notes:get("오류·재확인 메모"),website_status:websiteStatus,fields};
+    const photo=normalizePhoto({
+      candidate_url:get("대표사진 후보 URL"),
+      source_page_url:get("대표사진 출처 페이지"),
+      photo_type:get("대표사진 종류"),
+      rights_status:get("대표사진 사용권 상태"),
+      permission_evidence_url:get("사용허가 증빙 URL"),
+      selection_status:get("대표사진 조사 상태"),
+      note:get("대표사진 메모")
+    });
+    return {clinic_id:id,clinic_name:name,region:get("지역"),source_date:get("정보 수집일"),notes:get("오류·재확인 메모"),website_status:websiteStatus,fields,photo};
   });
 }
 export function indexDirectory(dir) {
@@ -110,7 +132,19 @@ export function buildReview(dir, input) {
     const officialSite=websiteField&&safeHttpUrl(websiteField.value);
     const officialHost=officialSite?new URL(officialSite).hostname.toLowerCase().replace(/^www\./,""):"";
     const officialVerified=r.website_status==="official_site_checked";
-    const fields=r.fields.map(f=>{
+    const inputFields=[...r.fields];
+    if(r.photo?.candidate_url)inputFields.push({
+      key:"representative_photo",
+      label:"대표사진 후보 1장",
+      value:r.photo.candidate_url,
+      source_url:r.photo.source_page_url,
+      origin:"병원 공식 홈페이지",
+      evidence_grade:"공식 사이트 이미지 후보 (상업 사용권 별도)",
+      photo_type:r.photo.photo_type,
+      rights_status:r.photo.rights_status,
+      permission_evidence_url:r.photo.permission_evidence_url
+    });
+    const fields=inputFields.map(f=>{
       const unsafeGrade=/네트워크 공통|과거 행사|오래됨|미확인/.test(f.evidence_grade);
       // A web/hira/third-party directory timestamp is NOT an original official-site citation.
       const sourceHost=f.source_url?new URL(f.source_url).hostname.toLowerCase().replace(/^www\./,""):"";
@@ -119,10 +153,13 @@ export function buildReview(dir, input) {
       const existing=isHours && f.key.startsWith("hours.") ? (
         clinic?.hours?.[DAY_KEYS.indexOf(f.key.slice(6))]??""
       ): f.key==="lunch" ? clinic?.lunch??"":"";
-      const validField = ["website","service_categories","service_examples","lunch","hours_exception",...DAY_KEYS.map(d=>"hours."+d)].includes(f.key);
-      const blocked=!validField||!f.value||!f.source_url||unsafeGrade||!officialVerified||!officialSource;
+      const validField = ["website","service_categories","service_examples","lunch","hours_exception","representative_photo",...DAY_KEYS.map(d=>"hours."+d)].includes(f.key);
+      const photoField=f.key==="representative_photo";
+      const noPhotoRights=photoField && !(f.rights_status==="permission_documented"&&f.permission_evidence_url);
+      const blocked=!validField||!f.value||!f.source_url||unsafeGrade||!officialVerified||!officialSource||noPhotoRights;
       const fieldReason=!validField?"지원하지 않는 필드":!f.source_url?"검증 URL 없음":
         !officialVerified?"공식 홈페이지 확인 전":!officialSource?"공식 홈페이지 도메인과 출처 불일치":
+        noPhotoRights?"사진의 상업적 이용 허가·증빙이 없음":
         unsafeGrade?"지점 확인/최신성 부족":"";
       return {...f,existing:BLANK(existing),reviewable:!blocked,reason:fieldReason,decision:"pending"};
     });
@@ -149,7 +186,8 @@ export function makeApprovalExport(review) {
     approved.push({
       clinic_id:row.clinic_id,clinic_name:row.clinic.name,
       proposals:fields.map(f=>({key:f.key,value:f.value,previous_value:f.existing||null,
-        evidence_url:f.source_url,origin:f.origin,evidence_grade:f.evidence_grade,observed_at:row.source_date||null}))
+        evidence_url:f.source_url,origin:f.origin,evidence_grade:f.evidence_grade,observed_at:row.source_date||null,
+        ...(f.key==="representative_photo"?{photo_type:f.photo_type,rights_status:f.rights_status,permission_evidence_url:f.permission_evidence_url}:{})}))
     });
   }
   return {schema_version:EXPORT_VERSION,generated_at:new Date().toISOString(),
