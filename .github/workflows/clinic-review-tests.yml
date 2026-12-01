@@ -22,4 +22,4 @@ jobs:
           node-version: "22"
       - run: node --check admin/clinic-review/core.mjs
       - run: node --check admin/clinic-review/app.mjs
-      - run: node --test admin/clinic-review/core.test.mjs
+      - run: node --test admin/clinic-review/core.test.mjs admin/clinic-review/pilot100.test.mjs
