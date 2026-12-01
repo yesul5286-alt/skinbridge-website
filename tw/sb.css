@@ -951,6 +951,20 @@ details.pi[open] .pi-h::after{content:"−"}
 .mi-flow{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;font-size:.72rem;color:var(--muted)}
 .mi-flow li{border-top:2px solid #D6D1C9;padding-top:6px}
 .mi-flow li.on{border-color:var(--rose);color:var(--ink)}
+/* 2026-12-02 예약 CS: 확정 정보·보충 요청·고객 버튼 */
+.mi-v{font-size:.9rem}
+.mi-v b{font-weight:500;margin-right:6px}
+.mi-v small{color:var(--muted)}
+.mi-need{background:var(--paper);border-left:3px solid var(--rose);padding:10px 12px;margin:6px 0;display:flex;flex-direction:column;gap:6px;font-size:.9rem}
+.mi-pick{display:flex;gap:8px;align-items:flex-start;cursor:pointer}
+.mi-pick input{margin-top:4px;accent-color:var(--rose)}
+.mi-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.mi-acts .btn{flex:1 1 auto;min-height:44px}
+.mi-mute{align-self:flex-start;background:none;border:0;padding:8px 0;color:var(--muted);font:inherit;font-size:.8rem;text-decoration:underline;cursor:pointer}
+.mi-form{display:flex;flex-direction:column;gap:6px;margin-top:6px}
+.mi-form textarea{font:inherit;border:1px solid var(--rule);padding:8px 10px;width:100%}
+.mi-msg{font-size:.85rem;color:var(--rose)}
+.mi-msg:empty{display:none}
 
 .bk-sec{margin:10px 0 -8px;font:500 1.05rem var(--sans);padding-top:16px;border-top:1px solid var(--rule)}
 .bk-times{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
@@ -1327,6 +1341,7 @@ details.pi[open] .pi-h::after{content:"−"}
 .ws-chips button[aria-pressed=true]{border-color:var(--rose);background:var(--rose);color:#fff}
 .ws-sel{width:100%;min-height:42px;border:1px solid #D6D1C9;border-radius:10px;background:#fff;padding:0 12px;font:inherit;font-size:.88rem;color:var(--ink)}
 .ws-go{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin-top:16px;border:0;border-radius:12px;background:var(--line-green);color:#fff;font:inherit;font-weight:600;font-size:.95rem;cursor:pointer}
+.ws-done a.ws-go{background:var(--rose);text-decoration:none}
 .ws-go:disabled{opacity:.6}
 .ws-fine{font-size:.76rem;color:var(--muted);margin:8px 0 0;line-height:1.55}
 .ws-err{font-size:.82rem;color:#A3292E;margin:10px 0 0;line-height:1.55}
