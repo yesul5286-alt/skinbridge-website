@@ -11,14 +11,14 @@
     "nonpartner_rows": 3513
   },
   "progress": {
-    "next_row_index": 0,
-    "inspected_rows": 0,
-    "nonpartner_processed": 0,
-    "nonpartner_remaining": 3513,
-    "official_homepage_verified": 0,
+    "next_row_index": 40,
+    "inspected_rows": 40,
+    "nonpartner_processed": 30,
+    "nonpartner_remaining": 3483,
+    "official_homepage_verified": 16,
     "official_instagram_verified": 0,
     "photo_candidate_found": 0,
-    "last_batch": null,
+    "last_batch": "20261202_rows0010-0039",
     "completed": false
   },
   "run_policy": {
@@ -34,6 +34,17 @@
     "never_invent_missing_fields": true,
     "do_not_use_search_result_snippets_as_source": true
   },
-  "batches": [],
+  "batches": [
+    {
+      "batch_id": "20261202_rows0010-0039",
+      "path": "admin/clinic-review/research-batches/20261202_rows0010-0039.json",
+      "start_row_index": 10,
+      "end_row_index_exclusive": 40,
+      "nonpartner_processed": 30,
+      "website_verified": 16,
+      "source": "web checked official pages",
+      "at": "2026-12-02"
+    }
+  ],
   "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance."
 }
