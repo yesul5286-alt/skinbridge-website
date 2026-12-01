@@ -29,5 +29,6 @@ jobs:
       - run: node --test admin/clinic-review/core.test.mjs admin/clinic-review/pilot100.test.mjs admin/clinic-review/facility-photo-scout.test.mjs admin/clinic-review/research-ops.test.mjs
       - run: node --check admin/clinic-review/priority-planner.mjs
       - run: node --test admin/clinic-review/priority-planner.test.mjs
+      - run: node --test admin/clinic-review/bulk-queue.test.mjs
       - run: node admin/clinic-review/research-queue.mjs
       - run: node admin/clinic-review/priority-planner.mjs > /tmp/skinbridge-priority-plan.json
