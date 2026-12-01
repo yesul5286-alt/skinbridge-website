@@ -13,12 +13,12 @@
   "progress": {
     "next_row_index": 70,
     "inspected_rows": 70,
-    "nonpartner_processed": 96,
-    "nonpartner_remaining": 3417,
-    "official_homepage_verified": 46,
-    "official_instagram_verified": 2,
+    "nonpartner_processed": 100,
+    "nonpartner_remaining": 3413,
+    "official_homepage_verified": 49,
+    "official_instagram_verified": 3,
     "photo_candidate_found": 3,
-    "last_batch": "20261202_priority0002_partial06",
+    "last_batch": "20261202_priority0003_partial04",
     "completed": false
   },
   "run_policy": {
@@ -45,7 +45,7 @@
     "priority_integrity": "Build completed ID set from all batch records, select from 3513 nonpartner IDs only, preserve source SHA, do not double count. 'aesthetic name candidate' is not a verified medical category.",
     "next_row_index_semantics": "Legacy contiguous DB scan checkpoint for audit only; never select next batch using cursor when priority_mode active. Do not set this checkpoint to highest priority-selected row index.",
     "full_census_queue_path": "admin/clinic-review/full-census-queue-20261202.json",
-    "bulk_queue_scope": 3417,
+    "bulk_queue_scope": 3413,
     "bulk_queue_semantics": "All 3423 targets are queued, none are counted researched until official-source research batch committed and ledger updated.",
     "max_batches_per_automation_run": 4,
     "effective_batch_target": "Up to 120 clinics per run in four independently committed 30-clinic sub-batches IF source verification and tool limits permit; quality before speed.",
@@ -105,7 +105,20 @@
       "photo_candidate_found": 0,
       "source": "HIRA clinic identity checked; official network site confirms Seongbuk location, individual clinic pages inaccessible or unverified",
       "at": "2026-12-02"
+    },
+    {
+      "batch_id": "20261202_priority0003_partial04",
+      "path": "admin/clinic-review/research-batches/20261202_priority0003_partial04.json",
+      "selection_mode": "weighted_priority_full_census",
+      "nonpartner_processed": 4,
+      "website_verified": 3,
+      "hours_verified": 3,
+      "services_verified": 3,
+      "instagram_verified": 1,
+      "photo_candidate_found": 0,
+      "source": "Official branch website inspected for 3 clinics and HIRA primary registry for 1; one DB clinic contact/floor conflict flagged",
+      "at": "2026-12-02"
     }
   ],
-  "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance.\n2026-12-02: Whole-directory objective retained, with website-usefulness priority 18 dermatologist-name + 8 aesthetic-name-candidate (unverified) + 4 plastic-surgery-name per 30-clinic batch. Priority queue is a discovery order, not medical advertising classification or a change to the approved site design.\n2026-12-02: User requested all unresearched 3423 clinics at once. Registered full-census queue; this is NOT research completion. Continue bounded, resumable research and verification. Do not inflate progress from queue entries.\n2026-12-02: Added partial batch of six priority targets with official identity evidence; 1 network homepage confirmed, no clinic-specific time/IG/photos validated. 3417 still awaiting first pass."
+  "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance.\n2026-12-02: Whole-directory objective retained, with website-usefulness priority 18 dermatologist-name + 8 aesthetic-name-candidate (unverified) + 4 plastic-surgery-name per 30-clinic batch. Priority queue is a discovery order, not medical advertising classification or a change to the approved site design.\n2026-12-02: User requested all unresearched 3423 clinics at once. Registered full-census queue; this is NOT research completion. Continue bounded, resumable research and verification. Do not inflate progress from queue entries.\n2026-12-02: Added partial batch of six priority targets with official identity evidence; 1 network homepage confirmed, no clinic-specific time/IG/photos validated. 3417 still awaiting first pass.\n2026-12-02: Four new first-pass clinic records saved from direct official sources. One original DB mismatch explicitly flagged. Remaining 3413; not all verified."
 }
