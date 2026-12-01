@@ -208,6 +208,8 @@ const SIMPLE = (() => {
   let tab = "now", stack = [], undoTimer = null, rows = [];
   const fin = x => ["방문 완료", "노쇼"].includes(x.state) || (x.state === "취소" && !x["다음 작업"]) || (x.state === "진행 불가" && !x["다음 작업"]);
   const past = x => x.visit && parse(x.visit) < nowMs();
+  /* 2026-12-02 참석 확인: 방문 18시간 전까지 고객이 '會到診'을 안 누르면 '할 일'로 */
+  const needAttend = x => x.state === "예약 확정" && !past(x) && !x["참석 확인"] && parse(x.visit) - nowMs() < 18 * 3600e3;
   const lastSaid = x => { const l = String(x["고객 입력"] || "").trim().split("\n").pop() || ""; return l.replace(/^\[[^\]]*\]\s*/, ""); };
   const waitsCustomer = x => (x.state === "고객 확인 필요" && /고객 답 대기/.test(x["다음 작업"])) || (x.state === "일정 조정" && /고객 시간 선택/.test(x["다음 작업"]));
   /* 카드 한 장: [할 일 문장, 버튼들] — 버튼 { t: 글자, a: 동작, sec: 보조 버튼 } */
@@ -215,6 +217,7 @@ const SIMPLE = (() => {
     const nx = String(x["다음 작업"] || ""), np = x["병원 유형"] === "비제휴";
     const ask = [np ? "이 병원에 협력·예약 가능한지 물어보기" : "병원에 이 시간 되는지 물어보기", [{ t: "병원에 물어봤어요", a: "asked" }]];
     if (x.state === "새 신청") return ask;
+    if (needAttend(x)) return ["참석 확인이 아직 없어요 → LINE 1:1 채팅으로 확인하기", [{ t: "확인했어요", a: "attendok" }]];
     if (x.state === "예약 확정" && past(x)) return ["왔는지 기록하기", [{ t: "왔어요", a: "came" }, { t: "안 왔어요", a: "noshow", sec: 1 }]];
     if (x.state === "취소" && nx) return ["고객이 취소했어요 → 병원에 알리기", [{ t: "병원에 알렸어요", a: "clear" }]];
     if (x.state === "진행 불가" && nx) return ["고객이 근처 제휴 병원 추천을 원해요", [{ t: "추천 병원 보내기", a: "alt" }]];
@@ -226,7 +229,7 @@ const SIMPLE = (() => {
   }
   function where(x){
     if (fin(x)) return "";
-    if (x.state === "예약 확정" && !past(x)) return "soon";
+    if (x.state === "예약 확정" && !past(x)) return needAttend(x) ? "now" : "soon";
     if (x.overdue || x.state === "새 신청" || (x.state === "예약 확정" && past(x)) || x.state === "취소" || x.state === "진행 불가") return "now";
     if (/고객 답 확인|고객이 고른|변경 요청|병원에 문의|유치등록/.test(x["다음 작업"] || "")) return "now";
     return "wait";
@@ -235,7 +238,8 @@ const SIMPLE = (() => {
   function card(x){
     const [line, btns] = todo(x), np = x["병원 유형"] === "비제휴";
     const when = x.overdue ? "⚠ " + left(x).replace(/<[^>]+>/g, "") : ago(x["마지막 상태 변경"]);
-    const meta = x.visit ? `방문 ${h(x.visit)}` : `희망 ${h(String(x["희망 날짜"]).slice(0, 25))} ${h(x["희망 시간"])}`;
+    const att = x.state === "예약 확정" && !past(x) ? (x["참석 확인"] ? " · 참석 확인 ✓" : " · 참석 확인 전") : "";
+    const meta = x.visit ? `방문 ${h(x.visit)}${att}` : `희망 ${h(String(x["희망 날짜"]).slice(0, 25))} ${h(x["희망 시간"])}`;
     return `<div class="sc-card ${x.overdue ? "late" : ""}" data-rid="${h(x.rid)}">
       <div class="sc-top"><b>${h(x["이름"] || x["LINE 이름"])}</b> · ${h(x["병원"])}${np ? '<span class="sc-np">비제휴</span>' : ""}${String(x["알림 수신"]).indexOf("수신 불가") === 0 ? '<span class="sc-np bad">LINE 수신 불가</span>' : ""}<span class="sc-when">${h(when)}</span></div>
       <div class="sc-todo">${h(line)}</div>
@@ -249,7 +253,7 @@ const SIMPLE = (() => {
     await refresh();
   }
   function frame(){
-    $("#editor").innerHTML = `<div class="cs-top"><button class="btn sm" data-sa="home">← 병원 관리</button><h2>예약 CS</h2><span id="csStat" class="hint"></span><button class="btn sm" data-sa="full">전체 목록</button><button class="btn sm" data-sa="reload">새로고침</button></div>
+    $("#editor").innerHTML = `<div class="cs-top"><button class="btn sm" data-sa="home">← 병원 관리</button><h2>예약 CS</h2><span id="csStat" class="hint"></span><button class="btn sm" data-sa="stats">숫자</button><button class="btn sm" data-sa="full">전체 목록</button><button class="btn sm" data-sa="reload">새로고침</button></div>
       <div id="csWarn"></div>
       <nav class="sc-tabs" role="tablist"><button data-tab="now">할 일<span class="sc-c" id="scNow"></span></button><button data-tab="soon">곧 방문<span class="sc-c" id="scSoon"></span></button><button data-tab="wait">기다리는 중<span class="sc-c" id="scWait"></span></button></nav>
       <p class="hint" id="scHint"></p><div id="scList"><p class="empty">불러오는 중…</p></div>`;
@@ -295,6 +299,7 @@ const SIMPLE = (() => {
       $("#editor").innerHTML = `<p class="empty">왼쪽에서 병원을 고르거나 새 병원을 추가하세요.</p>`; return;
     }
     if (st.cs === "full") return;
+    if (st.cs === "stats") return stats(st.days || 30);
     const want = st.sheet || 0;
     if (stack.length > want) { stack.length = want; paintSheet(); return; }
     tab = st.tab || "now";
@@ -348,6 +353,8 @@ const SIMPLE = (() => {
     if (a === "back" || a === "home") return history.back();
     if (a === "reload") return refresh();
     if (a === "full") { NAV.push({ cs: "full" }); return open(); }
+    if (a === "stats") { NAV.push({ cs: "stats", days: 30 }); return stats(30); }
+    if (a === "days") { const d = Number(b.dataset.d); NAV.push({ cs: "stats", days: d }); return stats(d); }
     if (a === "detail") { NAV.push({ cs: "full", rid }); return open(rid); }
     if (a === "undo") {
       b.disabled = true;
@@ -367,6 +374,7 @@ const SIMPLE = (() => {
       return run(b, () => x.state === "고객 확인 필요" ? call("adminCsMove", x.rid, x.rev, "확인 중", p, false) : call("adminCsSave", x.rid, x.rev, p), `${name}: '기다리는 중'으로 옮겼어요`);
     }
     if (a === "clear") return run(b, () => call("adminCsSave", x.rid, x.rev, { "다음 작업": "", "처리 기한": "" }), `${name}: 처리 끝`);
+    if (a === "attendok") return run(b, () => call("adminCsSave", x.rid, x.rev, { "참석 확인": "담당자 확인 " + fmtK(nowMs()) }), `${name}: 참석 확인했어요`);
     if (a === "came") return run(b, () => call("adminCsMove", x.rid, x.rev, "방문 완료", {}, false), `${name}: 방문 완료 — 다음 날 11시에 방문 후 안내가 자동으로 가요`);
     if (a === "noshow") return run(b, () => call("adminCsMove", x.rid, x.rev, "노쇼", {}, false), `${name}: 노쇼로 기록했어요(고객에게 메시지 없음)`);
     if (a === "answered") return choose(x);
@@ -415,6 +423,34 @@ const SIMPLE = (() => {
     if (go.dataset.sa === "altsend") go.disabled = !v("scAlt").trim();
     if (go.dataset.sure) { delete go.dataset.sure; go.classList.remove("warn"); go.textContent = LABEL[go.dataset.sa]; }
   });
+  /* 숫자 화면: 최근 30·90일 신청 기준 */
+  async function stats(days){
+    $("#editor").innerHTML = `<div class="cs-top"><button class="btn sm" data-sa="back">← 할 일로</button><h2>예약 CS · 숫자</h2>
+      <span class="sc-days">${[30, 90].map(d => `<button class="btn sm ${d === days ? "pri" : ""}" data-sa="days" data-d="${d}">최근 ${d}일</button>`).join("")}</span></div>
+      <div id="stBox"><p class="empty">계산 중…</p></div>`;
+    let S;
+    try { S = await call("adminCsStats", days); }
+    catch (e) { const m = String(e && e.message || e); $("#stBox").innerHTML = `<p class="err-box">${/adminCsStats/.test(m) ? "서버(Apps Script)에 숫자 기능이 아직 없어요. Code.gs 를 새 버전으로 배포해 주세요." : h(m)}</p>`; return; }
+    const pct = v => v == null ? "—" : v + "%";
+    const T = (big, label, sub, warn) => `<div class="st-tile ${warn ? "warn" : ""}"><b>${big}</b><span>${h(label)}</span>${sub ? `<small>${h(sub)}</small>` : ""}</div>`;
+    const sent = Object.keys(S.sent || {}).sort().map(k => `${k} ${S.sent[k]}건`).join(" · ") || "없음";
+    $("#stBox").innerHTML = `<p class="hint">최근 ${S.days}일 동안 들어온 예약 ${S.total}건 기준이에요(체험단 제외). 건수가 적으면 비율은 참고만 해 주세요.</p>
+      <div class="st-grid">
+        ${T(S.total, "예약 신청", `제휴 ${S.partner} · 비제휴 ${S.nonpartner}`)}
+        ${T(pct(S.confirmRate), "예약 확정률", `확정 ${S.confirmed}건`)}
+        ${T(S.firstReplyHoursMedian == null ? "—" : S.firstReplyHoursMedian + "시간", "첫 처리까지(중간값)", `담당자가 처음 손댄 ${S.firstReplyCount}건 기준`, S.firstReplyHoursMedian > 2)}
+        ${T(S.overdueNow, "지금 기한 지난 건", "할 일 탭의 빨간 건", S.overdueNow > 0)}
+        ${T(pct(S.visitRate), "방문 완료율", `방문 ${S.visited} · 노쇼 ${S.noshow}`)}
+        ${T(pct(S.noshowRate), "노쇼율", "", S.noshowRate > 10)}
+        ${T(pct(S.cancelRate), "취소율", `취소 ${S.canceled}건`)}
+        ${T(pct(S.attendRate), "참석 확인을 누른 비율", "방문 완료·노쇼 건 중")}
+        ${T(pct(S.npRate), "비제휴 연결 성공률", `비제휴 ${S.nonpartner}건 중 확정 ${S.npConfirmed}`)}
+        ${T(pct(S.altRate), "진행 불가 → 대안 추천 원함", `${S.altWanted} / ${S.notPossible}건`)}
+        ${T(`${S.lineUsedThisMonth}/200`, "이번 달 LINE 사용", S.lineAt ? S.lineAt + " 기준" : "", S.lineUsedThisMonth >= 160)}
+      </div>
+      <p class="hint" style="margin-top:12px">보낸 LINE(최근 ${S.days}일): ${h(sent)}</p>
+      <p class="hint">예약 1건당 CS 비용·기여이익은 병원 정산 수수료와 담당자 시급이 정해지면 추가할 수 있어요.</p>`;
+  }
   return { start };
 })();
 
