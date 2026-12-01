@@ -118,3 +118,39 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
 .cs-modal{max-width:560px;width:100%}
 .cs-modal h3{margin:0}
 .cs-bubble{background:#E6F7EC;border:1px solid #9FD8B2;color:#13321D;border-radius:14px 14px 14px 4px;padding:12px 14px;white-space:pre-wrap;font:inherit;margin:0;max-height:50vh;overflow:auto}
+
+/* 2026-12-02 예약 CS 단순 화면: 탭 3개 + 카드마다 버튼 하나 */
+.sc-tabs{position:sticky;top:44px;z-index:3;display:flex;background:#fff;border-bottom:1px solid var(--line);margin:0 0 10px}
+.sc-tabs button{flex:1;font:inherit;font-size:15px;background:none;border:0;border-bottom:3px solid transparent;padding:12px 4px 9px;cursor:pointer;color:var(--muted)}
+.sc-tabs button.on{color:var(--ink);font-weight:700;border-bottom-color:var(--rose)}
+.sc-c{display:inline-block;min-width:20px;font-size:12px;border-radius:99px;padding:0 6px;margin-left:5px;background:#EEE6E9;color:var(--ink);font-weight:600}
+.sc-tabs button.on .sc-c{background:var(--rose);color:#fff}
+.sc-c.red,.sc-tabs button.on .sc-c.red{background:var(--warn);color:#fff}
+#scList{max-width:680px}
+.sc-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.sc-card.late{border-left:4px solid var(--warn)}
+.sc-top{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.sc-top b{font-size:16px}
+.sc-when{margin-left:auto;font-size:13px;color:var(--muted);white-space:nowrap}
+.late .sc-when{color:var(--warn);font-weight:700}
+.sc-np{font-size:11px;background:#FFF4D6;color:#5C4300;border-radius:99px;padding:1px 7px}
+.sc-np.bad{background:#FCE8E6;color:var(--warn)}
+.sc-todo{margin:6px 0 2px;font-size:15px}
+.sc-meta{color:var(--muted);font-size:13px}
+.sc-row{display:flex;gap:8px;align-items:center;margin-top:12px}
+.sc-go{flex:1;font:inherit;font-weight:600;border:1px solid var(--rose);border-radius:10px;background:var(--rose);color:#fff;padding:11px 12px;cursor:pointer;min-height:46px}
+.sc-go.sec{background:#fff;color:var(--ink);border-color:var(--ink)}
+.sc-go.warn{background:var(--warn);border-color:var(--warn);color:#fff}
+.sc-go:disabled{opacity:.45;cursor:default}
+.sc-more{font:inherit;font-size:13px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;padding:8px}
+.sc-bg{position:fixed;inset:0;z-index:40;background:rgba(37,27,30,.45);display:flex;align-items:flex-end;justify-content:center}
+.sc-sheet{background:#fff;width:100%;max-width:560px;border-radius:18px 18px 0 0;padding:14px 18px 22px;max-height:88vh;overflow:auto;display:flex;flex-direction:column;gap:8px}
+.sc-sheet h3{margin:0;font-size:18px}
+.sc-q{margin:0 0 6px;color:var(--muted)}
+.sc-back{align-self:flex-start;font:inherit;font-size:14px;background:none;border:0;color:var(--muted);padding:4px 0;cursor:pointer}
+.sc-choice{display:flex;flex-direction:column;gap:8px}
+.sc-in summary{cursor:pointer;color:var(--muted);font-size:13px;padding:4px 0}
+.sc-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:60;background:var(--ink);color:#fff;padding:10px 16px;border-radius:99px;font-size:14px;display:none;align-items:center;gap:12px;max-width:calc(100% - 32px)}
+.sc-toast.on{display:flex}
+.sc-toast button{font:inherit;font-weight:700;background:none;border:0;color:#F6C6D3;cursor:pointer;padding:4px 2px;text-decoration:underline;white-space:nowrap}
+@media (max-width:480px){.sc-tabs button{font-size:14px;white-space:nowrap;padding:12px 2px 9px}.sc-c{margin-left:3px}.sc-row{flex-wrap:wrap}.sc-go{min-width:0}}
