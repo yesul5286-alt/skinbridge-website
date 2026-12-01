@@ -91,6 +91,7 @@ function drawDet(){
           ${x["다음 작업"] ? `<button class="btn sm" data-a="clear">다음 작업 완료</button>` : ""}</div></div>
       <div class="cs-box"><h4>병원</h4><b>${h(x["병원"])}</b><div class="hint">${h(x["병원 id"])}${x["병원 유형"] === "비제휴" ? " · 협력 조건 미확정 — 예약·혜택 약속 금지" : ""}</div></div>
       <div class="cs-box"><h4>희망 (고객 입력, 미확정)</h4><b>${h(String(x["희망 날짜"]).slice(0, 10))} ${h(x["희망 시간"])}</b><div class="hint">${h(x["시술·체험단"])}</div></div>
+      <div class="cs-box"><h4>생년월일 (병원 전달용)</h4><b>${h(String(x["생년월일(전원)"] || x["출생 연도"] || "—").split(",").join(" / "))}</b><div class="hint">본인 먼저, 인원 수만큼</div></div>
       <div class="cs-box"><h4>마지막 고객 연락</h4>${h(x["마지막 고객 연락"] || "—")}<div class="hint">상태 바뀐 때 ${h(x["마지막 상태 변경"])}</div></div>
     </div>
     ${x["고객 입력"] ? `<div class="cs-box cs-cust"><h4>고객이 보낸 내용</h4><pre>${h(x["고객 입력"])}</pre></div>` : ""}
