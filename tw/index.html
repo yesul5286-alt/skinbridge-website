@@ -511,7 +511,7 @@ let DIR = null, dirLoading = false;
 function loadDir(){
   if (DIR || dirLoading) return;
   dirLoading = true;
-  fetch("/tw/data/dir.json?v=11").then(r => r.json()).then(j => { DIR = j; dirLoading = false; if (cur === "clinics") reroute(); })
+  fetch("/tw/data/dir.json?v=12").then(r => r.json()).then(j => { DIR = j; dirLoading = false; if (cur === "clinics") reroute(); })
     .catch(() => { dirLoading = false; });
 }
 function reroute(){
