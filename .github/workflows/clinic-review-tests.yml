@@ -29,6 +29,8 @@ jobs:
       - run: node --test admin/clinic-review/core.test.mjs admin/clinic-review/pilot100.test.mjs admin/clinic-review/facility-photo-scout.test.mjs admin/clinic-review/research-ops.test.mjs
       - run: node --check admin/clinic-review/research-continuation.mjs
       - run: node --test admin/clinic-review/research-continuation.test.mjs
+      - run: node --check admin/clinic-review/homepage-hira-source.mjs
+      - run: node --test admin/clinic-review/homepage-hira-source.test.mjs
       - run: node --check admin/clinic-review/homepage-candidate-source.mjs
       - run: node --check admin/clinic-review/homepage-evidence.mjs
       - run: node --check admin/clinic-review/run-homepage-throughput.mjs
