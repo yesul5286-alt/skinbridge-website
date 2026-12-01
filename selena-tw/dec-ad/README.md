@@ -7,14 +7,22 @@ New route: `/selena-tw/dec-ad/`. Derived from the live November landing at
 poster provided in this conversation. The original poster is preserved unchanged
 at `img/december-offers.png`.
 
+The user reattached and confirmed the December poster as
+`image(20261201-110559).png` on December 1, 2026. All 22 product names,
+doses and pre-tax prices were checked against that attachment. The
+`rf-hifu-900` combination includes LDM 12 minutes; the earlier 15-minute
+transcription was corrected in `offers.json` and the generated page.
+
 The November page, shared LINE routing, root homepage, main Taiwan homepage,
 domain configuration, existing open pull requests and ad accounts are unchanged.
 This branch is for review. No production deployment or ad spend is included.
 
 ## December decisions
 
-- Preserve the original ivory, wine and gold palette, the 600 px layout, the
-  existing SELENA model photograph and the checkbox-to-LINE consultation flow.
+- Keep the current ivory, wine and gold palette, the 600 px layout and existing
+  SELENA model photograph as the working design until the user selects a new
+  visual direction. Three requested design previews are pending selection.
+  Preserve the checkbox-to-LINE consultation flow.
 - Lead with Rejuran black 2 cc + LDM 5 minutes; follow with Juvelook Skin 2 cc
   and the 4 cc pore-care combination. This order is a campaign hypothesis,
   not a claim of popularity or conversion performance.
@@ -22,8 +30,14 @@ This branch is for review. No production deployment or ad spend is included.
   expandable categories. All 22 poster offers appear once.
 - Primary prices include 10% VAT. The original pre-tax amount is shown under
   every price. No FX conversion or competitor-price claim is used.
-- Do not carry November's 5% reward, unsupported free gifts, device generations,
-  injection methods or guaranteed results into this campaign.
+- The user explicitly confirmed continuing November's 5% reward for December:
+  spending at least KRW 3,000,000 before VAT qualifies, the visitor must show
+  the ad screenshot during LINE consultation, the credit cannot be used on
+  the same day, and it is valid for six months. These are the existing November
+  conditions; the December poster is not the source for this separate benefit.
+  A compact reward strip below the main offer links to the full activity terms.
+- Do not add unsupported free gifts, device generations, injection methods,
+  guaranteed results or additional discounts.
 - Dates use December 1–31, 2026, matching the current campaign context. The
   supplied poster gives December 1–31 without specifying a year.
 
@@ -57,7 +71,9 @@ The December poster remains available in an expandable original-image section.
 Confirm December clinic availability and any fees not specified on the poster.
 Confirm device/tip and delivery-method details if those are to be stated in ad
 copy. Do not infer them from labels such as 黃金微針, DDR, SFA or 美版音波.
-The attached poster is the only price/offer source used for this draft.
+The confirmed December poster is the treatment/price source. The user's
+explicit continuation instruction and the November landing's existing terms
+are the source for the separate 5% reward.
 
 Review the page and selected hero offer before merging. Merge/deploy only this
 new route through the existing GitHub Pages workflow; do not overwrite November.
@@ -78,4 +94,8 @@ new route through the existing GitHub Pages workflow; do not overwrite November.
 - Actual LINE submission and production pixel delivery were not performed.
 
 The portable review file is a snapshot: regenerate it after changes instead of
-using it as the editable source. Production assets are the files in this folder.
+using it as the editable source. The existing v1 review artifacts predate the
+LDM 12-minute correction and the confirmed reward continuation; refresh them
+before the next design review. The added reward content has passed source and
+generated-content checks; browser verification of its layout remains pending.
+Production assets are the files in this folder.
