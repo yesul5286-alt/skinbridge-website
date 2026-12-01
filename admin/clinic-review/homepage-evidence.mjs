@@ -125,9 +125,9 @@ export function assessOfficialHtml(clinic,page){
   .replace(/&nbsp;|&#160;/gi," ").replace(/&amp;/gi,"&").replace(/\s+/g," ");
  const flat=norm(clean),name=norm(clinic.clinic_name),phone=digits(clinic.db_phone);
  const nameMatch=name.length>=3&&flat.includes(name);
- const phoneMatch=phone.length>=9&&digits(clean).includes(phone);
+ const phoneMatch=phone.length>=9&&Array.from(clean.matchAll(/(?<!\d)(?:\+?82[-.\s]?|0)\d{1,2}[-.\s]?\d{3,4}[-.\s]?\d{4}(?!\d)/g),m=>digits(m[0])).some(p=>p===phone||p.replace(/^82/,"0")===phone);
  const road=/([가-힣0-9]+(?:대로|로|길))\s*(\d+(?:-\d+)?)/.exec(clinic.db_address||"");
- const streetMatch=Boolean(road&&flat.includes(norm(road[1]+road[2])));
+ const streetMatch=Boolean(road&&Array.from(clean.matchAll(/([가-힣0-9]+(?:대로|로|길))\s*(\d+(?:-\d+)?)(?![\d-])/g),m=>norm(m[1])+":"+m[2]).includes(norm(road[1])+":"+road[2]));
  const confirmed=nameMatch&&(phoneMatch||streetMatch);
  return {status:confirmed?"verified_direct":"not_verified",reason:confirmed?"name_and_independent_contact_on_official_page":"insufficient_official_identity_evidence",
   name_match:nameMatch,phone_match:phoneMatch,street_match:streetMatch,evidence_url:page.url};
