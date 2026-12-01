@@ -84,6 +84,10 @@ button{font:inherit;cursor:pointer}
 .camp .t{font-size:.9rem;line-height:1.45}
 .camp .m{font-size:.76rem;color:var(--muted)}
 .camp:hover .t{color:var(--rose)}
+/* 2026-12-02 체험단 카드 A1: 큰 글씨 = 병원 강점 한 줄(2줄까지), 보조 한 줄, 병원 이름 */
+.camp .t{font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.camp .s{font-size:.76rem;color:var(--muted);line-height:1.45;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.camp .m{border-top:1px solid var(--rule);padding-top:5px;margin-top:2px;color:var(--ink)}
 
 /* clinic card */
 .clinic{width:260px;background:var(--white);border:1px solid #EADDE1;display:flex;flex-direction:column}
