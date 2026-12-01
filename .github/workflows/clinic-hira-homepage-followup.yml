@@ -1,0 +1,80 @@
+name: Skinbridge HIRA homepage remaining candidates (research only)
+on:
+  push:
+    branches:
+      - feature/nonpartner-clinic-review-pilot
+    paths:
+      - admin/clinic-review/verify-remaining-homepages-request-20261202.txt
+
+permissions:
+  contents: write
+
+concurrency:
+  group: skinbridge-hira-remaining-direct-verification
+  cancel-in-progress: false
+
+jobs:
+  verify-remaining-candidates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/nonpartner-clinic-review-pilot
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check source integrity and remaining-candidate accounting
+        run: |
+          set -euo pipefail
+          node --check admin/clinic-review/verify-pending-homepage-candidates.mjs
+          node --test admin/clinic-review/verify-pending-homepage-candidates.test.mjs
+      - name: Verify as-yet-unattempted HIRA clinic websites only
+        shell: bash
+        run: |
+          set -euo pipefail
+          node admin/clinic-review/verify-pending-homepage-candidates.mjs \
+            --verify-limit 200 \
+            --concurrency 4 \
+            --output admin/clinic-review/homepage-scout-results/hira-1000-20261202-followup-146.json
+      - name: Validate report before storing
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --input-type=module -e '
+            import {readFileSync} from "node:fs";
+            const r=JSON.parse(readFileSync("admin/clinic-review/homepage-scout-results/hira-1000-20261202-followup-146.json","utf8"));
+            const s=r.summary||{};
+            if(r.status!=="STAGING_REVIEW_ONLY"||s.originally_unattempted!==146||
+               s.originally_directly_checked!==120||
+               s.skipped_already_verified_in_ledger+s.new_direct_checks+s.still_not_checked!==146||
+               s.new_directly_confirmed+s.new_unverified_or_blocked!==s.new_direct_checks||
+               s.first_pass_ledger_progress_added!==0)throw Error("Invalid follow-up verification accounting");
+            console.log("Validated result: "+JSON.stringify(s));
+          '
+      - name: Commit only independent research report
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'skinbridge-research-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add admin/clinic-review/homepage-scout-results/hira-1000-20261202-followup-146.json
+          if git diff --cached --quiet; then
+            echo "Identical report; no additional commit needed."
+            exit 0
+          fi
+          git commit -m 'research: save direct verification of remaining HIRA homepage candidates'
+          for attempt in 1 2 3; do
+            git fetch origin feature/nonpartner-clinic-review-pilot
+            git rebase origin/feature/nonpartner-clinic-review-pilot
+            if git push origin HEAD:feature/nonpartner-clinic-review-pilot; then
+              echo "Research-only verification report saved."
+              exit 0
+            fi
+            if [[ "$attempt" == "3" ]]; then
+              echo "::error::Safe push rejected; research ledger has not been changed."
+              exit 1
+            fi
+          done
