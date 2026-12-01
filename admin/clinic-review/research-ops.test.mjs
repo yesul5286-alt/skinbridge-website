@@ -9,13 +9,13 @@ const batches=ledger.batches.map(x=>load("./research-batches/"+x.batch_id+".json
 test("research progress is read from 3513 nonpartner clinic source and distinct verified IDs",()=>{
  const v=buildResearchIndex(ledger,batches);
  assert.equal(v.stats.nonpartner_total,3513);
- assert.equal(v.stats.recorded_unique,60);
- assert.equal(v.stats.official_sites,33);
- assert.equal(v.stats.remaining_reported,3453);
+ assert.equal(v.stats.recorded_unique,90);
+ assert.equal(v.stats.official_sites,45);
+ assert.equal(v.stats.remaining_reported,3423);
  assert.equal(v.stats.consistency_ok,true);
- assert.equal(v.stats.batch_count,2);
+ assert.equal(v.stats.batch_count,3);
  assert.equal(v.issues.length,0);
- assert.ok(v.stats.progress_pct>0 && v.stats.progress_pct<2);
+ assert.ok(v.stats.progress_pct>2 && v.stats.progress_pct<3);
 });
 test("missing one batch is a fatal error, not silently a smaller progress report",()=>{
  assert.throws(()=>buildResearchIndex(ledger,batches.slice(0,1)),/누락/);
@@ -24,7 +24,7 @@ test("duplicate hospital IDs are not double counted and flag audit error",()=>{
  const b=structuredClone(batches);
  b[1].records[0].clinic_id=b[0].records[0].clinic_id;
  const v=buildResearchIndex(ledger,b);
- assert.equal(v.stats.recorded_unique,59);
+ assert.equal(v.stats.recorded_unique,89);
  assert.equal(v.stats.consistency_ok,false);
  assert.equal(v.issues.length,1);
 });
@@ -45,7 +45,7 @@ test("queue generator stays read-only and starts first pass at latest recorded c
  const q=await generateQueue({today:"2026-12-02"});
  assert.equal(q.next_first_pass_row_index,70);
  assert.equal(q.nonpartner_total,3513);
- assert.equal(q.summary.recorded_unique,60);
+ assert.equal(q.summary.recorded_unique,90);
  assert.equal(q.followups.retry.length,0);
  assert.equal(q.followups.refresh.length,0);
  assert.equal(q.schema_version,"skinbridge.research-queue.v1");
