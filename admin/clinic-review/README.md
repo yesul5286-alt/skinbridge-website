@@ -81,3 +81,24 @@ node --test admin/clinic-review/core.test.mjs admin/clinic-review/pilot100.test.
 - **현재 자동 실행 불가 조건:** `admin/clinic-review/research-source-worker.mjs`에 실제 공식 홈페이지 검색·대조 구현이 없다. GitHub Actions `workflow_dispatch`는 워크플로 파일이 기본 브랜치에 등록되어야 가능하므로 **별도 승인 없이 main 브랜치에 등록하지 않는다**. 이 두 조건이 충족되기 전에는 무인 3,413곳 전수조사가 가동된 상태가 아니다.
 - 기본 브랜치에는 조사 전용 워크플로 등록만 별도 검토해야 하며, 연구 코드·병원 배치 JSON·운영 DB·홈페이지 디자인을 병합할 필요는 없다. 유료 API, 제3자 사이트 약관을 위반하는 대량 크롤링, 사진 복제·게시, 예약 연계 및 실서비스 배포는 별도 승인이 필요하다.
 - 기존 매시간 ChatGPT 조사 작업은 이 대체 경로가 실제로 작동한다고 검증되기 전까지 무단 중단하거나 완료로 표시하지 않는다. 계획/대기열에 있는 병원은 실조사 완료 건수로 집계하지 않는다.
+
+
+### 공식 홈페이지 후보 탐색·직접검증 처리량 시험 (2026-12-02)
+
+**목적:** 기존 30곳 단위의 수동 검색 호출을 늘리는 대신, **대기 중인 1,000곳의 공식 홈페이지 후보를 1회 공개 데이터 검색으로 선별**하고 그중 최대 **120개 사이트를 한 번의 실행에서 4개씩 병렬 검사**합니다.
+
+- `homepage-candidate-source.mjs`: 서울 범위 OpenStreetMap(Overpass) 공개정보에서 **웹사이트 태그가 있는 의료기관 후보**를 한 번만 조회, 원본 DB의 이름/전화와 GPS 위치 250m 이내 대조. 이름 또는 전화 일치하지 않으면 제외. 결과는 *공식 사이트 후보*일 뿐 검증된 정보가 아닙니다.
+- `homepage-evidence.mjs`: 공개 DNS인지 확인, robots.txt 제한 준수, 웹사이트 직접 HTML 확인, 병원명 + 독립적인 주소/전화가 함께 있을 때만 `verified_direct`로 반환. 403/502/접속불가 등은 미확인으로 유지합니다. 병원 홈페이지의 동적 JS 사이트는 자동 확인에 실패할 수 있습니다.
+- `run-homepage-throughput.mjs`: 전체 1,000곳 코호트에서 이미 조사한 고유 ID를 제외한 뒤 한 번에 후보를 선별하여 최대 120개 URL을 동시 검증하고, **원장과 구분된 연구 리포트**만 출력합니다. 의료서비스 품질 평가, 환자 유치 자격·예약 승인 아님.
+- `.github/workflows/clinic-homepage-throughput.yml`: 실행 요청 파일이 작업 브랜치에 생성될 때 **1회에 한해** 실행. 후보/검증 결과 리포트만 `homepage-scout-results/`에 저장하며 `tw/data/dir.json`, `research-ledger-v1.json` 및 `main`은 변경하지 않습니다. 공식 URL 직접검증된 결과도 원장 반영 전 중복·지점 확인 및 검수가 필요합니다.
+- **출처/저작권:** OSM © OpenStreetMap contributors, Open Database License (ODbL): https://www.openstreetmap.org/copyright . 공개 데이터의 사이트 URL 태그는 어디까지나 발견 후보; 환자·의료광고 정보로 직접 사용 금지. 재배포할 경우 ODbL 의무 검토.
+- **네이버 검색 API는 사용하지 않음:** 2026-09-07 이후 검색 API 약관은 검색결과 저장/AI 활용/수익목적 등 제약이 있으므로 본 병원 DB 구축의 자동 검색 소스로 사용하지 않습니다. https://developers.naver.com/products/terms/
+- **속도 KPI:** "대상 대조 / 후보 발견 / URL 직접 접근 시도 / 독립 근거로 공식 확인"을 서로 다른 지표로 기록. 배치 설정 변경만으로 실제 검증량이 증가했다고 주장하지 않음.
+- **안전:** 한 번의 OSM API 공개 추출만 시도하며 사이트 방문은 최대 4개 병렬·최대 120개. robots.txt, 공개 주소 검증, 요청 시간/문서 크기 제한을 우회하지 않습니다. 무료 데이터 서비스의 공유자원 제한에 걸리면 중단하고 오류 기록을 보존합니다. 이 실행에는 시설사진 수집/인스타그램 자동검증을 포함하지 않습니다.
+
+```sh
+node --test admin/clinic-review/homepage-throughput.test.mjs
+node admin/clinic-review/run-homepage-throughput.mjs --output /tmp/skinbridge-homepage-throughput.json --verify-limit 120 --concurrency 4
+```
+
+**주의:** 이 파일은 조사 엔진 시험 실행이 실제로 1,000곳의 최종 검증을 마쳤다는 뜻이 아닙니다. 공식 사이트가 확인되지 않은 곳은 미확인으로 유지하고, 운영정보 변경은 별도 승인받아야 합니다.
