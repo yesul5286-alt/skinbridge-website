@@ -1,0 +1,79 @@
+name: Skinbridge clinic research - resumable (staging)
+on:
+  workflow_dispatch:
+    inputs:
+      run_mode:
+        description: "check = audit only; continue = run verified source worker"
+        required: true
+        default: check
+        type: choice
+        options:
+          - check
+          - continue
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: skinbridge-clinic-research-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  research:
+    if: github.ref == 'refs/heads/feature/nonpartner-clinic-review-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/nonpartner-clinic-review-pilot
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Check source integrity and existing research
+        id: before
+        shell: bash
+        run: |
+          set -euo pipefail
+          node --test admin/clinic-review/research-continuation.test.mjs
+          node admin/clinic-review/research-continuation.mjs > /tmp/skinbridge-before.json
+          cat /tmp/skinbridge-before.json
+          node -e "const s=require('/tmp/skinbridge-before.json'); process.exit(s.status==='COMPLETE'?0:0)"
+      - name: Run official-source verifier once
+        if: inputs.run_mode == 'continue'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! -f admin/clinic-review/research-source-worker.mjs ]]; then
+            echo "::error::Official source verification worker is NOT connected. No clinics will be marked researched."
+            exit 1
+          fi
+          node admin/clinic-review/research-source-worker.mjs --batch-size 30 --one-batch
+          node admin/clinic-review/research-continuation.mjs > /tmp/skinbridge-after.json
+          node -e "const a=require('/tmp/skinbridge-before.json'),b=require('/tmp/skinbridge-after.json');if(b.checkpoint.processed<=a.checkpoint.processed){console.error('NO_VERIFIED_PROGRESS');process.exit(1)} if(b.checkpoint.source_sha!==a.checkpoint.source_sha)process.exit(1)"
+      - name: Commit research-only checkpoint
+        if: inputs.run_mode == 'continue'
+        shell: bash
+        run: |
+          set -euo pipefail
+          git status --short
+          git add admin/clinic-review/research-ledger-v1.json admin/clinic-review/research-batches/
+          git diff --cached --quiet && { echo "::error::No committed research artifacts"; exit 1; }
+          git -c user.name='skinbridge-research-bot' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'research: persist verified clinic batch and checkpoint'
+          git push origin HEAD:feature/nonpartner-clinic-review-pilot
+      - name: Continue with next verified batch
+        if: inputs.run_mode == 'continue'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          node -e "const b=require('/tmp/skinbridge-after.json');if(b.checkpoint.remaining===0){console.log('COMPLETE');process.exit(0)}"
+          if node -e "const b=require('/tmp/skinbridge-after.json');process.exit(b.checkpoint.remaining===0?0:1)"; then
+            echo "All first-pass records committed. Stopping."
+          else
+            gh workflow run clinic-research-resumable.yml --ref feature/nonpartner-clinic-review-pilot -f run_mode=continue
+          fi
