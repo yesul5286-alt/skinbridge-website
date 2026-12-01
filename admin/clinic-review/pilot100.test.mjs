@@ -23,7 +23,9 @@ test("new 100: source evidence and old DB time separation",()=>{
   for(const f of r.fields){assert.ok(f.source_url?.startsWith("https://")||f.source_url?.startsWith("http://"));
     assert.ok(f.evidence_grade);if(f.key.startsWith("hours."))officialHours++;
   }
-  if(r.existing_db.hours_source) assert.ok(["hira","web"].includes(r.existing_db.hours_source));
+  // Existing DB sources can be first- or third-party; they remain reference-only
+  // and are never elevated to official evidence by this importer.
+  if(r.existing_db.hours_source) assert.ok(["hira","web","creatrip","visuvisu"].includes(r.existing_db.hours_source));
  }
  assert.equal(verified,23);assert.equal(unknown,77);assert.ok(officialHours>100);
  const review=buildReview(dir,inp);assert.equal(makeApprovalExport(review).approved.length,0);
@@ -34,4 +36,31 @@ test("CSV imports into existing UI without any automatic approvals",()=>{
  const review=buildReview(dir,rows);
  assert.equal(review.records.filter(r=>r.match_status!=="matched").length,0);
  assert.equal(makeApprovalExport(review).approved.length,0);
+});
+
+test("official-site evidence rule prevents unverified or third-party field approval",()=>{
+ const base=inp.records.find(r=>r.website_status==="official_site_checked"&&r.fields.some(f=>f.key.startsWith("hours.")));
+ assert.ok(base);
+ const stale=structuredClone(base);
+ stale.website_status="unverified";
+ let review=buildReview(dir,[stale]);
+ assert.equal(review.records[0].match_status,"matched");
+ assert.ok(review.records[0].fields.every(f=>!f.reviewable));
+ const wrong=structuredClone(base);
+ const field=wrong.fields.find(f=>f.key.startsWith("hours."));
+ field.source_url="https://unrelated-directory.example.com/clinic";
+ review=buildReview(dir,[wrong]);
+ const candidate=review.records[0].fields.find(f=>f.key===field.key);
+ assert.equal(candidate.reviewable,false);
+ assert.match(candidate.reason,/도메인/);
+});
+test("CSV preserves official time/category values without automatic approvals",()=>{
+ const rows=parseCsv(csv);
+ const web=rows.find(r=>r["홈페이지 판정"]==="official_site_checked"&&r["월"]);
+ assert.ok(web);
+ const rev=buildReview(dir,[web]);
+ const mon=rev.records[0].fields.find(f=>f.key==="hours.mon");
+ assert.ok(mon && mon.value && mon.source_url);
+ assert.equal(mon.decision,"pending");
+ assert.equal(makeApprovalExport(rev).approved.length,0);
 });
