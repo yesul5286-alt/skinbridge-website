@@ -64,3 +64,37 @@ test("CSV preserves official time/category values without automatic approvals",(
  assert.equal(mon.decision,"pending");
  assert.equal(makeApprovalExport(rev).approved.length,0);
 });
+
+test("all 100 clinics have exactly one photo slot, and unresolved rights block publication",()=>{
+ const candidates=inp.records.filter(r=>r.representative_photo?.candidate_url);
+ assert.equal(inp.records.length,100);
+ assert.equal(inp.records.filter(r=>r.representative_photo).length,100);
+ assert.equal(candidates.length,2);
+ assert.equal(inp.records.filter(r=>r.representative_photo.selection_status==="not_checked").length,98);
+ assert.equal(new Set(candidates.map(r=>r.representative_photo.candidate_url)).size,2);
+ for(const r of candidates){
+   const photo=r.representative_photo;
+   assert.equal(photo.rights_status,"unverified");
+   assert.ok(photo.source_page_url.startsWith("https://"));
+   assert.equal(photo.permission_evidence_url,"");
+   const review=buildReview(dir,[r]);
+   const field=review.records[0].fields.find(f=>f.key==="representative_photo");
+   assert.ok(field);
+   assert.equal(field.reviewable,false);
+   assert.match(field.reason,/상업적 이용 허가/);
+   assert.throws(()=>setDecision(review,r.clinic_id,"representative_photo","approved"));
+ }
+});
+test("reviewer CSV includes representative photo metadata without auto-approval",()=>{
+ const rows=parseCsv(csv);
+ assert.equal(rows.length,100);
+ assert.ok(Object.hasOwn(rows[0],"대표사진 후보 URL"));
+ assert.ok(Object.hasOwn(rows[0],"대표사진 사용권 상태"));
+ const photoRow=rows.find(r=>r["대표사진 조사 상태"]==="candidate_found");
+ assert.ok(photoRow);
+ const review=buildReview(dir,[photoRow]);
+ const field=review.records[0].fields.find(f=>f.key==="representative_photo");
+ assert.ok(field);
+ assert.equal(field.reviewable,false);
+ assert.equal(makeApprovalExport(review).approved.length,0);
+});
