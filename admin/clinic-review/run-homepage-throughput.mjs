@@ -95,7 +95,7 @@ function getOptions(argv){
   o[argv[i].slice(2)]=argv[++i];
  }
  const n=(name,fallback,max)=>{const v=o[name]==null?fallback:Number(o[name]);if(!Number.isInteger(v)||v<1||v>max)throw Error("Invalid "+name);return v;};
- return {osmFile:o["osm-file"],hiraFile:o["hira-file"],output:o.output||"/tmp/skinbridge-homepage-throughput.json",
+ return {osmFile:o["osm-file"],hiraFile:o["hira-file"],source:o.source||"hira",output:o.output||"/tmp/skinbridge-homepage-throughput.json",
   verifyLimit:n("verify-limit",120,1000),concurrency:n("concurrency",4,6)};
 }
 async function main(){
@@ -118,7 +118,9 @@ async function main(){
  try{
   if(opts.hiraFile)hira=JSON.parse(await readFile(resolve(opts.hiraFile),"utf8"));
   else if(process.env.HIRA_SERVICE_KEY)hira=await fetchHiraSeoul({serviceKey:process.env.HIRA_SERVICE_KEY});
-  else osm=opts.osmFile?JSON.parse(await readFile(resolve(opts.osmFile),"utf8")):await queryOsm();
+  else if(opts.osmFile)osm=JSON.parse(await readFile(resolve(opts.osmFile),"utf8"));
+  else if(opts.source==="osm")osm=await queryOsm();
+  else throw Error("HIRA_SERVICE_KEY_NOT_CONFIGURED; explicitly select --source osm only for one-off fallback");
  }
  catch(e){
   const report={schema_version:"skinbridge.homepage-throughput-review.v1",
