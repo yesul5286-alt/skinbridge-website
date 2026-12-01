@@ -231,3 +231,78 @@ function chips(list, cur, key){
 function section(en, title, more, body){
   return `<section class="sec"><div class="sh"><div><span class="en">${en}</span><h2>${title}</h2></div>${more ? `<a href="${more}">更多 →</a>` : ""}</div>${body}</section>`;
 }
+
+/* ===== 유입 경로·전환 추적 (2026-12-02, 설계: side-session-notes tracking-design-20261202.md) =====
+   - 처음 들어온 경로를 localStorage 'sb-src'에 30일 보관. 광고 클릭(fbclid·gclid)이나 utm_source가 새로 오면 덮어씀.
+   - sbSrc(): 예약·체험단 제출 때 서버 'src' 칸(시트 41번째 '유입')으로 보낼 한 줄. action=want(名錄)의 src와는 다른 값이니 거기엔 보내지 않음.
+   - sbTrack(name, params): Meta 픽셀·GA4. ID가 비어 있으면 아무것도 안 보냄. 운영 주소에서만, ?preview 면 꺼짐.
+     name: page_view / view_clinic {clinic} / search {q} / line {page} / form_start / login_start / Lead {clinic, type, id}
+   - 메타는 의료 분야 제한이 있어 병원 ID 말고는 보내지 않음(시술명·고민·검색어 X). 클릭 ID 원문은 저장하지 않음(종류만). */
+const SB_PIXEL_ID = "";   // 스킨브릿지 메타 픽셀 ID (셀레나 픽셀과 분리, 사용자에게 받으면 넣기)
+const SB_GA4_ID = "";     // GA4 측정 ID "G-…"
+const SB_TRACK_ON = /(^|\.)skinbridgekorea\.com$/.test(location.hostname) && !/[?&]preview\b/.test(location.search);
+const SB_SRC_KEY = "sb-src", SB_SRC_MS = 30 * 864e5;
+function sbTagOf(o){
+  const PAID = ["cpc", "ppc", "paid", "paid_social", "paidsocial", "ads", "ad", "paidsearch", "paid_search"];
+  const s = o.s || "", m = o.m || "", ref = o.ref || "";
+  if (o.ck === "gclid" || (s === "google" && PAID.includes(m))) return "#G";
+  if (["meta", "facebook", "fb", "ig", "instagram", "threads"].includes(s) && PAID.includes(m)) { const d = String(o.ct || "").replace(/\D/g, ""); return d.length >= 4 ? "#M" + d.slice(-4) : "#M"; }
+  if (s === "threads" || /(^|\.)threads\.(net|com)$/.test(ref)) return "#TH";
+  if (s === "ig" || s === "instagram" || /(^|\.)instagram\.com$/.test(ref)) return "#IG";
+  if (s === "fb" || s === "facebook" || /(^|\.)(facebook|fb|messenger)\.com$/.test(ref)) return "#FB";
+  if (s === "line" || /(^|\.)line\.me$/.test(ref)) return "#LINE";
+  if (o.ck === "fbclid") return "#M";
+  if (/(^|\.)google\./.test(ref)) return "#SEO";
+  return "#W";
+}
+function sbSrcRead(){
+  try { const o = JSON.parse(localStorage.getItem(SB_SRC_KEY)); if (o && o.t && Date.now() - Date.parse(o.t) < SB_SRC_MS) return o; } catch (_) {}
+  return null;
+}
+(function sbSrcRecord(){
+  try {
+    const q = new URLSearchParams(location.search);
+    const g = k => (q.get(k) || "").trim().slice(0, 60);
+    const ck = ["gclid", "gbraid", "wbraid"].some(k => q.get(k)) ? "gclid" : q.get("fbclid") ? "fbclid" : "";
+    let ref = ""; try { ref = new URL(document.referrer).hostname.toLowerCase(); } catch (_) {}
+    if (/(^|\.)skinbridgekorea\.com$/.test(ref) || ref === location.hostname || /^access\.line\.me$|^liff\./.test(ref)) ref = "";  // 사이트 안 이동·LINE 로그인 복귀 제외
+    const o = { s: g("utm_source").toLowerCase(), m: g("utm_medium").toLowerCase(), c: g("utm_campaign"), ct: g("utm_content"), ck, ref,
+                lp: (location.pathname + location.hash).slice(0, 60), t: new Date().toISOString() };
+    o.tag = sbTagOf(o);
+    const old = sbSrcRead();
+    if (!old || ck || o.s) localStorage.setItem(SB_SRC_KEY, JSON.stringify(o));
+  } catch (_) {}
+})();
+function sbSrc(){
+  const o = sbSrcRead(); if (!o) return "";
+  const clean = v => String(v || "").replace(/[|=\s]+/g, " ").trim();
+  return ["tag", "s", "m", "c", "ct", "ck", "ref", "lp", "t"].filter(k => o[k]).map(k => k + "=" + clean(o[k])).join("|").slice(0, 300);
+}
+let sbTrackReady = false;
+function sbTrackInit(){
+  if (sbTrackReady) return; sbTrackReady = true;
+  if (SB_PIXEL_ID) {
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
+    fbq("init", SB_PIXEL_ID);
+  }
+  if (SB_GA4_ID) {
+    const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(SB_GA4_ID); document.head.appendChild(s);
+    window.dataLayer = window.dataLayer || []; window.gtag = function(){ dataLayer.push(arguments); };
+    gtag("js", new Date()); gtag("config", SB_GA4_ID, { send_page_view: false });
+  }
+}
+function sbTrack(name, p){
+  if (!SB_TRACK_ON || !(SB_PIXEL_ID || SB_GA4_ID)) return;
+  try {
+    sbTrackInit(); p = p || {};
+    const fb = (...a) => { if (SB_PIXEL_ID && window.fbq) fbq(...a); };
+    const ga = (ev, x) => { if (SB_GA4_ID && window.gtag) gtag("event", ev, x || {}); };
+    const tag = (sbSrcRead() || {}).tag || "";
+    if (name === "page_view") { fb("trackSingle", SB_PIXEL_ID, "PageView"); ga("page_view", { page_location: location.href, page_title: document.title }); }
+    else if (name === "view_clinic") { fb("trackSingle", SB_PIXEL_ID, "ViewContent", { content_ids: [p.clinic], content_type: "product" }); ga("view_item", { items: [{ item_id: p.clinic }] }); }
+    else if (name === "search") { fb("trackSingle", SB_PIXEL_ID, "Search"); ga("search", { search_term: String(p.q || "").slice(0, 60) }); }
+    else if (name === "line") { fb("trackSingle", SB_PIXEL_ID, "Contact"); ga("contact_line", { page: p.page || "", src_tag: tag }); }
+    else if (name === "Lead") { fb("trackSingle", SB_PIXEL_ID, "Lead", { content_ids: [p.clinic || ""] }, p.id ? { eventID: String(p.id) } : undefined); ga("generate_lead", { clinic: p.clinic || "", lead_type: p.type || "", src_tag: tag }); }
+    else { fb("trackSingleCustom", SB_PIXEL_ID, name); ga(name, {}); }
+  } catch (_) {}
+}
