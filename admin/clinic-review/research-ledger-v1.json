@@ -43,7 +43,14 @@
     },
     "fallback": "Exhaust a higher priority tier, then use remaining slots for lower tiers. Ultimately all 3513 unpartnered clinic IDs must be processed.",
     "priority_integrity": "Build completed ID set from all batch records, select from 3513 nonpartner IDs only, preserve source SHA, do not double count. 'aesthetic name candidate' is not a verified medical category.",
-    "next_row_index_semantics": "Legacy contiguous DB scan checkpoint for audit only; never select next batch using cursor when priority_mode active. Do not set this checkpoint to highest priority-selected row index."
+    "next_row_index_semantics": "Legacy contiguous DB scan checkpoint for audit only; never select next batch using cursor when priority_mode active. Do not set this checkpoint to highest priority-selected row index.",
+    "full_census_queue_path": "admin/clinic-review/full-census-queue-20261202.json",
+    "bulk_queue_scope": 3423,
+    "bulk_queue_semantics": "All 3423 targets are queued, none are counted researched until official-source research batch committed and ledger updated.",
+    "max_batches_per_automation_run": 4,
+    "effective_batch_target": "Up to 120 clinics per run in four independently committed 30-clinic sub-batches IF source verification and tool limits permit; quality before speed.",
+    "queue_deduplication": "Before each batch, remove all clinic IDs already present in committed research batches; never advance counts from queue snapshot alone.",
+    "execution_limits": "Pause/record reason on rate limits, access restrictions, incomplete source verification, or unavailable search; do not auto-publish or treat search snippets as evidence."
   },
   "batches": [
     {
@@ -86,5 +93,5 @@
       "at": "2026-12-02"
     }
   ],
-  "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance.\n2026-12-02: Whole-directory objective retained, with website-usefulness priority 18 dermatologist-name + 8 aesthetic-name-candidate (unverified) + 4 plastic-surgery-name per 30-clinic batch. Priority queue is a discovery order, not medical advertising classification or a change to the approved site design."
+  "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance.\n2026-12-02: Whole-directory objective retained, with website-usefulness priority 18 dermatologist-name + 8 aesthetic-name-candidate (unverified) + 4 plastic-surgery-name per 30-clinic batch. Priority queue is a discovery order, not medical advertising classification or a change to the approved site design.\n2026-12-02: User requested all unresearched 3423 clinics at once. Registered full-census queue; this is NOT research completion. Continue bounded, resumable research and verification. Do not inflate progress from queue entries."
 }
