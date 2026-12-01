@@ -40,6 +40,15 @@ node admin/clinic-review/run-facility-photo-scout.mjs \
 - **검수와 저작권**: 후보 URL을 발견한 것만으로 상업적 복제/재호스팅/직접 링크 허가가 생기지 않습니다. 실제 이미지 시각 검수와 이용 허가 증빙을 마치기 전에는 관리자 승인 및 홈페이지 게재를 차단합니다. 실물 사진이 불명확하면 `not_found`로 남기며 생성/임의 대체하지 않습니다.
 - **쓰기 위치**: `--output`과 `--csv-output`은 새로운 검수용 파일을 만들어야 합니다. 기존 원본 JSON/CSV와 `tw/data/dir.json`은 덮어쓰지 않습니다. GitHub main 병합·배포·실서비스 업로드는 하지 않습니다.
 
+### 조사 진행률·재검색·갱신 상태
+
+- `admin/clinic-review/research-dashboard.html`은 **GitHub 작업 브랜치의 조사 원장과 배치 JSON을 읽기만 하는** 관리자 검수용 대시보드입니다. 사이트 메인 디자인이나 운영 DB에는 영향을 주지 않습니다.
+- 대시보드에서 비제휴 표시 전체 병원 수, 고유 ID 기준 조사 완료/남은 수, 공식 홈페이지·시술·진료시간·공식 인스타그램·사진 후보 확보 수를 별도로 표시합니다.
+- `research-ops.mjs`는 미확인 홈페이지 **7일 이상 경과 후 재검색**, 공식 사이트 정보 **30일 이상 경과 후 재검토**, 시술·진료시간·사진·공식 인스타그램 누락 보완, 지점·주소 불일치 수동 검수 대상을 구분합니다. 이는 작업 추천 목록이며 실제 검증을 수행했다고 뜻하지 않습니다.
+- `node admin/clinic-review/research-queue.mjs`로 원장의 진행률과 재검토 추천 대상을 확인할 수 있고, `--json` 옵션으로 자동화 처리용 JSON을 출력할 수 있습니다. 재검색 후 원본 조사 배치를 덮어쓰거나 기존 기본조사 완료 수를 중복으로 올리면 안 됩니다.
+- 기존 `Skinbridge 비제휴 병원 자동조사`의 **시간별 작업 프롬프트**에 이 큐를 참고하도록 추가했습니다. 공식 홈페이지 검증·결과 기록은 자동조사의 각 회차에서 수행되며, 현재 저장소에 사이트 무단 스크래핑/자동 배포를 위한 별도 GitHub Actions 주기 실행기는 없습니다.
+- GitHub의 **Draft PR #5** 범위에서 구현·검증 중이며 별도 승인 전에는 운영 main 병합·실사이트 공개·사진 게시를 하지 않습니다.
+
 ### 주의
 - **운영 DB·홈페이지·Google Sheet·Apps Script를 자동 수정하지 않습니다.** 승인 JSON도 운영에 직접 적용 가능한 패치가 아닙니다. 실제 반영은 별도 서버측 검증·관리자 승인 및 배포 검토가 필요합니다.
 - 이 페이지는 GitHub Pages에 포함되어 접근할 수 있게 될 경우 URL을 아는 사람이 열 수 있습니다. 현재는 별도 계정 로그인/권한 부여를 구현하지 않았으므로 **환자 개인정보·계약서·미공개 사진/가격**을 입력하지 마세요. 파일 입력은 브라우저 메모리에서만 처리하고 서버에 전송하지 않습니다.
@@ -50,7 +59,7 @@ node admin/clinic-review/run-facility-photo-scout.mjs \
 
 ## 품질 확인
 ```sh
-node --test admin/clinic-review/core.test.mjs admin/clinic-review/pilot100.test.mjs
+node --test admin/clinic-review/core.test.mjs admin/clinic-review/pilot100.test.mjs admin/clinic-review/facility-photo-scout.test.mjs admin/clinic-review/research-ops.test.mjs
 ```
 
 ## 이후 적용 단계 (이번 PR 범위 밖)
