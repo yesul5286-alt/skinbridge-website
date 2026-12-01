@@ -1,0 +1,1097 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "batch_id": "20261201_priority0044",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "collected_at": "2026-12-01",
+  "status": "research_saved_needs_review",
+  "records": [
+    {
+      "row_index": 1539,
+      "clinic_id": "78e406a4",
+      "clinic_name": "라르떼의원",
+      "db_reference": {
+        "district_zh": "江西區",
+        "dong": "화곡동",
+        "phone": "02-2604-0100",
+        "address": "서울특별시 강서구 강서로 161, 4,5층 (화곡동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://larte.kr/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://larte.kr/",
+          "evidence_url": "http://larte.kr/",
+          "status": "not_verified",
+          "reason": "insufficient_official_identity_evidence",
+          "name_match": false,
+          "phone_match": false,
+          "street_match": false,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: insufficient_official_identity_evidence; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2232,
+      "clinic_id": "305ada21",
+      "clinic_name": "스타1 의원",
+      "db_reference": {
+        "district_zh": "西大門區",
+        "dong": "홍제동",
+        "phone": "02-3217-6500",
+        "address": "서울특별시 서대문구 통일로 415, 1,지하1층 (홍제동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.styleps.co.kr/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://www.styleps.co.kr/",
+          "evidence_url": null,
+          "status": "not_verified",
+          "reason": "robots_unavailable_403",
+          "name_match": null,
+          "phone_match": null,
+          "street_match": null,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: robots_unavailable_403; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1482,
+      "clinic_id": "c4c1f7da",
+      "clinic_name": "라르떼의원",
+      "db_reference": {
+        "district_zh": "江北區",
+        "dong": "번동",
+        "phone": "02-907-3700",
+        "address": "서울특별시 강북구 도봉로 320, 3층 (번동, 제이제이타워)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://larte.kr/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://larte.kr/",
+          "evidence_url": "http://larte.kr/",
+          "status": "not_verified",
+          "reason": "insufficient_official_identity_evidence",
+          "name_match": false,
+          "phone_match": false,
+          "street_match": false,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: insufficient_official_identity_evidence; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2755,
+      "clinic_id": "0e65ecfb",
+      "clinic_name": "베르니포레의원",
+      "db_reference": {
+        "district_zh": "城東區",
+        "dong": "성수동1가",
+        "phone": "02-355-0117",
+        "address": "서울특별시 성동구 서울숲2길 32-14, B107호 (성수동1가, 갤러리아포레)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.verniclinic.co.kr/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://www.verniclinic.co.kr/",
+          "evidence_url": "http://www.verniclinic.co.kr/",
+          "status": "not_verified",
+          "reason": "insufficient_official_identity_evidence",
+          "name_match": false,
+          "phone_match": false,
+          "street_match": false,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: insufficient_official_identity_evidence; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1403,
+      "clinic_id": "ee18d036",
+      "clinic_name": "라임의원",
+      "db_reference": {
+        "district_zh": "江東區",
+        "dong": "고덕동",
+        "phone": "02-442-2119",
+        "address": "서울특별시 강동구 고덕로 391, 7층 (고덕동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "https://www.gd-lime.com/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "https://www.gd-lime.com/",
+          "evidence_url": null,
+          "status": "not_verified",
+          "reason": "http_404",
+          "name_match": null,
+          "phone_match": null,
+          "street_match": null,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: http_404; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1543,
+      "clinic_id": "310aee60",
+      "clinic_name": "맑은얼굴의원",
+      "db_reference": {
+        "district_zh": "江西區",
+        "dong": "화곡동",
+        "phone": "02-2698-3011",
+        "address": "서울특별시 강서구 강서로 177, 영빌딩 5층 501호 (화곡동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.cleanface.co.kr/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://www.cleanface.co.kr/",
+          "evidence_url": null,
+          "status": "not_verified",
+          "reason": "robots_unavailable_403",
+          "name_match": null,
+          "phone_match": null,
+          "street_match": null,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: robots_unavailable_403; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1405,
+      "clinic_id": "80375307",
+      "clinic_name": "러브미의원",
+      "db_reference": {
+        "district_zh": "江東區",
+        "dong": "천호동",
+        "phone": "02-486-4326",
+        "address": "서울특별시 강동구 올림픽로 653, 4층 (천호동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.happymi.com/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://www.happymi.com/",
+          "evidence_url": "http://www.happymi.com/",
+          "status": "not_verified",
+          "reason": "insufficient_official_identity_evidence",
+          "name_match": false,
+          "phone_match": false,
+          "street_match": false,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: insufficient_official_identity_evidence; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 100,
+      "clinic_id": "32f0ba5a",
+      "clinic_name": "김인섭의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "개포동",
+        "phone": "02-529-4318",
+        "address": "서울특별시 강남구 논현로 64, 삼우빌딩 3층 (개포동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.kimclinic.net/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://www.kimclinic.net/",
+          "evidence_url": "http://www.kimclinic.net/",
+          "status": "not_verified",
+          "reason": "insufficient_official_identity_evidence",
+          "name_match": false,
+          "phone_match": false,
+          "street_match": false,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: insufficient_official_identity_evidence; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2035,
+      "clinic_id": "58b22660",
+      "clinic_name": "미소앤유의원",
+      "db_reference": {
+        "district_zh": "銅雀區",
+        "dong": "사당동",
+        "phone": "02-523-3575",
+        "address": "서울특별시 동작구 사당로 230-1, 4층 (사당동, 미래빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.minuclinic.com/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://www.minuclinic.com/",
+          "evidence_url": "http://www.minuclinic.com/",
+          "status": "not_verified",
+          "reason": "insufficient_official_identity_evidence",
+          "name_match": false,
+          "phone_match": false,
+          "street_match": false,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: insufficient_official_identity_evidence; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3257,
+      "clinic_id": "03420c9b",
+      "clinic_name": "연세사랑의원",
+      "db_reference": {
+        "district_zh": "恩平區",
+        "dong": "응암동",
+        "phone": "02-375-7585",
+        "address": "서울특별시 은평구 응암로22길 28-6, 3층 (응암동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://cafe.daum.net/pelvicalignment",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://cafe.daum.net/pelvicalignment",
+          "evidence_url": null,
+          "status": "not_verified",
+          "reason": "robots_unavailable_403",
+          "name_match": null,
+          "phone_match": null,
+          "street_match": null,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: robots_unavailable_403; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2102,
+      "clinic_id": "7cb88155",
+      "clinic_name": "리버스의원",
+      "db_reference": {
+        "district_zh": "麻浦區",
+        "dong": "동교동",
+        "phone": "02-1544-0890",
+        "address": "서울특별시 마포구 양화로 165, 상진빌딩 13층 (동교동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.reverseclinic.com/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://www.reverseclinic.com/",
+          "evidence_url": null,
+          "status": "not_verified",
+          "reason": "robots_unavailable_403",
+          "name_match": null,
+          "phone_match": null,
+          "street_match": null,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: robots_unavailable_403; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1415,
+      "clinic_id": "a766b914",
+      "clinic_name": "미리의원",
+      "db_reference": {
+        "district_zh": "江東區",
+        "dong": "천호동",
+        "phone": "470-1175",
+        "address": "서울특별시 강동구 올림픽로 651, 4층 (천호동, 예경빌딩)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.mipretty.co.kr/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://www.mipretty.co.kr/",
+          "evidence_url": null,
+          "status": "not_verified",
+          "reason": "robots_unavailable_403",
+          "name_match": null,
+          "phone_match": null,
+          "street_match": null,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: robots_unavailable_403; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 126,
+      "clinic_id": "13d2c11b",
+      "clinic_name": "노블앤코의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-6247-3100",
+        "address": "서울특별시 강남구 강남대로 422, 10층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.noblenco.com/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://www.noblenco.com/",
+          "evidence_url": null,
+          "status": "not_verified",
+          "reason": "robots_unavailable_403",
+          "name_match": null,
+          "phone_match": null,
+          "street_match": null,
+          "checked_at": "2026-12-01T23:10:29.607Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: robots_unavailable_403; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-01",
+      "last_checked_at": "2026-12-01T23:10:29.607Z",
+      "publication_status": "not_published"
+    }
+  ],
+  "stats": {
+    "nonpartner_processed": 13,
+    "website_verified": 0,
+    "website_candidates": 13,
+    "hours_verified": 0,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  }
+}
