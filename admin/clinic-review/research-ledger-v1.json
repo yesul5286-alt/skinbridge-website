@@ -13,12 +13,12 @@
   "progress": {
     "next_row_index": 70,
     "inspected_rows": 70,
-    "nonpartner_processed": 856,
-    "nonpartner_remaining": 2657,
+    "nonpartner_processed": 877,
+    "nonpartner_remaining": 2636,
     "official_homepage_verified": 683,
     "official_instagram_verified": 8,
     "photo_candidate_found": 3,
-    "last_batch": "20261202_priority0038",
+    "last_batch": "20261201_priority0039",
     "completed": false
   },
   "run_policy": {
@@ -524,6 +524,19 @@
       "photo_candidate_found": 0,
       "source": "web search discovery + direct official-site check (name + phone/address on clinic page)",
       "at": "2026-12-02"
+    },
+    {
+      "batch_id": "20261201_priority0039",
+      "path": "admin/clinic-review/research-batches/20261201_priority0039.json",
+      "nonpartner_processed": 21,
+      "website_verified": 0,
+      "website_candidates": 21,
+      "hours_verified": 0,
+      "services_verified": 0,
+      "instagram_verified": 0,
+      "photo_candidate_found": 0,
+      "at": "2026-12-01",
+      "source": "HIRA URL snapshot and independent site attempts"
     }
   ],
   "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance.\n2026-12-02: Whole-directory objective retained, with website-usefulness priority 18 dermatologist-name + 8 aesthetic-name-candidate (unverified) + 4 plastic-surgery-name per 30-clinic batch. Priority queue is a discovery order, not medical advertising classification or a change to the approved site design.\n2026-12-02: User requested all unresearched 3423 clinics at once. Registered full-census queue; this is NOT research completion. Continue bounded, resumable research and verification. Do not inflate progress from queue entries.\n2026-12-02: Added partial batch of six priority targets with official identity evidence; 1 network homepage confirmed, no clinic-specific time/IG/photos validated. 3417 still awaiting first pass.\n2026-12-02: Four new first-pass clinic records saved from direct official sources. One original DB mismatch explicitly flagged. Remaining 3413; not all verified.\n2026-12-02: 20 additional first-pass clinic records committed with 6 direct official website checks, 8 unverified official site candidates (blocked/inaccessible), 14 without direct clinic-site verification. 5 clinic-specific hours/services found; photo rights and IG not verified. Original directory and production untouched.\n2026-12-02: Homepage-first first-pass batch priority0005 committed for 30 unique nonpartner IDs. 8 official clinic websites opened, 7 additional candidate URLs not confirmed, 15 no verified website. Official-page-linked Instagram URLs recorded but profiles inaccessible. Conflicting DB contacts/buildings and overseas visitor pricing flagged. Remaining 3363; operation main not touched.\n2026-12-02: User requested 1000 next clinics. First 30 official-site-first clinic searches committed as priority0006 (8 verified official pages, 13 unverified candidates). No unscreened clinics counted, no photo rights or booking status presumed.\n2026-12-02: Next 30 homepage-first clinic names and addresses searched and committed as priority0007. 2 official sites (21성형외과 / 톡스앤필 관악 network branch) verified, five website candidates unverified; remainder not verified, no photo/IG rights/booking claims.\n2026-12-02: User restarted first-pass research. Added 20 fresh ID-checked clinics with 4 directly corroborated official site pages and 16 URL candidates/unverified. HIRA-listed pureen.co.kr currently an unrelated eco laundry products site; flag stale URL, never publish as clinic. Existing operational DB, approvals, design and photos untouched.\n2026-12-02 immediate user-triggered 12-clinic research: 3 direct clinic-owned site verifications, 7 site candidates, 2 no site found; HIRA identity matched separately. No official IG or image rights. Saved only research branch. Remaining 2894.\n2026-12-02 immediate continuation 18 clinics: 7 verified direct official web pages, 6 site candidates, 5 no site found. Leaders Apgujeong DB phone differs from clinic official website (1588-7333 vs 1588-7833); original not changed. Research branch only, not public, not booking-guaranteed."
