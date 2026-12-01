@@ -154,3 +154,12 @@ details summary{cursor:pointer;color:var(--muted);font-size:13px}
 .sc-toast.on{display:flex}
 .sc-toast button{font:inherit;font-weight:700;background:none;border:0;color:#F6C6D3;cursor:pointer;padding:4px 2px;text-decoration:underline;white-space:nowrap}
 @media (max-width:480px){.sc-tabs button{font-size:14px;white-space:nowrap;padding:12px 2px 9px}.sc-c{margin-left:3px}.sc-row{flex-wrap:wrap}.sc-go{min-width:0}}
+/* 2026-12-02 숫자 화면 */
+.sc-days{display:flex;gap:6px;margin-left:auto}
+.st-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;max-width:900px}
+.st-tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+.st-tile b{font-size:26px;line-height:1.2}
+.st-tile span{font-size:13px;font-weight:600}
+.st-tile small{font-size:12px;color:var(--muted)}
+.st-tile.warn{border-color:var(--warn)}
+.st-tile.warn b{color:var(--warn)}
