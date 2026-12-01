@@ -1,0 +1,5746 @@
+{
+  "schema_version": "skinbridge.homepage-throughput-review.v1",
+  "generated_at": "2026-12-01T19:27:48.157Z",
+  "source_directory_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "cohort": {
+    "total": 1000,
+    "previously_committed": 60,
+    "pending": 940
+  },
+  "summary": {
+    "source_provider": "HIRA",
+    "source_rows": 1114,
+    "candidate_matched_clinics": 266,
+    "directly_checked_clinics": 120,
+    "directly_confirmed": 40,
+    "unverified_or_blocked": 80,
+    "candidates_without_direct_check": 146,
+    "first_pass_ledger_progress_added": 0
+  },
+  "policy": {
+    "dataset_attribution": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+    "not_from_search_snippets": true,
+    "no_image_download": true,
+    "no_automatic_publication": true,
+    "no_unverified_completion_count": true,
+    "manual_review_required_before_ledger_commit": true,
+    "robots_and_dns_check": true
+  },
+  "verified_site_attempts": [
+    {
+      "clinic_id": "937f28c3",
+      "clinic_name": "강남헤라성형외과의원",
+      "row_index": 2277,
+      "candidate_url": "https://www.gnhera.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": false,
+      "street_match": true,
+      "evidence_url": "https://www.gnhera.com/"
+    },
+    {
+      "clinic_id": "92e9348d",
+      "clinic_name": "고익수성형외과의원",
+      "row_index": 2282,
+      "candidate_url": "http://www.petit.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "46b6e6d3",
+      "clinic_name": "그레이스성형외과의원",
+      "row_index": 2286,
+      "candidate_url": "http://www.graceclinic.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "b763edf4",
+      "clinic_name": "기쁨성형외과의원",
+      "row_index": 95,
+      "candidate_url": "http://www.kibbumclinic.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.kibbumclinic.com/"
+    },
+    {
+      "clinic_id": "98f55d49",
+      "clinic_name": "김연진의 퓨린피부과의원",
+      "row_index": 2293,
+      "candidate_url": "http://www.pureen.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "https://www.pureen.co.kr/"
+    },
+    {
+      "clinic_id": "a8f59946",
+      "clinic_name": "김헌곤성형외과의원",
+      "row_index": 2019,
+      "candidate_url": "http://www.seoulps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.seoulps.com/"
+    },
+    {
+      "clinic_id": "b3557bc2",
+      "clinic_name": "김현석성형외과의원",
+      "row_index": 106,
+      "candidate_url": "http://www.e-dream.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "https://www.e-dream.co.kr/"
+    },
+    {
+      "clinic_id": "a90b9d11",
+      "clinic_name": "김혜영피부과의원",
+      "row_index": 108,
+      "candidate_url": "http://www.doctor-skin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "32d6a647",
+      "clinic_name": "눈피부과의원",
+      "row_index": 136,
+      "candidate_url": "http://www.eyeskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://www.eyeskin.co.kr/"
+    },
+    {
+      "clinic_id": "8aabbdb8",
+      "clinic_name": "뉴데이성형외과의원",
+      "row_index": 2305,
+      "candidate_url": "https://www.newdayps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "72f4350d",
+      "clinic_name": "뉴헤어모발성형외과의원",
+      "row_index": 143,
+      "candidate_url": "http://www.new-hair.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "2582c952",
+      "clinic_name": "다나성형외과의원",
+      "row_index": 145,
+      "candidate_url": "http://www.danaps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": true,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.danaps.com/"
+    },
+    {
+      "clinic_id": "e4a1eb49",
+      "clinic_name": "다인피부과의원",
+      "row_index": 152,
+      "candidate_url": "http://www.dainskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "network_unavailable"
+    },
+    {
+      "clinic_id": "beabcb72",
+      "clinic_name": "닥터미성형외과의원",
+      "row_index": 2312,
+      "candidate_url": "http://doctor-mi.com/_html/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://doctor-mi.com/_html/"
+    },
+    {
+      "clinic_id": "be3fa4d9",
+      "clinic_name": "대영성형외과의원",
+      "row_index": 187,
+      "candidate_url": "http://www.dyclinic.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "1b6a2499",
+      "clinic_name": "대치수피부과의원",
+      "row_index": 192,
+      "candidate_url": "http://www.slimlineskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "561b5a1f",
+      "clinic_name": "대치오라클피부과의원",
+      "row_index": 193,
+      "candidate_url": "http://www.skinland.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.skinland.com/"
+    },
+    {
+      "clinic_id": "6d0aa9f9",
+      "clinic_name": "더나인(The Nine)피부과의원",
+      "row_index": 198,
+      "candidate_url": "http://the9derma-acne.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://the9derma-acne.com/"
+    },
+    {
+      "clinic_id": "b50a20fb",
+      "clinic_name": "더모어피부과의원",
+      "row_index": 210,
+      "candidate_url": "https://www.dermore.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "html_too_large"
+    },
+    {
+      "clinic_id": "626ea0c5",
+      "clinic_name": "더블유성형외과의원",
+      "row_index": 212,
+      "candidate_url": "http://www.gangnamw.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "7ba78e2f",
+      "clinic_name": "더원성형외과의원",
+      "row_index": 224,
+      "candidate_url": "http://www.theoneclinic.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "html_too_large"
+    },
+    {
+      "clinic_id": "d017b7a7",
+      "clinic_name": "도곡리더스피부과의원",
+      "row_index": 242,
+      "candidate_url": "http://www.beautyleader.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "abfa63af",
+      "clinic_name": "듀오피부과의원",
+      "row_index": 2809,
+      "candidate_url": "http://www.duoclinic.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "robots_unavailable_403"
+    },
+    {
+      "clinic_id": "637c1bf1",
+      "clinic_name": "드림피부과의원",
+      "row_index": 254,
+      "candidate_url": "http://www.dreamskin.co.kr/korean/index.asp",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "robots_unavailable_403"
+    },
+    {
+      "clinic_id": "559f2462",
+      "clinic_name": "디라운지피부과의원",
+      "row_index": 2338,
+      "candidate_url": "http://www.d-lounge.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.d-lounge.co.kr/"
+    },
+    {
+      "clinic_id": "06894a77",
+      "clinic_name": "디바성형외과의원",
+      "row_index": 259,
+      "candidate_url": "http://www.diva-ps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://www.diva-ps.com/"
+    },
+    {
+      "clinic_id": "bd7e183e",
+      "clinic_name": "디아더피부과의원",
+      "row_index": 262,
+      "candidate_url": "http://theotherskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://theotherskin.com/"
+    },
+    {
+      "clinic_id": "b5fbb682",
+      "clinic_name": "디알피부과의원",
+      "row_index": 265,
+      "candidate_url": "http://www.majorskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "87a16c93",
+      "clinic_name": "디앤에이피부과의원",
+      "row_index": 266,
+      "candidate_url": "http://www.dnaskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "html_too_large"
+    },
+    {
+      "clinic_id": "44cb7bb7",
+      "clinic_name": "디유성형외과의원",
+      "row_index": 275,
+      "candidate_url": "https://www.duprs.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "fc93479d",
+      "clinic_name": "라움성형외과의원",
+      "row_index": 296,
+      "candidate_url": "http://www.raumps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://www.raumps.com/"
+    },
+    {
+      "clinic_id": "1a476ddf",
+      "clinic_name": "라인피부과의원",
+      "row_index": 2350,
+      "candidate_url": "http://www.skinline.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.skinline.co.kr/"
+    },
+    {
+      "clinic_id": "7d31d6e6",
+      "clinic_name": "래미피부과의원",
+      "row_index": 1404,
+      "candidate_url": "http://www.raemiskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "acb39ca0",
+      "clinic_name": "로웰성형외과의원",
+      "row_index": 330,
+      "candidate_url": "http://www.lowellprs.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.lowellprs.com/"
+    },
+    {
+      "clinic_id": "91291fce",
+      "clinic_name": "루아베피부과의원",
+      "row_index": 345,
+      "candidate_url": "https://www.louave.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "https://www.louave.com/"
+    },
+    {
+      "clinic_id": "d9cd3805",
+      "clinic_name": "루트테마피부과의원",
+      "row_index": 2360,
+      "candidate_url": "http://www.themeskin.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": true,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.themeskin.kr/"
+    },
+    {
+      "clinic_id": "3a067c80",
+      "clinic_name": "루호성형외과의원",
+      "row_index": 350,
+      "candidate_url": "https://www.luho.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "61974f68",
+      "clinic_name": "리더스피부과의원",
+      "row_index": 365,
+      "candidate_url": "http://www.beautyleader.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "27686fb1",
+      "clinic_name": "리드미피부과의원",
+      "row_index": 366,
+      "candidate_url": "http://www.menmi.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.menmi.co.kr/"
+    },
+    {
+      "clinic_id": "a628074c",
+      "clinic_name": "리마인드피부과의원",
+      "row_index": 2366,
+      "candidate_url": "https://remind-skin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": false,
+      "street_match": true,
+      "evidence_url": "https://remind-skin.com/"
+    },
+    {
+      "clinic_id": "2f3264f1",
+      "clinic_name": "리본성형외과의원",
+      "row_index": 373,
+      "candidate_url": "http://www.rebornps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://www.rebornps.com/"
+    },
+    {
+      "clinic_id": "3d615383",
+      "clinic_name": "리앤웰성형외과의원",
+      "row_index": 383,
+      "candidate_url": "https://www.reandwell.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "fd4817df",
+      "clinic_name": "리얼리성형외과의원",
+      "row_index": 385,
+      "candidate_url": "https://www.realeeps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "aef91415",
+      "clinic_name": "리엔장성형외과의원",
+      "row_index": 2376,
+      "candidate_url": "http://www.lienjangps.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "dca1c93d",
+      "clinic_name": "리오브피부과의원",
+      "row_index": 388,
+      "candidate_url": "https://reorbskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://reorbskin.com/"
+    },
+    {
+      "clinic_id": "814a148b",
+      "clinic_name": "리참성형외과의원",
+      "row_index": 2378,
+      "candidate_url": "https://www.lcps.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": false,
+      "street_match": true,
+      "evidence_url": "https://www.lcps.co.kr/"
+    },
+    {
+      "clinic_id": "a9394c5f",
+      "clinic_name": "리프톤피부과의원",
+      "row_index": 406,
+      "candidate_url": "https://www.liftonskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": true,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "https://www.liftonskin.com/"
+    },
+    {
+      "clinic_id": "f73214d1",
+      "clinic_name": "리프티크피부과의원",
+      "row_index": 2381,
+      "candidate_url": "https://www.liftique.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "6d80d523",
+      "clinic_name": "림피부과의원",
+      "row_index": 412,
+      "candidate_url": "http://www.mineskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "https://www.mineskin.com/"
+    },
+    {
+      "clinic_id": "3e0fa3cd",
+      "clinic_name": "마이디피부과의원",
+      "row_index": 418,
+      "candidate_url": "http://www.mydskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.mydskin.co.kr/"
+    },
+    {
+      "clinic_id": "d0433d3b",
+      "clinic_name": "마이라인성형외과의원",
+      "row_index": 2387,
+      "candidate_url": "https://mylineps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "network_unavailable"
+    },
+    {
+      "clinic_id": "a2419964",
+      "clinic_name": "마이피부과의원",
+      "row_index": 422,
+      "candidate_url": "http://www.miclinic.net/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "c70195da",
+      "clinic_name": "마인성형외과의원",
+      "row_index": 423,
+      "candidate_url": "http://www.mineps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "30f645fd",
+      "clinic_name": "매직피부과의원",
+      "row_index": 429,
+      "candidate_url": "http://www.emagicskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "feb00d64",
+      "clinic_name": "맥스웰피부과의원",
+      "row_index": 430,
+      "candidate_url": "http://www.maxwellhair.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "7d548042",
+      "clinic_name": "메리트피부과의원",
+      "row_index": 2396,
+      "candidate_url": "http://www.meritskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": true,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "https://www.meritskin.co.kr/"
+    },
+    {
+      "clinic_id": "c75248ba",
+      "clinic_name": "메이저피부과의원",
+      "row_index": 2815,
+      "candidate_url": "http://majorskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://majorskin.co.kr/"
+    },
+    {
+      "clinic_id": "afac3b9f",
+      "clinic_name": "메이저피부과의원 신촌점",
+      "row_index": 2223,
+      "candidate_url": "http://majorskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://majorskin.co.kr/"
+    },
+    {
+      "clinic_id": "618ab94c",
+      "clinic_name": "멜로우피부과의원",
+      "row_index": 1413,
+      "candidate_url": "https://doctormellow-ch.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "https://doctormellow-ch.com/"
+    },
+    {
+      "clinic_id": "c03cc10f",
+      "clinic_name": "명동고운세상피부과의원",
+      "row_index": 3383,
+      "candidate_url": "http://www.beautyforever.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "network_unavailable"
+    },
+    {
+      "clinic_id": "999ae511",
+      "clinic_name": "명동리더스피부과의원",
+      "row_index": 3387,
+      "candidate_url": "http://www.beautyleader.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "c30c2a96",
+      "clinic_name": "명동벤자민피부과의원",
+      "row_index": 3390,
+      "candidate_url": "https://benjaminclinicmd.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://benjaminclinicmd.com/"
+    },
+    {
+      "clinic_id": "ec8ec5b5",
+      "clinic_name": "모델로피부과의원",
+      "row_index": 453,
+      "candidate_url": "http://www.modelo.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": false,
+      "street_match": true,
+      "evidence_url": "http://www.modelo.co.kr/"
+    },
+    {
+      "clinic_id": "e7ca94d2",
+      "clinic_name": "모리치피부과의원",
+      "row_index": 459,
+      "candidate_url": "http://richhair.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://richhair.com/"
+    },
+    {
+      "clinic_id": "5c481fef",
+      "clinic_name": "목동미소가인피부과의원",
+      "row_index": 3023,
+      "candidate_url": "http://www.misogain.co.kr/intro/mokdong/index.jsp",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "http_404"
+    },
+    {
+      "clinic_id": "ae695226",
+      "clinic_name": "뮤즈의원",
+      "row_index": 487,
+      "candidate_url": "http://museclinic.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": true,
+      "evidence_url": "http://museclinic.co.kr/"
+    },
+    {
+      "clinic_id": "770cda25",
+      "clinic_name": "미드라인성형외과의원",
+      "row_index": 2412,
+      "candidate_url": "http://midlineps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "html_too_large"
+    },
+    {
+      "clinic_id": "67b2b78e",
+      "clinic_name": "미소가인피부과의원",
+      "row_index": 2413,
+      "candidate_url": "http://www.misogain.co.kr/intro/bangbae/map.jsp",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "http_404"
+    },
+    {
+      "clinic_id": "532f889f",
+      "clinic_name": "미앤미의원",
+      "row_index": 1487,
+      "candidate_url": "http://www.y365.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "061f9a72",
+      "clinic_name": "미인피부과의원",
+      "row_index": 509,
+      "candidate_url": "http://www.meinclinic.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": false,
+      "evidence_url": "http://www.meinclinic.com/"
+    },
+    {
+      "clinic_id": "a35744ad",
+      "clinic_name": "미파문피부과의원",
+      "row_index": 511,
+      "candidate_url": "http://mifamoon.com/moon/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "http_404"
+    },
+    {
+      "clinic_id": "e2f8ae13",
+      "clinic_name": "바이미성형외과의원",
+      "row_index": 2426,
+      "candidate_url": "https://bymeps.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://bymeps.co.kr/"
+    },
+    {
+      "clinic_id": "0d178bea",
+      "clinic_name": "반포리움성형외과의원",
+      "row_index": 2432,
+      "candidate_url": "https://banpoleeum.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": false,
+      "evidence_url": "https://banpoleeum.com/"
+    },
+    {
+      "clinic_id": "459af5e2",
+      "clinic_name": "베리굿피부과의원",
+      "row_index": 546,
+      "candidate_url": "http://www.hdhskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "18fdfe44",
+      "clinic_name": "벧엘피부과의원",
+      "row_index": 555,
+      "candidate_url": "http://bethelskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://bethelskin.com/"
+    },
+    {
+      "clinic_id": "ed691183",
+      "clinic_name": "별성형외과의원",
+      "row_index": 2446,
+      "candidate_url": "http://www.byulstar.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.byulstar.com/"
+    },
+    {
+      "clinic_id": "96094eb1",
+      "clinic_name": "본아이성형외과의원",
+      "row_index": 2449,
+      "candidate_url": "http://www.boneeye.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": false,
+      "street_match": true,
+      "evidence_url": "http://www.boneeye.co.kr/"
+    },
+    {
+      "clinic_id": "70ff8c7d",
+      "clinic_name": "본피부과의원",
+      "row_index": 3031,
+      "candidate_url": "http://bonskinclinic.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://bonskinclinic.com/"
+    },
+    {
+      "clinic_id": "30688527",
+      "clinic_name": "봄스피부과의원",
+      "row_index": 2452,
+      "candidate_url": "http://www.bomsskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://www.bomsskin.com/"
+    },
+    {
+      "clinic_id": "f168da75",
+      "clinic_name": "봄여름가을겨울피부과의원",
+      "row_index": 3102,
+      "candidate_url": "http://www.ydp4clinic.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "robots_unavailable_403"
+    },
+    {
+      "clinic_id": "ae384220",
+      "clinic_name": "뷔엘성형외과의원",
+      "row_index": 2453,
+      "candidate_url": "https://www.vlprs.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "html_too_large"
+    },
+    {
+      "clinic_id": "562a29b8",
+      "clinic_name": "뷰티라운지의원",
+      "row_index": 2455,
+      "candidate_url": "http://bangbae.beautyloungeclinic.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://bangbae.beautyloungeclinic.com/"
+    },
+    {
+      "clinic_id": "d2b175b5",
+      "clinic_name": "브라운성형외과의원",
+      "row_index": 2458,
+      "candidate_url": "http://www.braunps.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://www.braunps.co.kr/"
+    },
+    {
+      "clinic_id": "dfcdd4e5",
+      "clinic_name": "브라이튼피부과의원",
+      "row_index": 2460,
+      "candidate_url": "http://brightenskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://brightenskin.co.kr/"
+    },
+    {
+      "clinic_id": "88907226",
+      "clinic_name": "브이에스라인의원 마곡",
+      "row_index": 1557,
+      "candidate_url": "https://mg.vsline.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://mg.vsline.kr/"
+    },
+    {
+      "clinic_id": "8bec0078",
+      "clinic_name": "비알피부과의원",
+      "row_index": 594,
+      "candidate_url": "http://www.braunskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.braunskin.co.kr/"
+    },
+    {
+      "clinic_id": "a6c99d8a",
+      "clinic_name": "비티성형외과의원",
+      "row_index": 2475,
+      "candidate_url": "https://www.btprs.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "robots_disallowed"
+    },
+    {
+      "clinic_id": "f7209bc2",
+      "clinic_name": "빛채운 피부과의원",
+      "row_index": 3108,
+      "candidate_url": "https://www.vitchaewoon.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://www.vitchaewoon.co.kr/"
+    },
+    {
+      "clinic_id": "9b9e754c",
+      "clinic_name": "사랑의피부과의원",
+      "row_index": 1791,
+      "candidate_url": "http://www.skincha.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "robots_disallowed"
+    },
+    {
+      "clinic_id": "9c3a2851",
+      "clinic_name": "삼성웰니스앤더마의원",
+      "row_index": 618,
+      "candidate_url": "https://wndclinic.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://wndclinic.com/"
+    },
+    {
+      "clinic_id": "cd8a866c",
+      "clinic_name": "새하얀피부과의원",
+      "row_index": 2484,
+      "candidate_url": "http://www.whitskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.whitskin.com/2021/index.php"
+    },
+    {
+      "clinic_id": "579c594f",
+      "clinic_name": "새하얀피부과의원",
+      "row_index": 3243,
+      "candidate_url": "http://www.whitskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.whitskin.com/2021/index.php"
+    },
+    {
+      "clinic_id": "00ae56e4",
+      "clinic_name": "서아송피부과의원",
+      "row_index": 2909,
+      "candidate_url": "http://www.sasclinic.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.sasclinic.com/"
+    },
+    {
+      "clinic_id": "eec766be",
+      "clinic_name": "서울라인성형외과의원",
+      "row_index": 1983,
+      "candidate_url": "http://www.seoulline.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "982edbb1",
+      "clinic_name": "서울아트피부과의원",
+      "row_index": 1985,
+      "candidate_url": "https://seoulartclinic.modoo.at/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "https://seoulartclinic.modoo.at/"
+    },
+    {
+      "clinic_id": "bd8db44a",
+      "clinic_name": "서울피부과의원",
+      "row_index": 639,
+      "candidate_url": "http://www.seoulskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "3c7df53d",
+      "clinic_name": "서피부과의원",
+      "row_index": 2134,
+      "candidate_url": "http://www.seoderma.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "dce0c2a0",
+      "clinic_name": "설피부과의원",
+      "row_index": 3040,
+      "candidate_url": "http://www.seolskin.com/index.asp",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": false,
+      "street_match": true,
+      "evidence_url": "http://www.seolskin.com/index.asp"
+    },
+    {
+      "clinic_id": "0976397f",
+      "clinic_name": "세진피부과의원",
+      "row_index": 657,
+      "candidate_url": "http://www.sejinskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.sejinskin.com/"
+    },
+    {
+      "clinic_id": "ca9d519a",
+      "clinic_name": "센스피부과의원",
+      "row_index": 2917,
+      "candidate_url": "http://www.senseclinic.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "non_public_dns"
+    },
+    {
+      "clinic_id": "eadc8a1a",
+      "clinic_name": "셀로디피부과의원 강서점",
+      "row_index": 1570,
+      "candidate_url": "https://ks.cellodyskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://ks.cellodyskin.com/"
+    },
+    {
+      "clinic_id": "98214ce1",
+      "clinic_name": "셀린피부과의원",
+      "row_index": 669,
+      "candidate_url": "http://www.ljh.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "html_too_large"
+    },
+    {
+      "clinic_id": "598cc242",
+      "clinic_name": "셀온피부과의원",
+      "row_index": 672,
+      "candidate_url": "http://www.4clinic.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "3c43e0b5",
+      "clinic_name": "소솜피부과의원",
+      "row_index": 2919,
+      "candidate_url": "http://www.119som.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.119som.com/"
+    },
+    {
+      "clinic_id": "e8b35de9",
+      "clinic_name": "순수피부과의원",
+      "row_index": 686,
+      "candidate_url": "http://www.soonsooskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "6ce84ed7",
+      "clinic_name": "순플러스성형외과의원",
+      "row_index": 2515,
+      "candidate_url": "http://www.soonplus.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.soonplus.com/"
+    },
+    {
+      "clinic_id": "e3a97fae",
+      "clinic_name": "슈퍼스타피부과의원",
+      "row_index": 1795,
+      "candidate_url": "http://www.superskin.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.superskin.co.kr/"
+    },
+    {
+      "clinic_id": "2ad1a428",
+      "clinic_name": "스페이스피부과의원",
+      "row_index": 2773,
+      "candidate_url": "http://www.spacederma.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "b61072d3",
+      "clinic_name": "신논현톡스앤필의원",
+      "row_index": 720,
+      "candidate_url": "https://www.toxnfill9.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "https://www.toxnfill9.com/"
+    },
+    {
+      "clinic_id": "38fca301",
+      "clinic_name": "신세계안피부과의원",
+      "row_index": 2527,
+      "candidate_url": "https://www.dranbeauty.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "network_unavailable"
+    },
+    {
+      "clinic_id": "c5474169",
+      "clinic_name": "신촌오라클피부과의원",
+      "row_index": 2233,
+      "candidate_url": "http://www.skinland.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.skinland.com/"
+    },
+    {
+      "clinic_id": "56783fb7",
+      "clinic_name": "신학철피부과의원",
+      "row_index": 730,
+      "candidate_url": "http://www.doctorlaser.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "verified_direct",
+      "reason": "name_and_independent_contact_on_official_page",
+      "name_match": true,
+      "phone_match": true,
+      "street_match": true,
+      "evidence_url": "http://www.doctorlaser.co.kr/"
+    },
+    {
+      "clinic_id": "3368b4c0",
+      "clinic_name": "씨앤피차앤박피부과의원",
+      "row_index": 735,
+      "candidate_url": "http://www.cnpskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "network_unavailable"
+    },
+    {
+      "clinic_id": "b9e570e7",
+      "clinic_name": "씨앤피차앤박피부과의원",
+      "row_index": 3423,
+      "candidate_url": "http://www.cnpskin.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "network_unavailable"
+    },
+    {
+      "clinic_id": "b382298a",
+      "clinic_name": "아름다운나라피부과의원",
+      "row_index": 3424,
+      "candidate_url": "http://www.globalanacli.co.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "https://www.globalanacli.co.kr/"
+    },
+    {
+      "clinic_id": "1cee2d6b",
+      "clinic_name": "아바(ava)성형외과의원",
+      "row_index": 2538,
+      "candidate_url": "https://www.ava-ps.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "76f5135a",
+      "clinic_name": "아이러브피부과의원",
+      "row_index": 2544,
+      "candidate_url": "http://www.iloveskin.kr/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "cross_domain_redirect"
+    },
+    {
+      "clinic_id": "06513e99",
+      "clinic_name": "아이케이성형외과의원",
+      "row_index": 2547,
+      "candidate_url": "https://ikplstic.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "dns_lookup_failed"
+    },
+    {
+      "clinic_id": "fb5180f7",
+      "clinic_name": "아이피부과의원",
+      "row_index": 3045,
+      "candidate_url": "http://whiteipl.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "http_403"
+    },
+    {
+      "clinic_id": "0bb13fcb",
+      "clinic_name": "안성열성형외과피부과의원",
+      "row_index": 784,
+      "candidate_url": "http://www.pscliahn.com/",
+      "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+      "source": "OpenStreetMap ODbL candidate + direct clinic-site attempt",
+      "status": "not_verified",
+      "reason": "insufficient_official_identity_evidence",
+      "name_match": false,
+      "phone_match": false,
+      "street_match": false,
+      "evidence_url": "http://www.pscliahn.com/new2014/main/main.html?"
+    }
+  ],
+  "discovered_candidates": [
+    {
+      "clinic_id": "937f28c3",
+      "clinic_name": "강남헤라성형외과의원",
+      "row_index": 2277,
+      "candidate_urls": [
+        {
+          "url": "https://www.gnhera.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "92e9348d",
+      "clinic_name": "고익수성형외과의원",
+      "row_index": 2282,
+      "candidate_urls": [
+        {
+          "url": "http://www.petit.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "46b6e6d3",
+      "clinic_name": "그레이스성형외과의원",
+      "row_index": 2286,
+      "candidate_urls": [
+        {
+          "url": "http://www.graceclinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b763edf4",
+      "clinic_name": "기쁨성형외과의원",
+      "row_index": 95,
+      "candidate_urls": [
+        {
+          "url": "http://www.kibbumclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "98f55d49",
+      "clinic_name": "김연진의 퓨린피부과의원",
+      "row_index": 2293,
+      "candidate_urls": [
+        {
+          "url": "http://www.pureen.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a8f59946",
+      "clinic_name": "김헌곤성형외과의원",
+      "row_index": 2019,
+      "candidate_urls": [
+        {
+          "url": "http://www.seoulps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b3557bc2",
+      "clinic_name": "김현석성형외과의원",
+      "row_index": 106,
+      "candidate_urls": [
+        {
+          "url": "http://www.e-dream.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a90b9d11",
+      "clinic_name": "김혜영피부과의원",
+      "row_index": 108,
+      "candidate_urls": [
+        {
+          "url": "http://www.doctor-skin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "32d6a647",
+      "clinic_name": "눈피부과의원",
+      "row_index": 136,
+      "candidate_urls": [
+        {
+          "url": "http://www.eyeskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "8aabbdb8",
+      "clinic_name": "뉴데이성형외과의원",
+      "row_index": 2305,
+      "candidate_urls": [
+        {
+          "url": "https://www.newdayps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "72f4350d",
+      "clinic_name": "뉴헤어모발성형외과의원",
+      "row_index": 143,
+      "candidate_urls": [
+        {
+          "url": "http://www.new-hair.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "2582c952",
+      "clinic_name": "다나성형외과의원",
+      "row_index": 145,
+      "candidate_urls": [
+        {
+          "url": "http://www.danaps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e4a1eb49",
+      "clinic_name": "다인피부과의원",
+      "row_index": 152,
+      "candidate_urls": [
+        {
+          "url": "http://www.dainskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "beabcb72",
+      "clinic_name": "닥터미성형외과의원",
+      "row_index": 2312,
+      "candidate_urls": [
+        {
+          "url": "http://doctor-mi.com/_html/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "be3fa4d9",
+      "clinic_name": "대영성형외과의원",
+      "row_index": 187,
+      "candidate_urls": [
+        {
+          "url": "http://www.dyclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "1b6a2499",
+      "clinic_name": "대치수피부과의원",
+      "row_index": 192,
+      "candidate_urls": [
+        {
+          "url": "http://www.slimlineskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "561b5a1f",
+      "clinic_name": "대치오라클피부과의원",
+      "row_index": 193,
+      "candidate_urls": [
+        {
+          "url": "http://www.skinland.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "6d0aa9f9",
+      "clinic_name": "더나인(The Nine)피부과의원",
+      "row_index": 198,
+      "candidate_urls": [
+        {
+          "url": "http://the9derma-acne.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b50a20fb",
+      "clinic_name": "더모어피부과의원",
+      "row_index": 210,
+      "candidate_urls": [
+        {
+          "url": "https://www.dermore.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "626ea0c5",
+      "clinic_name": "더블유성형외과의원",
+      "row_index": 212,
+      "candidate_urls": [
+        {
+          "url": "http://www.gangnamw.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "7ba78e2f",
+      "clinic_name": "더원성형외과의원",
+      "row_index": 224,
+      "candidate_urls": [
+        {
+          "url": "http://www.theoneclinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "d017b7a7",
+      "clinic_name": "도곡리더스피부과의원",
+      "row_index": 242,
+      "candidate_urls": [
+        {
+          "url": "http://www.beautyleader.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "abfa63af",
+      "clinic_name": "듀오피부과의원",
+      "row_index": 2809,
+      "candidate_urls": [
+        {
+          "url": "http://www.duoclinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "637c1bf1",
+      "clinic_name": "드림피부과의원",
+      "row_index": 254,
+      "candidate_urls": [
+        {
+          "url": "http://www.dreamskin.co.kr/korean/index.asp",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "559f2462",
+      "clinic_name": "디라운지피부과의원",
+      "row_index": 2338,
+      "candidate_urls": [
+        {
+          "url": "http://www.d-lounge.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "06894a77",
+      "clinic_name": "디바성형외과의원",
+      "row_index": 259,
+      "candidate_urls": [
+        {
+          "url": "http://www.diva-ps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "bd7e183e",
+      "clinic_name": "디아더피부과의원",
+      "row_index": 262,
+      "candidate_urls": [
+        {
+          "url": "http://theotherskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b5fbb682",
+      "clinic_name": "디알피부과의원",
+      "row_index": 265,
+      "candidate_urls": [
+        {
+          "url": "http://www.majorskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "87a16c93",
+      "clinic_name": "디앤에이피부과의원",
+      "row_index": 266,
+      "candidate_urls": [
+        {
+          "url": "http://www.dnaskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "44cb7bb7",
+      "clinic_name": "디유성형외과의원",
+      "row_index": 275,
+      "candidate_urls": [
+        {
+          "url": "https://www.duprs.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "fc93479d",
+      "clinic_name": "라움성형외과의원",
+      "row_index": 296,
+      "candidate_urls": [
+        {
+          "url": "http://www.raumps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "1a476ddf",
+      "clinic_name": "라인피부과의원",
+      "row_index": 2350,
+      "candidate_urls": [
+        {
+          "url": "http://www.skinline.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "7d31d6e6",
+      "clinic_name": "래미피부과의원",
+      "row_index": 1404,
+      "candidate_urls": [
+        {
+          "url": "http://www.raemiskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "acb39ca0",
+      "clinic_name": "로웰성형외과의원",
+      "row_index": 330,
+      "candidate_urls": [
+        {
+          "url": "http://www.lowellprs.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "91291fce",
+      "clinic_name": "루아베피부과의원",
+      "row_index": 345,
+      "candidate_urls": [
+        {
+          "url": "https://www.louave.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "d9cd3805",
+      "clinic_name": "루트테마피부과의원",
+      "row_index": 2360,
+      "candidate_urls": [
+        {
+          "url": "http://www.themeskin.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3a067c80",
+      "clinic_name": "루호성형외과의원",
+      "row_index": 350,
+      "candidate_urls": [
+        {
+          "url": "https://www.luho.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "61974f68",
+      "clinic_name": "리더스피부과의원",
+      "row_index": 365,
+      "candidate_urls": [
+        {
+          "url": "http://www.beautyleader.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "27686fb1",
+      "clinic_name": "리드미피부과의원",
+      "row_index": 366,
+      "candidate_urls": [
+        {
+          "url": "http://www.menmi.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a628074c",
+      "clinic_name": "리마인드피부과의원",
+      "row_index": 2366,
+      "candidate_urls": [
+        {
+          "url": "https://remind-skin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "2f3264f1",
+      "clinic_name": "리본성형외과의원",
+      "row_index": 373,
+      "candidate_urls": [
+        {
+          "url": "http://www.rebornps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3d615383",
+      "clinic_name": "리앤웰성형외과의원",
+      "row_index": 383,
+      "candidate_urls": [
+        {
+          "url": "https://www.reandwell.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "fd4817df",
+      "clinic_name": "리얼리성형외과의원",
+      "row_index": 385,
+      "candidate_urls": [
+        {
+          "url": "https://www.realeeps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "aef91415",
+      "clinic_name": "리엔장성형외과의원",
+      "row_index": 2376,
+      "candidate_urls": [
+        {
+          "url": "http://www.lienjangps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "dca1c93d",
+      "clinic_name": "리오브피부과의원",
+      "row_index": 388,
+      "candidate_urls": [
+        {
+          "url": "https://reorbskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "814a148b",
+      "clinic_name": "리참성형외과의원",
+      "row_index": 2378,
+      "candidate_urls": [
+        {
+          "url": "https://www.lcps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a9394c5f",
+      "clinic_name": "리프톤피부과의원",
+      "row_index": 406,
+      "candidate_urls": [
+        {
+          "url": "https://www.liftonskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f73214d1",
+      "clinic_name": "리프티크피부과의원",
+      "row_index": 2381,
+      "candidate_urls": [
+        {
+          "url": "https://www.liftique.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "6d80d523",
+      "clinic_name": "림피부과의원",
+      "row_index": 412,
+      "candidate_urls": [
+        {
+          "url": "http://www.mineskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3e0fa3cd",
+      "clinic_name": "마이디피부과의원",
+      "row_index": 418,
+      "candidate_urls": [
+        {
+          "url": "http://www.mydskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "d0433d3b",
+      "clinic_name": "마이라인성형외과의원",
+      "row_index": 2387,
+      "candidate_urls": [
+        {
+          "url": "https://mylineps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a2419964",
+      "clinic_name": "마이피부과의원",
+      "row_index": 422,
+      "candidate_urls": [
+        {
+          "url": "http://www.miclinic.net/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c70195da",
+      "clinic_name": "마인성형외과의원",
+      "row_index": 423,
+      "candidate_urls": [
+        {
+          "url": "http://www.mineps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "30f645fd",
+      "clinic_name": "매직피부과의원",
+      "row_index": 429,
+      "candidate_urls": [
+        {
+          "url": "http://www.emagicskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "feb00d64",
+      "clinic_name": "맥스웰피부과의원",
+      "row_index": 430,
+      "candidate_urls": [
+        {
+          "url": "http://www.maxwellhair.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "7d548042",
+      "clinic_name": "메리트피부과의원",
+      "row_index": 2396,
+      "candidate_urls": [
+        {
+          "url": "http://www.meritskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c75248ba",
+      "clinic_name": "메이저피부과의원",
+      "row_index": 2815,
+      "candidate_urls": [
+        {
+          "url": "http://majorskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "afac3b9f",
+      "clinic_name": "메이저피부과의원 신촌점",
+      "row_index": 2223,
+      "candidate_urls": [
+        {
+          "url": "http://majorskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "618ab94c",
+      "clinic_name": "멜로우피부과의원",
+      "row_index": 1413,
+      "candidate_urls": [
+        {
+          "url": "https://doctormellow-ch.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c03cc10f",
+      "clinic_name": "명동고운세상피부과의원",
+      "row_index": 3383,
+      "candidate_urls": [
+        {
+          "url": "http://www.beautyforever.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "999ae511",
+      "clinic_name": "명동리더스피부과의원",
+      "row_index": 3387,
+      "candidate_urls": [
+        {
+          "url": "http://www.beautyleader.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c30c2a96",
+      "clinic_name": "명동벤자민피부과의원",
+      "row_index": 3390,
+      "candidate_urls": [
+        {
+          "url": "https://benjaminclinicmd.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ec8ec5b5",
+      "clinic_name": "모델로피부과의원",
+      "row_index": 453,
+      "candidate_urls": [
+        {
+          "url": "http://www.modelo.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e7ca94d2",
+      "clinic_name": "모리치피부과의원",
+      "row_index": 459,
+      "candidate_urls": [
+        {
+          "url": "http://richhair.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "5c481fef",
+      "clinic_name": "목동미소가인피부과의원",
+      "row_index": 3023,
+      "candidate_urls": [
+        {
+          "url": "http://www.misogain.co.kr/intro/mokdong/index.jsp",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ae695226",
+      "clinic_name": "뮤즈의원",
+      "row_index": 487,
+      "candidate_urls": [
+        {
+          "url": "http://museclinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "770cda25",
+      "clinic_name": "미드라인성형외과의원",
+      "row_index": 2412,
+      "candidate_urls": [
+        {
+          "url": "http://midlineps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "67b2b78e",
+      "clinic_name": "미소가인피부과의원",
+      "row_index": 2413,
+      "candidate_urls": [
+        {
+          "url": "http://www.misogain.co.kr/intro/bangbae/map.jsp",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "532f889f",
+      "clinic_name": "미앤미의원",
+      "row_index": 1487,
+      "candidate_urls": [
+        {
+          "url": "http://www.y365.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "061f9a72",
+      "clinic_name": "미인피부과의원",
+      "row_index": 509,
+      "candidate_urls": [
+        {
+          "url": "http://www.meinclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a35744ad",
+      "clinic_name": "미파문피부과의원",
+      "row_index": 511,
+      "candidate_urls": [
+        {
+          "url": "http://mifamoon.com/moon/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e2f8ae13",
+      "clinic_name": "바이미성형외과의원",
+      "row_index": 2426,
+      "candidate_urls": [
+        {
+          "url": "https://bymeps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "0d178bea",
+      "clinic_name": "반포리움성형외과의원",
+      "row_index": 2432,
+      "candidate_urls": [
+        {
+          "url": "https://banpoleeum.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "459af5e2",
+      "clinic_name": "베리굿피부과의원",
+      "row_index": 546,
+      "candidate_urls": [
+        {
+          "url": "http://www.hdhskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "18fdfe44",
+      "clinic_name": "벧엘피부과의원",
+      "row_index": 555,
+      "candidate_urls": [
+        {
+          "url": "http://bethelskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ed691183",
+      "clinic_name": "별성형외과의원",
+      "row_index": 2446,
+      "candidate_urls": [
+        {
+          "url": "http://www.byulstar.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "96094eb1",
+      "clinic_name": "본아이성형외과의원",
+      "row_index": 2449,
+      "candidate_urls": [
+        {
+          "url": "http://www.boneeye.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "70ff8c7d",
+      "clinic_name": "본피부과의원",
+      "row_index": 3031,
+      "candidate_urls": [
+        {
+          "url": "http://bonskinclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "30688527",
+      "clinic_name": "봄스피부과의원",
+      "row_index": 2452,
+      "candidate_urls": [
+        {
+          "url": "http://www.bomsskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f168da75",
+      "clinic_name": "봄여름가을겨울피부과의원",
+      "row_index": 3102,
+      "candidate_urls": [
+        {
+          "url": "http://www.ydp4clinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ae384220",
+      "clinic_name": "뷔엘성형외과의원",
+      "row_index": 2453,
+      "candidate_urls": [
+        {
+          "url": "https://www.vlprs.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "562a29b8",
+      "clinic_name": "뷰티라운지의원",
+      "row_index": 2455,
+      "candidate_urls": [
+        {
+          "url": "http://bangbae.beautyloungeclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "d2b175b5",
+      "clinic_name": "브라운성형외과의원",
+      "row_index": 2458,
+      "candidate_urls": [
+        {
+          "url": "http://www.braunps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "dfcdd4e5",
+      "clinic_name": "브라이튼피부과의원",
+      "row_index": 2460,
+      "candidate_urls": [
+        {
+          "url": "http://brightenskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "88907226",
+      "clinic_name": "브이에스라인의원 마곡",
+      "row_index": 1557,
+      "candidate_urls": [
+        {
+          "url": "https://mg.vsline.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "8bec0078",
+      "clinic_name": "비알피부과의원",
+      "row_index": 594,
+      "candidate_urls": [
+        {
+          "url": "http://www.braunskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a6c99d8a",
+      "clinic_name": "비티성형외과의원",
+      "row_index": 2475,
+      "candidate_urls": [
+        {
+          "url": "https://www.btprs.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f7209bc2",
+      "clinic_name": "빛채운 피부과의원",
+      "row_index": 3108,
+      "candidate_urls": [
+        {
+          "url": "https://www.vitchaewoon.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "9b9e754c",
+      "clinic_name": "사랑의피부과의원",
+      "row_index": 1791,
+      "candidate_urls": [
+        {
+          "url": "http://www.skincha.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "9c3a2851",
+      "clinic_name": "삼성웰니스앤더마의원",
+      "row_index": 618,
+      "candidate_urls": [
+        {
+          "url": "https://wndclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "cd8a866c",
+      "clinic_name": "새하얀피부과의원",
+      "row_index": 2484,
+      "candidate_urls": [
+        {
+          "url": "http://www.whitskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "579c594f",
+      "clinic_name": "새하얀피부과의원",
+      "row_index": 3243,
+      "candidate_urls": [
+        {
+          "url": "http://www.whitskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "00ae56e4",
+      "clinic_name": "서아송피부과의원",
+      "row_index": 2909,
+      "candidate_urls": [
+        {
+          "url": "http://www.sasclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "eec766be",
+      "clinic_name": "서울라인성형외과의원",
+      "row_index": 1983,
+      "candidate_urls": [
+        {
+          "url": "http://www.seoulline.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "982edbb1",
+      "clinic_name": "서울아트피부과의원",
+      "row_index": 1985,
+      "candidate_urls": [
+        {
+          "url": "https://seoulartclinic.modoo.at/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "bd8db44a",
+      "clinic_name": "서울피부과의원",
+      "row_index": 639,
+      "candidate_urls": [
+        {
+          "url": "http://www.seoulskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3c7df53d",
+      "clinic_name": "서피부과의원",
+      "row_index": 2134,
+      "candidate_urls": [
+        {
+          "url": "http://www.seoderma.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "dce0c2a0",
+      "clinic_name": "설피부과의원",
+      "row_index": 3040,
+      "candidate_urls": [
+        {
+          "url": "http://www.seolskin.com/index.asp",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "0976397f",
+      "clinic_name": "세진피부과의원",
+      "row_index": 657,
+      "candidate_urls": [
+        {
+          "url": "http://www.sejinskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ca9d519a",
+      "clinic_name": "센스피부과의원",
+      "row_index": 2917,
+      "candidate_urls": [
+        {
+          "url": "http://www.senseclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "eadc8a1a",
+      "clinic_name": "셀로디피부과의원 강서점",
+      "row_index": 1570,
+      "candidate_urls": [
+        {
+          "url": "https://ks.cellodyskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "98214ce1",
+      "clinic_name": "셀린피부과의원",
+      "row_index": 669,
+      "candidate_urls": [
+        {
+          "url": "http://www.ljh.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "598cc242",
+      "clinic_name": "셀온피부과의원",
+      "row_index": 672,
+      "candidate_urls": [
+        {
+          "url": "http://www.4clinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3c43e0b5",
+      "clinic_name": "소솜피부과의원",
+      "row_index": 2919,
+      "candidate_urls": [
+        {
+          "url": "http://www.119som.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e8b35de9",
+      "clinic_name": "순수피부과의원",
+      "row_index": 686,
+      "candidate_urls": [
+        {
+          "url": "http://www.soonsooskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "6ce84ed7",
+      "clinic_name": "순플러스성형외과의원",
+      "row_index": 2515,
+      "candidate_urls": [
+        {
+          "url": "http://www.soonplus.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e3a97fae",
+      "clinic_name": "슈퍼스타피부과의원",
+      "row_index": 1795,
+      "candidate_urls": [
+        {
+          "url": "http://www.superskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "2ad1a428",
+      "clinic_name": "스페이스피부과의원",
+      "row_index": 2773,
+      "candidate_urls": [
+        {
+          "url": "http://www.spacederma.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b61072d3",
+      "clinic_name": "신논현톡스앤필의원",
+      "row_index": 720,
+      "candidate_urls": [
+        {
+          "url": "https://www.toxnfill9.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "38fca301",
+      "clinic_name": "신세계안피부과의원",
+      "row_index": 2527,
+      "candidate_urls": [
+        {
+          "url": "https://www.dranbeauty.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c5474169",
+      "clinic_name": "신촌오라클피부과의원",
+      "row_index": 2233,
+      "candidate_urls": [
+        {
+          "url": "http://www.skinland.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "56783fb7",
+      "clinic_name": "신학철피부과의원",
+      "row_index": 730,
+      "candidate_urls": [
+        {
+          "url": "http://www.doctorlaser.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3368b4c0",
+      "clinic_name": "씨앤피차앤박피부과의원",
+      "row_index": 735,
+      "candidate_urls": [
+        {
+          "url": "http://www.cnpskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b9e570e7",
+      "clinic_name": "씨앤피차앤박피부과의원",
+      "row_index": 3423,
+      "candidate_urls": [
+        {
+          "url": "http://www.cnpskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b382298a",
+      "clinic_name": "아름다운나라피부과의원",
+      "row_index": 3424,
+      "candidate_urls": [
+        {
+          "url": "http://www.globalanacli.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "1cee2d6b",
+      "clinic_name": "아바(ava)성형외과의원",
+      "row_index": 2538,
+      "candidate_urls": [
+        {
+          "url": "https://www.ava-ps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "76f5135a",
+      "clinic_name": "아이러브피부과의원",
+      "row_index": 2544,
+      "candidate_urls": [
+        {
+          "url": "http://www.iloveskin.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "06513e99",
+      "clinic_name": "아이케이성형외과의원",
+      "row_index": 2547,
+      "candidate_urls": [
+        {
+          "url": "https://ikplstic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "fb5180f7",
+      "clinic_name": "아이피부과의원",
+      "row_index": 3045,
+      "candidate_urls": [
+        {
+          "url": "http://whiteipl.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "0bb13fcb",
+      "clinic_name": "안성열성형외과피부과의원",
+      "row_index": 784,
+      "candidate_urls": [
+        {
+          "url": "http://www.pscliahn.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a180e8d8",
+      "clinic_name": "알유(RU)성형외과의원",
+      "row_index": 2553,
+      "candidate_urls": [
+        {
+          "url": "https://www.ruprs.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "4dc2d361",
+      "clinic_name": "압구정리더스피부과의원",
+      "row_index": 796,
+      "candidate_urls": [
+        {
+          "url": "http://www.beautyleader.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "556c9c6b",
+      "clinic_name": "양재차앤박피부과의원",
+      "row_index": 823,
+      "candidate_urls": [
+        {
+          "url": "http://www.cnpskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "14cf64cd",
+      "clinic_name": "에버그린피부과의원",
+      "row_index": 833,
+      "candidate_urls": [
+        {
+          "url": "http://www.egskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "45fe0001",
+      "clinic_name": "에버피부과의원",
+      "row_index": 835,
+      "candidate_urls": [
+        {
+          "url": "http://www.clinicever.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3bcc16bd",
+      "clinic_name": "에스디피부과의원",
+      "row_index": 838,
+      "candidate_urls": [
+        {
+          "url": "http://www.sdderm.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e928fb4c",
+      "clinic_name": "에스앤유김방순피부과의원",
+      "row_index": 840,
+      "candidate_urls": [
+        {
+          "url": "http://www.snuclinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "195cff20",
+      "clinic_name": "에스앤유장승호피부과의원",
+      "row_index": 1576,
+      "candidate_urls": [
+        {
+          "url": "http://www.snusinsa.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "374a80fb",
+      "clinic_name": "에스앤유피부과의원",
+      "row_index": 3312,
+      "candidate_urls": [
+        {
+          "url": "http://www.jongrosnu.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "7e2c4c74",
+      "clinic_name": "에스앤유피부과의원",
+      "row_index": 2149,
+      "candidate_urls": [
+        {
+          "url": "http://www.allskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "152d6053",
+      "clinic_name": "에이치성형외과의원",
+      "row_index": 2568,
+      "candidate_urls": [
+        {
+          "url": "http://www.ys100ps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "14c1d3e7",
+      "clinic_name": "에톤성형외과의원",
+      "row_index": 2569,
+      "candidate_urls": [
+        {
+          "url": "https://etonne.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "94fd9532",
+      "clinic_name": "엔비성형외과의원",
+      "row_index": 2572,
+      "candidate_urls": [
+        {
+          "url": "http://www.nbclinic.co.kr/default.asp",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "1c8a761a",
+      "clinic_name": "엘비아피부과의원",
+      "row_index": 2576,
+      "candidate_urls": [
+        {
+          "url": "https://www.elviaclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b8dad9f6",
+      "clinic_name": "엠제이(MJ)올피부과의원",
+      "row_index": 3432,
+      "candidate_urls": [
+        {
+          "url": "http://www.beautyforever.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e0ce472b",
+      "clinic_name": "연세리앤피부과의원",
+      "row_index": 3143,
+      "candidate_urls": [
+        {
+          "url": "http://www.leeand.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a2598623",
+      "clinic_name": "연세미타임피부과의원",
+      "row_index": 897,
+      "candidate_urls": [
+        {
+          "url": "http://www.metime.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "67484d33",
+      "clinic_name": "연세스타피부과의원",
+      "row_index": 2582,
+      "candidate_urls": [
+        {
+          "url": "http://www.mystarskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e967b8f5",
+      "clinic_name": "연세신효선성형외과의원",
+      "row_index": 1504,
+      "candidate_urls": [
+        {
+          "url": "http://www.yonseiclinic.net/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "9b493c84",
+      "clinic_name": "연세애드미피부과의원",
+      "row_index": 1958,
+      "candidate_urls": [
+        {
+          "url": "http://www.addbeauty.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "d845d6ee",
+      "clinic_name": "연세에스웰피부과의원",
+      "row_index": 3317,
+      "candidate_urls": [
+        {
+          "url": "http://www.swellskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "49e5e899",
+      "clinic_name": "연세에이앤비피부과의원",
+      "row_index": 2945,
+      "candidate_urls": [
+        {
+          "url": "https://www.anbskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f63cb6e2",
+      "clinic_name": "연세지움피부과의원",
+      "row_index": 2157,
+      "candidate_urls": [
+        {
+          "url": "http://www.ziumskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a9824bc9",
+      "clinic_name": "연세캔버스피부과의원",
+      "row_index": 2947,
+      "candidate_urls": [
+        {
+          "url": "http://yscanvas.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "6cebcc1d",
+      "clinic_name": "연세탑뷰티의원",
+      "row_index": 2585,
+      "candidate_urls": [
+        {
+          "url": "http://www.sbclinic.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "6a641c8f",
+      "clinic_name": "연세힐피부과의원",
+      "row_index": 2950,
+      "candidate_urls": [
+        {
+          "url": "http://www.healskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "966658c7",
+      "clinic_name": "예미고피부과의원",
+      "row_index": 2955,
+      "candidate_urls": [
+        {
+          "url": "http://www.yemigo.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "14b2dc2b",
+      "clinic_name": "예미원피부과의원",
+      "row_index": 915,
+      "candidate_urls": [
+        {
+          "url": "http://www.yemiwon.co.kr/intro.asp",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e8290945",
+      "clinic_name": "예인피부과의원",
+      "row_index": 1748,
+      "candidate_urls": [
+        {
+          "url": "http://www.yeinskin.net/01_intro/01_intro.php",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f86a715e",
+      "clinic_name": "예인피부과의원",
+      "row_index": 922,
+      "candidate_urls": [
+        {
+          "url": "http://www.yeinskin.net/01_intro/03_intro.php",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b305a194",
+      "clinic_name": "예지인피부과의원",
+      "row_index": 925,
+      "candidate_urls": [
+        {
+          "url": "http://m.bestlaser.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "79309922",
+      "clinic_name": "오가나셀피부과의원마곡점",
+      "row_index": 1591,
+      "candidate_urls": [
+        {
+          "url": "https://oganacell-magok.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "7cf3a762",
+      "clinic_name": "오늘안피부과의원",
+      "row_index": 931,
+      "candidate_urls": [
+        {
+          "url": "http://www.mydreamskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c00d1057",
+      "clinic_name": "오라쁘띠의원",
+      "row_index": 2838,
+      "candidate_urls": [
+        {
+          "url": "http://www.hhclinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "16b8ebf8",
+      "clinic_name": "오라클피부과의원(화곡점)",
+      "row_index": 1593,
+      "candidate_urls": [
+        {
+          "url": "http://www.skinland.com/sub10/_areaInfo.php?area=%EC%84%9C%EC%9A%B8%20%ED%99%94%EA%B3%A1%EC%A0%90",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c96dea5e",
+      "clinic_name": "오벨피부과의원",
+      "row_index": 939,
+      "candidate_urls": [
+        {
+          "url": "https://doctormellow-ss.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "057b021c",
+      "clinic_name": "오아로피부과의원",
+      "row_index": 2061,
+      "candidate_urls": [
+        {
+          "url": "http://www.oaro.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c4776114",
+      "clinic_name": "오아로피부과의원 청량리",
+      "row_index": 2000,
+      "candidate_urls": [
+        {
+          "url": "http://oarocnn.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "9a2f2492",
+      "clinic_name": "온누리피부과의원",
+      "row_index": 1445,
+      "candidate_urls": [
+        {
+          "url": "http://www.onnuriskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f6175284",
+      "clinic_name": "온오프피부과의원",
+      "row_index": 2960,
+      "candidate_urls": [
+        {
+          "url": "https://onoffskin.imweb.me/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "cf0c10cf",
+      "clinic_name": "와이케이(YK)박윤기피부과의원",
+      "row_index": 2609,
+      "candidate_urls": [
+        {
+          "url": "http://www.doctoryk.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b441109c",
+      "clinic_name": "완성형외과의원",
+      "row_index": 2610,
+      "candidate_urls": [
+        {
+          "url": "https://wanprs.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e7ccccec",
+      "clinic_name": "우태하한승경피부과의원",
+      "row_index": 3212,
+      "candidate_urls": [
+        {
+          "url": "http://www.wooskin.co.kr/2014_wooskin/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "376eb9ea",
+      "clinic_name": "워나성형외과의원",
+      "row_index": 2612,
+      "candidate_urls": [
+        {
+          "url": "http://www.wannaps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "36e13ca2",
+      "clinic_name": "웰라스피부과의원",
+      "row_index": 988,
+      "candidate_urls": [
+        {
+          "url": "http://wellasclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "41275485",
+      "clinic_name": "웰스피부과의원",
+      "row_index": 989,
+      "candidate_urls": [
+        {
+          "url": "http://www.wellsclinic.co.kr/index.asp",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ccc1d004",
+      "clinic_name": "위드피부과의원",
+      "row_index": 1447,
+      "candidate_urls": [
+        {
+          "url": "http://www.withderma.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "647a7b05",
+      "clinic_name": "윌성형외과의원",
+      "row_index": 2623,
+      "candidate_urls": [
+        {
+          "url": "http://www.willps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "010c7999",
+      "clinic_name": "유니서울피부과의원",
+      "row_index": 999,
+      "candidate_urls": [
+        {
+          "url": "http://www.uniseoul.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "653c5f9e",
+      "clinic_name": "유레카피부과의원",
+      "row_index": 1003,
+      "candidate_urls": [
+        {
+          "url": "http://www.eurekaskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "4b8ee16d",
+      "clinic_name": "유앤아이의원명동점",
+      "row_index": 3441,
+      "candidate_urls": [
+        {
+          "url": "https://www.mduni114.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "cd216a25",
+      "clinic_name": "유앤영피부과의원",
+      "row_index": 3442,
+      "candidate_urls": [
+        {
+          "url": "http://www.upskin.co.kr/index.php",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3168ec37",
+      "clinic_name": "유영호피부과의원",
+      "row_index": 2628,
+      "candidate_urls": [
+        {
+          "url": "http://www.scalingskin.co.kr/main.asp",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "33533d1e",
+      "clinic_name": "이고은피부과의원",
+      "row_index": 1602,
+      "candidate_urls": [
+        {
+          "url": "http://www.ourskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e6c049fb",
+      "clinic_name": "이레피부과의원",
+      "row_index": 3214,
+      "candidate_urls": [
+        {
+          "url": "http://jirehderma.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "dc763c92",
+      "clinic_name": "이지함피부과의원",
+      "row_index": 3151,
+      "candidate_urls": [
+        {
+          "url": "http://www.ljh.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ee241eb4",
+      "clinic_name": "이춘봉피부과의원",
+      "row_index": 2642,
+      "candidate_urls": [
+        {
+          "url": "http://www.lcbskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "41b72b6e",
+      "clinic_name": "이호표피부과의원",
+      "row_index": 1054,
+      "candidate_urls": [
+        {
+          "url": "http://www.hohoskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "8bd5e2de",
+      "clinic_name": "임이석테마피부과의원",
+      "row_index": 2647,
+      "candidate_urls": [
+        {
+          "url": "http://www.beautyskin.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ca2bbb63",
+      "clinic_name": "자스민피부과의원",
+      "row_index": 2650,
+      "candidate_urls": [
+        {
+          "url": "http://www.jasminett.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "1396faaa",
+      "clinic_name": "잠실고운세상피부과의원",
+      "row_index": 2970,
+      "candidate_urls": [
+        {
+          "url": "http://www.beautyforever.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b1a4a6ac",
+      "clinic_name": "잠실루미르피부과의원",
+      "row_index": 2972,
+      "candidate_urls": [
+        {
+          "url": "https://www.lumirderm.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "87ba483c",
+      "clinic_name": "잠실비엘에스의원",
+      "row_index": 2975,
+      "candidate_urls": [
+        {
+          "url": "http://www.pmclinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "5692092f",
+      "clinic_name": "제로피부과의원",
+      "row_index": 2655,
+      "candidate_urls": [
+        {
+          "url": "https://www.zerodermaclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f3ae10b1",
+      "clinic_name": "지앤영피부과의원",
+      "row_index": 2664,
+      "candidate_urls": [
+        {
+          "url": "http://www.gnyoungskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "335b46fe",
+      "clinic_name": "차앤박피부과의원",
+      "row_index": 2252,
+      "candidate_urls": [
+        {
+          "url": "http://www.cnpskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "d1b72b6a",
+      "clinic_name": "차앤박피부과의원",
+      "row_index": 1454,
+      "candidate_urls": [
+        {
+          "url": "http://www.cnpskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ed2add90",
+      "clinic_name": "차앤박피부과의원",
+      "row_index": 1918,
+      "candidate_urls": [
+        {
+          "url": "http://www.cnpskin.com/hos/main.php?groupid=cnpskin18",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3870b82b",
+      "clinic_name": "차앤박피부과의원",
+      "row_index": 2848,
+      "candidate_urls": [
+        {
+          "url": "http://www.cnpskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e9251052",
+      "clinic_name": "참조은피부과의원",
+      "row_index": 3154,
+      "candidate_urls": [
+        {
+          "url": "http://www.good-skin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3a36c7a1",
+      "clinic_name": "창피부과의원",
+      "row_index": 1125,
+      "candidate_urls": [
+        {
+          "url": "http://www.changskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c4e76348",
+      "clinic_name": "채희재피부과의원",
+      "row_index": 3281,
+      "candidate_urls": [
+        {
+          "url": "http://www.skinchae.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "fd0b4804",
+      "clinic_name": "천호이지함피부과의원",
+      "row_index": 1457,
+      "candidate_urls": [
+        {
+          "url": "http://ljh.co.kr/sub01_05_07_05.php",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "66c44736",
+      "clinic_name": "청담고운세상닥터지피부과의원",
+      "row_index": 1131,
+      "candidate_urls": [
+        {
+          "url": "http://www.beautyforever.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3afbe0cd",
+      "clinic_name": "청담더오피부과의원",
+      "row_index": 1139,
+      "candidate_urls": [
+        {
+          "url": "https://www.theoskinclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f7a44b94",
+      "clinic_name": "청담오아로피부과의원",
+      "row_index": 1183,
+      "candidate_urls": [
+        {
+          "url": "https://biz.hira.or.kr/index.do?sso=ok",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "1be92d53",
+      "clinic_name": "청담은피부과의원",
+      "row_index": 1187,
+      "candidate_urls": [
+        {
+          "url": "http://www.eunskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "9805d5f3",
+      "clinic_name": "청담이지함피부과의원",
+      "row_index": 1193,
+      "candidate_urls": [
+        {
+          "url": "http://www.ljh.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a82c1723",
+      "clinic_name": "청담하나피부과의원",
+      "row_index": 1213,
+      "candidate_urls": [
+        {
+          "url": "http://www.ehanaskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a30b3d2f",
+      "clinic_name": "청담하트피부과의원",
+      "row_index": 1214,
+      "candidate_urls": [
+        {
+          "url": "http://cdheartclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "9759ee7c",
+      "clinic_name": "체리성형외과의원",
+      "row_index": 2253,
+      "candidate_urls": [
+        {
+          "url": "http://www.lamarps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c5a32e29",
+      "clinic_name": "체인지미피부과의원",
+      "row_index": 1517,
+      "candidate_urls": [
+        {
+          "url": "http://www.change-me.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "77e34968",
+      "clinic_name": "최윤정피부과의원",
+      "row_index": 1227,
+      "candidate_urls": [
+        {
+          "url": "http://www.cyjskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "eb96e301",
+      "clinic_name": "커스텀피부과의원",
+      "row_index": 2677,
+      "candidate_urls": [
+        {
+          "url": "https://www.custom-clinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "2a3ed5c8",
+      "clinic_name": "퀸즈피부과의원",
+      "row_index": 3155,
+      "candidate_urls": [
+        {
+          "url": "http://www.5queen.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a56f66e1",
+      "clinic_name": "클린앤미피부과의원",
+      "row_index": 2184,
+      "candidate_urls": [
+        {
+          "url": "http://www.cleannmi.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f8ba724b",
+      "clinic_name": "클린업피부과의원",
+      "row_index": 2688,
+      "candidate_urls": [
+        {
+          "url": "http://www.upskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "958d0d00",
+      "clinic_name": "클린업피부과의원",
+      "row_index": 1266,
+      "candidate_urls": [
+        {
+          "url": "http://www.upskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "5bd99820",
+      "clinic_name": "킴스피부과의원",
+      "row_index": 1458,
+      "candidate_urls": [
+        {
+          "url": "https://cheonho.hushuskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "b3bc33a1",
+      "clinic_name": "탑메디피부과의원",
+      "row_index": 1926,
+      "candidate_urls": [
+        {
+          "url": "http://www.topmediskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "9fa6f612",
+      "clinic_name": "톡스앤필의원",
+      "row_index": 2696,
+      "candidate_urls": [
+        {
+          "url": "http://www.blsclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "88367981",
+      "clinic_name": "트리니피부과의원",
+      "row_index": 2700,
+      "candidate_urls": [
+        {
+          "url": "http://triniskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "7db4c6dd",
+      "clinic_name": "파스텔휴먼피부과의원",
+      "row_index": 2793,
+      "candidate_urls": [
+        {
+          "url": "http://pastelskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "70b4269e",
+      "clinic_name": "파인드피부과의원",
+      "row_index": 1296,
+      "candidate_urls": [
+        {
+          "url": "http://www.pindderma.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3dc6ef6d",
+      "clinic_name": "포에버의원",
+      "row_index": 3462,
+      "candidate_urls": [
+        {
+          "url": "https://md.foreverclinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e99ee085",
+      "clinic_name": "퓨어피부과의원",
+      "row_index": 1318,
+      "candidate_urls": [
+        {
+          "url": "http://www.pureclinic.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "55ce4742",
+      "clinic_name": "플라워피부과의원",
+      "row_index": 3063,
+      "candidate_urls": [
+        {
+          "url": "http://www.flowerskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ebf581fe",
+      "clinic_name": "필그린피부과의원",
+      "row_index": 2197,
+      "candidate_urls": [
+        {
+          "url": "http://www.feel-green.co.kr/index.html",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "12939e7d",
+      "clinic_name": "하늘느낌피부과의원",
+      "row_index": 1346,
+      "candidate_urls": [
+        {
+          "url": "http://skyfeel.co.kr/index.asp",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "6794d1ea",
+      "clinic_name": "한희피부과의원",
+      "row_index": 1362,
+      "candidate_urls": [
+        {
+          "url": "http://www.hanhui.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "23f7c54a",
+      "clinic_name": "행복한피부과의원",
+      "row_index": 1934,
+      "candidate_urls": [
+        {
+          "url": "http://www.happyskin.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f19b70e7",
+      "clinic_name": "허스킨의원",
+      "row_index": 2729,
+      "candidate_urls": [
+        {
+          "url": "http://www.rbskin.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "ee319851",
+      "clinic_name": "헤브피부과의원",
+      "row_index": 1369,
+      "candidate_urls": [
+        {
+          "url": "https://hevclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c9488f56",
+      "clinic_name": "홍대 닥터쁘띠의원",
+      "row_index": 2202,
+      "candidate_urls": [
+        {
+          "url": "https://drpetithongdae.com/ko/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "bf823ad7",
+      "clinic_name": "홍대고운세상피부과의원",
+      "row_index": 2203,
+      "candidate_urls": [
+        {
+          "url": "http://www.beautyforever.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "2f499f18",
+      "clinic_name": "홍대톡스앤필의원",
+      "row_index": 2209,
+      "candidate_urls": [
+        {
+          "url": "https://www.toxnfill50.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "8d4a561d",
+      "clinic_name": "휴먼피부과의원",
+      "row_index": 3006,
+      "candidate_urls": [
+        {
+          "url": "https://jamsilhuman.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "322c3adc",
+      "clinic_name": "굿라인성형외과의원",
+      "row_index": 77,
+      "candidate_urls": [
+        {
+          "url": "http://www.good-line.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "7c152817",
+      "clinic_name": "권장덕케이성형외과의원",
+      "row_index": 81,
+      "candidate_urls": [
+        {
+          "url": "http://idea-clinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "35f59955",
+      "clinic_name": "글로벌성형외과의원",
+      "row_index": 91,
+      "candidate_urls": [
+        {
+          "url": "http://www.globalps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f5f29336",
+      "clinic_name": "글로비성형외과의원",
+      "row_index": 92,
+      "candidate_urls": [
+        {
+          "url": "https://glovips.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "fa0bcad6",
+      "clinic_name": "김영진성형외과의원",
+      "row_index": 2294,
+      "candidate_urls": [
+        {
+          "url": "http://www.youngforever.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f94da0d1",
+      "clinic_name": "김인중성형외과의원",
+      "row_index": 101,
+      "candidate_urls": [
+        {
+          "url": "http://www.ijclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "7ba081bb",
+      "clinic_name": "김종서성형외과의원",
+      "row_index": 102,
+      "candidate_urls": [
+        {
+          "url": "http://www.surgery.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "cf6f0e5e",
+      "clinic_name": "김형진베이직성형외과의원",
+      "row_index": 107,
+      "candidate_urls": [
+        {
+          "url": "http://www.drkhj.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "91956adc",
+      "clinic_name": "노블와이성형외과의원",
+      "row_index": 127,
+      "candidate_urls": [
+        {
+          "url": "http://www.nobley.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3abc9a89",
+      "clinic_name": "눈높이성형외과의원",
+      "row_index": 134,
+      "candidate_urls": [
+        {
+          "url": "http://noonopiclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "8afe5e63",
+      "clinic_name": "닥터홍성형외과의원",
+      "row_index": 184,
+      "candidate_urls": [
+        {
+          "url": "http://www.hairgraft.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "5ada524c",
+      "clinic_name": "대윤성형외과의원",
+      "row_index": 3081,
+      "candidate_urls": [
+        {
+          "url": "http://www.bodycenter.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a931f741",
+      "clinic_name": "두한성형외과의원",
+      "row_index": 250,
+      "candidate_urls": [
+        {
+          "url": "http://www.duhans.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "e49556af",
+      "clinic_name": "드림성형외과의원",
+      "row_index": 253,
+      "candidate_urls": [
+        {
+          "url": "http://www.e-dream.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "45d09c48",
+      "clinic_name": "디자이너성형외과의원",
+      "row_index": 277,
+      "candidate_urls": [
+        {
+          "url": "http://www.beauty-people.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "a6b1025e",
+      "clinic_name": "라비앙성형외과의원",
+      "row_index": 290,
+      "candidate_urls": [
+        {
+          "url": "http://www.lavianps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c71127e8",
+      "clinic_name": "라포레성형외과의원",
+      "row_index": 307,
+      "candidate_urls": [
+        {
+          "url": "http://www.clinicforet.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "4e58edf4",
+      "clinic_name": "랩29성형외과의원",
+      "row_index": 2352,
+      "candidate_urls": [
+        {
+          "url": "https://www.lab29ps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "4d80958e",
+      "clinic_name": "렉스성형외과의원",
+      "row_index": 323,
+      "candidate_urls": [
+        {
+          "url": "http://www.rexclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "60028e4e",
+      "clinic_name": "리뉴업성형외과의원",
+      "row_index": 363,
+      "candidate_urls": [
+        {
+          "url": "https://www.renewupps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "83b09e9a",
+      "clinic_name": "리아이성형외과의원",
+      "row_index": 381,
+      "candidate_urls": [
+        {
+          "url": "http://li-eye.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "38855385",
+      "clinic_name": "리팅성형외과의원",
+      "row_index": 402,
+      "candidate_urls": [
+        {
+          "url": "http://www.yonseiplus.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "3875bac0",
+      "clinic_name": "리핌성형외과의원",
+      "row_index": 409,
+      "candidate_urls": [
+        {
+          "url": "http://leepeemps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "eecab711",
+      "clinic_name": "비긴성형외과의원",
+      "row_index": 2468,
+      "candidate_urls": [
+        {
+          "url": "https://www.beginps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "fbb874d6",
+      "clinic_name": "스마트성형외과의원",
+      "row_index": 2138,
+      "candidate_urls": [
+        {
+          "url": "http://www.smartps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "9081a00a",
+      "clinic_name": "씨앤씨성형외과의원",
+      "row_index": 2529,
+      "candidate_urls": [
+        {
+          "url": "http://www.cncclinic.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "8f308f6c",
+      "clinic_name": "아름다운성형외과의원",
+      "row_index": 3250,
+      "candidate_urls": [
+        {
+          "url": "http://www.pretty2u.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "29889255",
+      "clinic_name": "아모라타성형외과의원",
+      "row_index": 2535,
+      "candidate_urls": [
+        {
+          "url": "https://www.amorata.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "09429df8",
+      "clinic_name": "아몬드성형외과의원",
+      "row_index": 2536,
+      "candidate_urls": [
+        {
+          "url": "https://www.amondnh.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "56d1052d",
+      "clinic_name": "안병준성형외과의원",
+      "row_index": 2552,
+      "candidate_urls": [
+        {
+          "url": "http://www.psahn.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "c0ec4241",
+      "clinic_name": "양시강성형외과의원",
+      "row_index": 1439,
+      "candidate_urls": [
+        {
+          "url": "http://www.psyangclinic.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "cf3b4d24",
+      "clinic_name": "오브성형외과의원",
+      "row_index": 2594,
+      "candidate_urls": [
+        {
+          "url": "http://www.ovveps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "827e4943",
+      "clinic_name": "오브제성형외과의원",
+      "row_index": 2595,
+      "candidate_urls": [
+        {
+          "url": "http://www.jnsps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "d3c8408d",
+      "clinic_name": "오페라성형외과의원",
+      "row_index": 2602,
+      "candidate_urls": [
+        {
+          "url": "http://www.operasurgery.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "dc85b2f5",
+      "clinic_name": "오호성형외과의원",
+      "row_index": 2603,
+      "candidate_urls": [
+        {
+          "url": "https://www.oholifting.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": false,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "03dae266",
+      "clinic_name": "원트성형외과의원",
+      "row_index": 2615,
+      "candidate_urls": [
+        {
+          "url": "https://wantprs.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "f3f0dab2",
+      "clinic_name": "윤정섭성형외과의원",
+      "row_index": 2171,
+      "candidate_urls": [
+        {
+          "url": "http://www.yoonbeauty.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "7f8ad217",
+      "clinic_name": "지인성형외과의원",
+      "row_index": 2986,
+      "candidate_urls": [
+        {
+          "url": "http://www.jiinps.com/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    },
+    {
+      "clinic_id": "9d725599",
+      "clinic_name": "카라성형외과의원",
+      "row_index": 3335,
+      "candidate_urls": [
+        {
+          "url": "http://www.caraps.co.kr/",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "distance_m": null,
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true,
+          "status": "unverified_candidate"
+        }
+      ]
+    }
+  ],
+  "status": "STAGING_REVIEW_ONLY"
+}
