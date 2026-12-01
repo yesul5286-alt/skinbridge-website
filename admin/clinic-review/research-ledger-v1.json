@@ -1,0 +1,39 @@
+{
+  "schema_version": "skinbridge.clinic-research-ledger.v1",
+  "project": "Skinbridge 홈페이지 리뉴얼",
+  "purpose": "Collect official clinic website, clinic-published hours/services, verified Instagram profile link, and ONE clinic facility representative photo candidate for each unpartnered clinic in the existing directory.",
+  "source": {
+    "repository": "yesul5286-alt/skinbridge-website",
+    "branch": "feature/nonpartner-clinic-review-pilot",
+    "clinic_dir_path": "tw/data/dir.json",
+    "blob_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+    "rows": 3523,
+    "nonpartner_rows": 3513
+  },
+  "progress": {
+    "next_row_index": 0,
+    "inspected_rows": 0,
+    "nonpartner_processed": 0,
+    "nonpartner_remaining": 3513,
+    "official_homepage_verified": 0,
+    "official_instagram_verified": 0,
+    "photo_candidate_found": 0,
+    "last_batch": null,
+    "completed": false
+  },
+  "run_policy": {
+    "batch_size": 30,
+    "continue_without_new_user_turn": true,
+    "no_main_changes": true,
+    "no_website_publication": true,
+    "no_photo_image_download": true,
+    "save_source_urls_only": true,
+    "approved_photo_usage_required": true,
+    "official_homepage_first": true,
+    "external_search_discovery_candidates_only": true,
+    "never_invent_missing_fields": true,
+    "do_not_use_search_result_snippets_as_source": true
+  },
+  "batches": [],
+  "notes": "Schedule can process without a further chat prompt after recurring task activation. Draft PR branch is research/staging only; each run must check SHA/ID mapping and persist a batch before advancing this cursor. Official clinic website and its linked Instagram are strong evidence, but not proof of contractual or foreign-patient-registration status. Public image display requires separate rights clearance."
+}
