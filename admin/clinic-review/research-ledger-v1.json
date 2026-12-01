@@ -11,14 +11,14 @@
     "nonpartner_rows": 3513
   },
   "progress": {
-    "next_row_index": 40,
-    "inspected_rows": 40,
-    "nonpartner_processed": 30,
-    "nonpartner_remaining": 3483,
-    "official_homepage_verified": 16,
+    "next_row_index": 70,
+    "inspected_rows": 70,
+    "nonpartner_processed": 60,
+    "nonpartner_remaining": 3453,
+    "official_homepage_verified": 33,
     "official_instagram_verified": 0,
-    "photo_candidate_found": 0,
-    "last_batch": "20261202_rows0010-0039",
+    "photo_candidate_found": 1,
+    "last_batch": "20261202_rows0040-0069",
     "completed": false
   },
   "run_policy": {
@@ -43,6 +43,21 @@
       "nonpartner_processed": 30,
       "website_verified": 16,
       "source": "web checked official pages",
+      "at": "2026-12-02"
+    },
+    {
+      "batch_id": "20261202_rows0040-0069",
+      "path": "admin/clinic-review/research-batches/20261202_rows0040-0069.json",
+      "start_row_index": 40,
+      "end_row_index_exclusive": 70,
+      "nonpartner_processed": 30,
+      "website_verified": 17,
+      "website_candidates": 3,
+      "services_verified": 15,
+      "hours_verified": 14,
+      "instagram_verified": 0,
+      "photo_candidate_found": 1,
+      "source": "web checked official clinic pages; candidates kept separate; conflicting addresses and phones flagged",
       "at": "2026-12-02"
     }
   ],
