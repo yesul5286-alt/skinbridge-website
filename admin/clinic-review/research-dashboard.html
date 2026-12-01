@@ -38,6 +38,7 @@ button{background:#222;color:#fff;border:0;border-radius:7px;padding:9px 14px;fo
 <div class="progress" role="progressbar" aria-label="병원 기본조사 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressbar"><span id="bar" style="width:0%"></span></div>
 <p class="summary" id="progressDesc">병원 ID 기준으로 중복 없이 계산</p>
 <div class="graph" id="coverage"></div>
+<p class="summary" id="readiness">홈페이지 콘텐츠 준비 단계 확인 중</p>
 </section>
 <div class="grid">
 <section class="section">
@@ -58,6 +59,7 @@ button{background:#222;color:#fff;border:0;border-radius:7px;padding:9px 14px;fo
 </main>
 <script type="module">
 import {buildResearchIndex,prioritizeFollowups} from "./research-ops.mjs";
+import {assessClinic} from "./research-scoring.mjs";
 const $=s=>document.querySelector(s);
 function el(tag,text,cls){const z=document.createElement(tag);if(text!==undefined)z.textContent=String(text);if(cls)z.className=cls;return z;}
 function metric(parent,count,label){const z=el("div",undefined,"metric");z.append(el("strong",count.toLocaleString()),el("small",label));parent.append(z);}
@@ -69,6 +71,9 @@ async function boot(){
  const index=buildResearchIndex(ledger,batches);
  const queues=prioritizeFollowups(index,{limit:1000});
  const s=index.stats;
+ const assessments=batches.flatMap(b=>b.records.map(assessClinic));
+ const ready=assessments.filter(a=>a.website_content_stage==="research_ready").length;
+ const review=assessments.filter(a=>a.needs_manual_review).length;
  $("#topCards").replaceChildren();
  for(const [n,v] of [[s.nonpartner_total,"전체 비제휴 표시"],[s.recorded_unique,"조사 완료"],[s.nonpartner_total-s.recorded_unique,"미조사"],[s.official_sites,"공식 홈페이지 확인"]]) {
  const z=el("div",undefined,"card");z.append(el("b",n.toLocaleString()),el("small",v));$("#topCards").append(z);
@@ -80,6 +85,7 @@ async function boot(){
    (s.consistency_ok?"중복 및 개수 대조 정상":"원장/배치 수치 불일치: 관리자 재검토 필요");
  $("#coverage").replaceChildren();
  for(const [n,label] of [[s.official_sites,"공식 홈페이지"],[s.services,"진료 항목"],[s.hours,"운영시간"],[s.instagram_profiles,"공식 인스타그램"],[s.photo_candidates,"사진 후보"]])metric($("#coverage"),n,label);
+ $("#readiness").textContent="공식 출처 기반 콘텐츠 조사 준비 "+ready+"곳 · 추가 수동 검토 "+review+"곳 · 사진 공개/예약 연결은 별도 승인 필요. 점수는 의료서비스 품질 평가가 아님.";
  function queueRender(){
    const t=$("#queueType").value,all=queues[t],out=$("#queue");out.replaceChildren();
    const limit=40;
