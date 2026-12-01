@@ -15,8 +15,8 @@ test("name classification is only a discovery hint, not a medical specialty clai
 test("all 3513 nonpartner hospitals preserved and partner flags excluded",()=>{
  const p=plannedBatch(db,batches);
  assert.equal(p.total_nonpartner,3513);
- assert.equal(p.processed_unique,60);
- assert.equal(p.remaining,3453);
+ assert.equal(p.processed_unique,90);
+ assert.equal(p.remaining,3423);
  assert.equal(p.selected.length,30);
  assert.equal(p.all_targets_preserved,true);
  assert.equal(p.totals_by_name_heuristic.dermatology,624);
@@ -47,8 +47,8 @@ test("done priority batches are excluded without altering the legacy sequential 
   records:plan.selected.map(x=>({clinic_id:x.clinic_id,clinic_name:x.clinic_name,row_index:x.row_index}))
  };
  const again=plannedBatch(db,[...batches,nextBatch]);
- assert.equal(again.processed_unique,90);
- assert.equal(again.remaining,3423);
+ assert.equal(again.processed_unique,120);
+ assert.equal(again.remaining,3393);
  assert.equal(again.selected.some(x=>plan.selected.some(y=>x.clinic_id===y.clinic_id)),false);
  assert.equal(led.progress.next_row_index,70);
 });
