@@ -267,6 +267,66 @@
       "official_homepage": {
         "status": "not_verified",
         "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "성북구 강피부과 공식 홈페이지 미확인(다른 병원 URL과 연결 금지)"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2738,
+      "clinic_id": "cf005d3e",
+      "clinic_name": "강태욱피부과의원",
+      "db_reference": {
+        "district_zh": "城東區",
+        "dong": "행당동",
+        "phone": "02-2291-9500",
+        "address": "서울특별시 성동구 행당로 84, 302호 (행당동, 한진종합상가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
         "candidate_url": "http://www.ktwskin.com/",
         "evidence_url": "https://www.hira.or.kr/",
         "review_required": true
@@ -306,67 +366,7 @@
         "permission_evidence_url": null
       },
       "warnings": [
-        "HIRA에 URL 기재, 사이트 직접 접속 실패"
-      ],
-      "collected_at": "2026-12-02",
-      "publication_status": "not_published"
-    },
-    {
-      "row_index": 2738,
-      "clinic_id": "cf005d3e",
-      "clinic_name": "강태욱피부과의원",
-      "db_reference": {
-        "district_zh": "城東區",
-        "dong": "행당동",
-        "phone": "02-2291-9500",
-        "address": "서울특별시 성동구 행당로 84, 302호 (행당동, 한진종합상가)",
-        "partner": "",
-        "hours_source": null
-      },
-      "priority_tier": "dermatology",
-      "official_homepage": {
-        "status": "not_verified",
-        "url": null,
-        "candidate_url": null,
-        "evidence_url": "https://www.hira.or.kr/",
-        "review_required": true
-      },
-      "instagram": {
-        "status": "not_verified",
-        "account_url": null,
-        "handle": null,
-        "evidence_url": null
-      },
-      "services": {
-        "status": "not_verified",
-        "categories": [],
-        "evidence_url": null
-      },
-      "hours": {
-        "status": "not_verified",
-        "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
-      },
-      "representative_photo": {
-        "status": "not_checked",
-        "candidate_url": null,
-        "source_page_url": null,
-        "photo_type": null,
-        "rights_status": "unverified",
-        "permission_evidence_url": null
-      },
-      "warnings": [
-        "공식 홈페이지를 찾지 못함"
+        "HIRA에서 강태욱피부과 공식 URL 표기 발견, 직접 홈페이지 접속 실패; 지점/주소 검증 전 확정 금지"
       ],
       "collected_at": "2026-12-02",
       "publication_status": "not_published"
@@ -760,7 +760,7 @@
         "evidence_url": null
       },
       "services": {
-        "status": "official_site_listed",
+        "status": "public_authority_listed_not_clinic_site_verified",
         "categories": [
           "피부레이저·색소",
           "피부미용",
@@ -791,7 +791,9 @@
         "rights_status": "unverified",
         "permission_evidence_url": null
       },
-      "warnings": [],
+      "warnings": [
+        "진료항목은 강남구 의료관광 공식 등재정보로 확인했으며 병원 홈페이지의 메뉴에서 직접 재검증 필요"
+      ],
       "collected_at": "2026-12-02",
       "publication_status": "not_published"
     },
@@ -934,10 +936,10 @@
         "review_required": true
       },
       "instagram": {
-        "status": "not_verified",
-        "account_url": null,
-        "handle": null,
-        "evidence_url": null
+        "status": "verified_official_site_link",
+        "account_url": "https://www.instagram.com/kangskinclinic",
+        "handle": "kangskinclinic",
+        "evidence_url": "https://kangskin.co.kr/"
       },
       "services": {
         "status": "official_site_listed",
@@ -973,7 +975,8 @@
         "permission_evidence_url": null
       },
       "warnings": [
-        "DB 전화02-567-4962 / 병원 공식 홈페이지 전화02-584-9007 불일치; 현행 연락처 검수 필요"
+        "DB 전화02-567-4962 / 병원 공식 홈페이지 전화02-584-9007 불일치; 현행 연락처 검수 필요",
+        "강한피부과 교대점 공식 사이트 링크를 통해 인스타그램 계정 확인, 프로필 접속 상태 별도"
       ],
       "collected_at": "2026-12-02",
       "publication_status": "not_published"
@@ -1557,7 +1560,7 @@
         "evidence_url": null
       },
       "services": {
-        "status": "official_site_listed",
+        "status": "official_event_listed_not_permanent_menu_verified",
         "categories": [
           "리프팅",
           "스킨부스터",
@@ -1589,7 +1592,9 @@
         "rights_status": "unverified",
         "permission_evidence_url": null
       },
-      "warnings": [],
+      "warnings": [
+        "시술 분류는 공식 사이트의 12월 이벤트 안내에서 확인, 상시 시술 제공 확정 전 재검증 필요"
+      ],
       "collected_at": "2026-12-02",
       "publication_status": "not_published"
     },
@@ -1841,8 +1846,8 @@
     "website_verified": 12,
     "website_candidates": 7,
     "hours_verified": 12,
-    "services_verified": 9,
-    "instagram_verified": 1,
+    "services_verified": 7,
+    "instagram_verified": 2,
     "photo_candidates": 2,
     "conflicts": 2
   },
@@ -1855,5 +1860,6 @@
     "operating_db_untouched": true,
     "full_census_3513_preserved": true,
     "no_claim_of_booking_or_foreign_patient_registration": true
-  }
+  },
+  "audit_note": "Corrected mistaken mapping of ktwskin.com to similarly named Gang Dermatology vs Kang Tae-wook dermatology. Official-site-first research; events and government medical-tourism service lists are not equivalent to branch permanent treatment menus."
 }
