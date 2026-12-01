@@ -13,6 +13,7 @@ import {fileURLToPath} from "node:url";
 import {gitBlobSha} from "./research-continuation.mjs";
 import {matchOsmCandidates,OSM_QUERY,OSM_ATTRIBUTION} from "./homepage-candidate-source.mjs";
 import {verifyDiscoveredClinics} from "./homepage-evidence.mjs";
+import {fetchHiraSeoul,matchHiraWebsites,HIRA_ATTRIBUTION} from "./homepage-hira-source.mjs";
 
 const repoRoot=resolve(fileURLToPath(new URL("../..",import.meta.url)));
 const load=async p=>JSON.parse(await readFile(join(repoRoot,p),"utf8"));
@@ -56,30 +57,34 @@ export async function queryOsm({request=fetch,timeoutMs=90000}={}){
  if(!Array.isArray(json.elements))throw Error("OVERPASS_NOT_JSON_ELEMENTS");
  return json;
 }
-export async function buildThroughputReport({directory,sourceSha,ledger,batches,cohort,osm,
+export async function buildThroughputReport({directory,sourceSha,ledger,batches,cohort,osm=null,hira=null,
   verifyLimit=100,concurrency=4,request=fetch,dns}={}){
  if(sourceSha!==ledger.source.blob_sha)throw Error("SOURCE_SHA_CHANGED");
  const {done_count,pending}=pendingCohort(directory,ledger,batches,cohort);
  const scopeIds=pending.map(t=>t.clinic_id);
- const candidates=matchOsmCandidates(directory,osm,new Set(batches.flatMap(b=>b.records.map(r=>r.clinic_id))),{scopeIds,maxPerClinic:2});
+ const previously=new Set(batches.flatMap(b=>b.records.map(r=>r.clinic_id)));
+ if(!osm&&!hira)throw Error("NO_DISCOVERY_SOURCE");
+ const candidates=hira?
+   matchHiraWebsites(directory,hira,previously,{scopeIds,maxPerClinic:2}):
+   matchOsmCandidates(directory,osm,previously,{scopeIds,maxPerClinic:2});
  const verified=await verifyDiscoveredClinics(candidates.matches,{concurrency,limit:verifyLimit,request,dns,delayMs:750});
  return {
   schema_version:"skinbridge.homepage-throughput-review.v1",
   generated_at:new Date().toISOString(),source_directory_sha:sourceSha,
   cohort:{total:1000,previously_committed:done_count,pending:pending.length},
-  summary:{osm_website_elements:candidates.source_element_count,osm_matched_clinics:candidates.matched_clinics,
+  summary:{source_provider:hira?"HIRA":"OSM",source_rows:candidates.source_element_count,candidate_matched_clinics:candidates.matched_clinics,
    directly_checked_clinics:verified.length,directly_confirmed:verified.filter(x=>x.status==="verified_direct").length,
    unverified_or_blocked:verified.filter(x=>x.status!=="verified_direct").length,
    candidates_without_direct_check:Math.max(0,candidates.matched_clinics-verified.length),
    first_pass_ledger_progress_added:0},
-  policy:{dataset_attribution:OSM_ATTRIBUTION,not_from_search_snippets:true,
+  policy:{dataset_attribution:candidates.attribution,not_from_search_snippets:true,
    no_image_download:true,no_automatic_publication:true,no_unverified_completion_count:true,
    manual_review_required_before_ledger_commit:true,robots_and_dns_check:true},
   verified_site_attempts:verified,
   discovered_candidates:candidates.matches.map(x=>({
    clinic_id:x.clinic_id,clinic_name:x.clinic_name,row_index:x.row_index,
-   candidate_urls:x.candidates.map(c=>({url:c.candidate_url,source_url:c.source_url,distance_m:c.distance_m,
-     name_match:c.name_match,phone_match:c.phone_match,status:"unverified_candidate"}))
+   candidate_urls:x.candidates.map(c=>({url:c.candidate_url,source_url:c.source_url,distance_m:c.distance_m??null,
+     name_match:c.name_match,phone_match:c.phone_match,road_match:c.road_match??null,status:"unverified_candidate"}))
   }))
  };
 }
@@ -90,7 +95,7 @@ function getOptions(argv){
   o[argv[i].slice(2)]=argv[++i];
  }
  const n=(name,fallback,max)=>{const v=o[name]==null?fallback:Number(o[name]);if(!Number.isInteger(v)||v<1||v>max)throw Error("Invalid "+name);return v;};
- return {osmFile:o["osm-file"],output:o.output||"/tmp/skinbridge-homepage-throughput.json",
+ return {osmFile:o["osm-file"],hiraFile:o["hira-file"],output:o.output||"/tmp/skinbridge-homepage-throughput.json",
   verifyLimit:n("verify-limit",120,1000),concurrency:n("concurrency",4,6)};
 }
 async function main(){
@@ -109,8 +114,12 @@ async function main(){
   await writeFile(output,JSON.stringify(report,null,2)+"\n");
   process.stdout.write(JSON.stringify(report.summary)+"\n");return;
  }
- let osm;
- try{osm=opts.osmFile?JSON.parse(await readFile(resolve(opts.osmFile),"utf8")):await queryOsm();}
+ let osm=null,hira=null;
+ try{
+  if(opts.hiraFile)hira=JSON.parse(await readFile(resolve(opts.hiraFile),"utf8"));
+  else if(process.env.HIRA_SERVICE_KEY)hira=await fetchHiraSeoul({serviceKey:process.env.HIRA_SERVICE_KEY});
+  else osm=opts.osmFile?JSON.parse(await readFile(resolve(opts.osmFile),"utf8")):await queryOsm();
+ }
  catch(e){
   const report={schema_version:"skinbridge.homepage-throughput-review.v1",
    status:"BLOCKED_OPEN_DATA_SOURCE",error:String(e.message||e),
@@ -118,7 +127,7 @@ async function main(){
   await writeFile(output,JSON.stringify(report,null,2)+"\n");
   process.stderr.write(report.error+"\n");process.exitCode=2;return;
  }
- const report=await buildThroughputReport({directory,sourceSha,ledger,batches,cohort,osm,
+ const report=await buildThroughputReport({directory,sourceSha,ledger,batches,cohort,osm,hira,
   verifyLimit:opts.verifyLimit,concurrency:opts.concurrency});
  report.status="STAGING_REVIEW_ONLY";
  await writeFile(output,JSON.stringify(report,null,2)+"\n","utf8");
