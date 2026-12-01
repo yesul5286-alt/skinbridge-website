@@ -1,0 +1,50 @@
+name: Skinbridge homepage throughput pilot (staging only)
+on:
+  push:
+    branches:
+      - feature/nonpartner-clinic-review-pilot
+    paths:
+      - admin/clinic-review/throughput-run-request-20261202.txt
+
+permissions:
+  contents: write
+
+concurrency:
+  group: skinbridge-one-shot-homepage-throughput
+  cancel-in-progress: false
+
+jobs:
+  check-bulk-homepages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/nonpartner-clinic-review-pilot
+          persist-credentials: true
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run offline integrity tests
+        run: |
+          node --test admin/clinic-review/homepage-throughput.test.mjs
+          node --test admin/clinic-review/research-continuation.test.mjs
+      - name: One bounded OpenStreetMap discovery and official-site check
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p admin/clinic-review/homepage-scout-results
+          set +e
+          node admin/clinic-review/run-homepage-throughput.mjs --output admin/clinic-review/homepage-scout-results/osm-1000-20261202.json --verify-limit 120 --concurrency 4
+          code=$?
+          set -e
+          if [[ -f admin/clinic-review/homepage-scout-results/osm-1000-20261202.json ]]; then
+            node -e "const r=require('./admin/clinic-review/homepage-scout-results/osm-1000-20261202.json');console.log('Research scout summary:',JSON.stringify(r.summary||{status:r.status,error:r.error,cohort_pending:r.cohort_pending}));"
+            git add admin/clinic-review/homepage-scout-results/osm-1000-20261202.json
+            if ! git diff --cached --quiet; then
+              git -c user.name='skinbridge-research-bot' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'research: save bounded homepage candidate screening report (not ledger progress)'
+              git push origin HEAD:feature/nonpartner-clinic-review-pilot
+            fi
+          fi
+          exit "$code"
