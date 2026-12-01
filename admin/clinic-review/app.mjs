@@ -24,6 +24,18 @@ function renderDetail(){const wrap=$("#details");wrap.replaceChildren();
  head.append(left,r.match_status==="matched"?pill("일치 · 검수 가능"):pill("연결 차단","block"));body.append(head);
  if(r.match_status!=="matched")body.append(el("p","승인 차단: "+r.reason,"notice"));
  if(r.notes)body.append(el("p","조사 메모: "+r.notes,"notice"));
+ const photo=r.photo||{},pbox=el("section",null,"info");
+ pbox.append(el("strong","대표 사진 · 병원당 1장"),el("div",
+   photo.candidate_url?"공식 사이트에서 사진 후보 발견 · 상업적 이용 허가 전까지 게시 금지":"후보 미수집 · 병원 내부/외관 사진 1장 추가 조사 필요","field-old"));
+ if(photo.candidate_url){
+   const pr=el("div",null,"field-source");
+   pr.append(el("span","사진 후보: "),makeAnchor(photo.candidate_url,"원본 사진 보기 (외부 사이트)"));
+   pbox.append(pr);
+   if(photo.source_page_url){const source=el("div",null,"field-source");source.append(el("span","출처 페이지: "),makeAnchor(photo.source_page_url,"병원 공식 홈페이지에서 확인"));pbox.append(source);}
+   pbox.append(el("div","종류: "+(photo.photo_type||"미분류")+" · 사용권: "+(photo.rights_status||"미확인"),"field-old"));
+ }
+ if(photo.note)pbox.append(el("div",photo.note,"field-old"));
+ body.append(el("h3","대표 사진 수집·권리 검수","section-h"),pbox);
  const grid=el("div",null,"grid");grid.append(
    info("기존 DB의 병원명",r.clinic?.name||"매칭 불가"),
    info("기존 DB 주소",r.clinic?.address||"—"),
