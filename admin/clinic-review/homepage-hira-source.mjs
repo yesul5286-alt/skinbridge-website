@@ -29,7 +29,7 @@ export function parseHospBasisXml(xml){
  const code=field(s,"resultCode");
  if(code&&code!=="00"&&code!=="0")throw Error("HIRA_RESPONSE_CODE_"+code);
  const totalText=field(s,"totalCount"),total=Number(totalText);
- if(!Number.isInteger(total)||total<0)throw Error("HIRA_MISSING_TOTAL_COUNT");
+ if(!totalText||!Number.isInteger(total)||total<0)throw Error("HIRA_MISSING_TOTAL_COUNT");
  const rows=[];
  for(const m of s.matchAll(/<item(?:\s[^>]*)?>([\s\S]*?)<\/item>/gi)){
   const v=m[1];
