@@ -956,6 +956,8 @@ details.pi[open] .pi-h::after{content:"−"}
 .bk-times{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .bk-times button{min-height:44px;border:1px solid #D9D3C9;background:var(--white);color:var(--ink);font:500 .9rem var(--latin)}
 .bk-times button[aria-pressed=true]{background:#ECE5DC;border-color:var(--rose);color:var(--rose-deep)}
+.bk-times.per{grid-template-columns:repeat(2,minmax(0,1fr))}
+.bk-times.per button{font:500 .88rem var(--sans)}
 
 /* ===== 3차: 목록 가로형 ===== */
 .k9{font:italic 400 1.25em "Libre Caslon Text",Georgia,serif;color:var(--rose);letter-spacing:0}
@@ -1327,6 +1329,8 @@ details.pi[open] .pi-h::after{content:"−"}
 .ws-go{display:flex;align-items:center;justify-content:center;width:100%;min-height:48px;margin-top:16px;border:0;border-radius:12px;background:var(--line-green);color:#fff;font:inherit;font-weight:600;font-size:.95rem;cursor:pointer}
 .ws-go:disabled{opacity:.6}
 .ws-fine{font-size:.76rem;color:var(--muted);margin:8px 0 0;line-height:1.55}
+.ws-err{font-size:.82rem;color:#A3292E;margin:10px 0 0;line-height:1.55}
+.ws-err:empty{display:none}
 .ws-done{text-align:center;padding:14px 8px 4px}
 .ws-done .ck{width:52px;height:52px;border-radius:50%;background:var(--rose);color:#fff;font-size:26px;line-height:52px;margin:0 auto 10px}
 .ws-done p{margin:6px 0 0;font-size:.86rem;color:var(--muted)}
