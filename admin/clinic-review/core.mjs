@@ -45,6 +45,7 @@ export function normalizeRecords(input) {
     if(r&&r.clinic_id&&r.fields) return {
       clinic_id:BLANK(r.clinic_id),clinic_name:BLANK(r.clinic_name),region:BLANK(r.region),
       source_date:BLANK(r.source_date), notes:BLANK(r.notes),
+      website_status:BLANK(r.website_status),
       fields:r.fields.filter(f=>f&&typeof f.key==="string").map(f=>({
         key:BLANK(f.key),label:BLANK(f.label),value:BLANK(f.value),source_url:safeHttpUrl(f.source_url),origin:BLANK(f.origin),evidence_grade:BLANK(f.evidence_grade)
       }))
@@ -56,17 +57,23 @@ export function normalizeRecords(input) {
     const hoursSource=get("운영시간 출처 URL");
     const grade=get("시술 정보 등급");
     const hs=get("운영시간 검증 상태");
+    const explicitStatus=get("홈페이지 판정")||get("홈페이지 검증 상태");
+    // Legacy 34-clinic CSV was gathered from original clinic site pages; a
+    // recognized official page verification grade is needed if no status column exists.
+    const websiteStatus=explicitStatus||(
+      ws&&((/지점 공식|공식 지점/.test(grade+" "+hs))&&!/과거 행사|네트워크 공통/.test(grade))?
+        "official_site_checked":"unverified");
     const fields=[];
     const add=(key,label,value,source,origin,ev)=>{
       if(BLANK(value))fields.push({key,label,value:BLANK(value),source_url:safeHttpUrl(source),origin:BLANK(origin),evidence_grade:BLANK(ev)});
     };
     add("website","공식 홈페이지",ws,ws,"홈페이지","공식 사이트 확인");
-    add("service_categories","공개 진료 분류",get("공개 진료 분류"),servicesSource,"공식 시술 안내",grade);
-    add("service_examples","공개 시술/장비",get("공개 시술/장비 예시"),servicesSource,"공식 시술 안내",grade);
+    add("service_categories","공개 진료 분류",get("공개 진료 분류")||get("시술 분류"),servicesSource,"공식 시술 안내",grade);
+    add("service_examples","공개 시술/장비",get("공개 시술/장비 예시")||get("시술·장비 예시"),servicesSource,"공식 시술 안내",grade);
     DAY_KEYS.forEach((d,j)=>add("hours."+d,DAYS[j]+" 진료시간",get(DAYS[j]),hoursSource,"공식 진료시간",hs));
     add("lunch","점심시간",get("점심시간"),hoursSource,"공식 진료시간",hs);
-    add("hours_exception","공휴일·접수 예외",get("공휴일·예외·접수 관련"),hoursSource,"진료시간 안내",hs);
-    return {clinic_id:id,clinic_name:name,region:get("지역"),source_date:get("정보 수집일"),notes:get("오류·재확인 메모"),fields};
+    add("hours_exception","공휴일·접수 예외",get("공휴일·예외·접수 관련")||get("예외·접수 안내"),hoursSource,"진료시간 안내",hs);
+    return {clinic_id:id,clinic_name:name,region:get("지역"),source_date:get("정보 수집일"),notes:get("오류·재확인 메모"),website_status:websiteStatus,fields};
   });
 }
 export function indexDirectory(dir) {
@@ -99,15 +106,24 @@ export function buildReview(dir, input) {
     else if(!r.clinic_name||canonicalName(r.clinic_name)!==canonicalName(clinic.name)){
       match_status="blocked";reason="DB 병원명과 조사 병원명이 일치하지 않음";
     }
+    const websiteField=r.fields.find(f=>f.key==="website");
+    const officialSite=websiteField&&safeHttpUrl(websiteField.value);
+    const officialHost=officialSite?new URL(officialSite).hostname.toLowerCase().replace(/^www\./,""):"";
+    const officialVerified=r.website_status==="official_site_checked";
     const fields=r.fields.map(f=>{
       const unsafeGrade=/네트워크 공통|과거 행사|오래됨|미확인/.test(f.evidence_grade);
+      // A web/hira/third-party directory timestamp is NOT an original official-site citation.
+      const sourceHost=f.source_url?new URL(f.source_url).hostname.toLowerCase().replace(/^www\./,""):"";
+      const officialSource=Boolean(officialHost&&sourceHost&&(sourceHost===officialHost||sourceHost.endsWith("."+officialHost)));
       const isHours=f.key.startsWith("hours.")||f.key==="lunch"||f.key==="hours_exception";
       const existing=isHours && f.key.startsWith("hours.") ? (
         clinic?.hours?.[DAY_KEYS.indexOf(f.key.slice(6))]??""
       ): f.key==="lunch" ? clinic?.lunch??"":"";
       const validField = ["website","service_categories","service_examples","lunch","hours_exception",...DAY_KEYS.map(d=>"hours."+d)].includes(f.key);
-      const blocked=!validField||!f.value||!f.source_url||unsafeGrade;
-      const fieldReason=!validField?"지원하지 않는 필드":!f.source_url?"검증 URL 없음":unsafeGrade?"지점 확인/최신성 부족":"";
+      const blocked=!validField||!f.value||!f.source_url||unsafeGrade||!officialVerified||!officialSource;
+      const fieldReason=!validField?"지원하지 않는 필드":!f.source_url?"검증 URL 없음":
+        !officialVerified?"공식 홈페이지 확인 전":!officialSource?"공식 홈페이지 도메인과 출처 불일치":
+        unsafeGrade?"지점 확인/최신성 부족":"";
       return {...f,existing:BLANK(existing),reviewable:!blocked,reason:fieldReason,decision:"pending"};
     });
     return {...r,index:i,clinic,match_status,reason,fields};
