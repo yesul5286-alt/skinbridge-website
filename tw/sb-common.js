@@ -143,7 +143,11 @@ function buildCamps(){ CAMPS = CLINICS.map(c => [c, campFor(c)]).filter(([, k]) 
 const quotaTxt = q => q ? `招募 <span class="num">${q}</span> 名` : "名額不限";
 buildCamps();
 
-/* 관리자 시트의 최신 병원 데이터를 읽는다. 실패하면 이 파일에 적힌 데이터를 그대로 쓴다. */
+/* 관리자 시트의 최신 병원 데이터를 읽는다.
+   2026-12-02: 서버(Apps Script)가 캐시가 비었을 때 6초 넘게 걸려 예전 6초 제한에 걸리면 이 파일의 예시 데이터(範例診所)가 고객에게 보였다.
+   - 기다리는 시간 20초
+   - 성공한 데이터는 이 브라우저에 보관(localStorage "sb-data", 14일) → 다음 방문 첫 화면부터 그 데이터, 서버 실패 때도 그 데이터
+   - 이 파일의 예시 병원(example:true)은 고객 화면에 쓰지 않음 */
 const DATA_URL = SHEET_URL ? SHEET_URL + "?action=data" : "";
 function normClinic(c){
   return Object.assign({ tone:"t1", tags:[], menu:[], features:null, doctors:[], photos:[], fields:null, perk:"", camp:null,
@@ -152,15 +156,28 @@ function normClinic(c){
 async function loadData(){
   if (!DATA_URL) return false;
   try {
-    const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), 6000);
+    const ctl = new AbortController(); const timer = setTimeout(() => ctl.abort(), DATA_WAIT);
     const r = await fetch(DATA_URL, { signal: ctl.signal }); clearTimeout(timer);
     const j = await r.json();
-    if (!j || !Array.isArray(j.clinics) || !j.clinics.length) return false;
+    if (!j || !Array.isArray(j.clinics) || !j.clinics.length) return !!DATA_CACHED;
     CLINICS.splice(0, CLINICS.length, ...j.clinics.map(normClinic));
     buildCamps();
+    try { localStorage.setItem("sb-data", JSON.stringify({ t: Date.now(), clinics: j.clinics })); } catch (_) {}
     return true;
-  } catch (_) { return false; }
+  } catch (_) { return !!DATA_CACHED; }   /* 서버 실패: 보관해 둔 데이터가 있으면 그걸로 계속 */
 }
+const DATA_WAIT = 20000;
+let DATA_CACHED = false;
+(function primeData(){
+  try {
+    const c = JSON.parse(localStorage.getItem("sb-data") || "null");
+    if (c && Array.isArray(c.clinics) && c.clinics.length && Date.now() - c.t < 14 * 864e5) {
+      CLINICS.splice(0, CLINICS.length, ...c.clinics.map(normClinic)); DATA_CACHED = true; buildCamps(); return;
+    }
+  } catch (_) {}
+  const real = CLINICS.filter(c => !c.example);   /* 보관 데이터가 없으면 예시 병원은 빼고 시작 */
+  CLINICS.splice(0, CLINICS.length, ...real); buildCamps();
+})();
 const bg = (c, i) => { const u = c.photos && c.photos[i || 0]; return u ? ` style="background-image:url('${String(u).replace(/['"()\\]/g, "")}')"` : ""; };
 const openCamps = () => CAMPS.filter(k => daysLeft(k.end) >= 0);
 const campOf = id => openCamps().find(k => k.clinic === id);

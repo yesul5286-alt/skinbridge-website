@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612020223">
+<link rel="stylesheet" href="/tw/sb.css?v=202612020232">
 </head>
 <body>
 <header class="hd">
@@ -37,7 +37,7 @@
 
 <div class="bar" id="bar" hidden><div class="bar-in" id="barIn"></div></div>
 
-<script src="/tw/sb-common.js?v=202612020223"></script>
+<script src="/tw/sb-common.js?v=202612020232"></script>
 <script>
 function viewApply(){
   const p = state.prefill || { type:"booking", clinic:"", item:"" };
@@ -49,6 +49,8 @@ function viewApply(){
     if (!nc) return viewNoClinic(Object.assign({}, p, { npFail: npDirState === "fail" }));
     return viewBooking(p);
   }
+  /* 2026-12-02: 최신 병원 데이터(서버·보관본)가 없으면 이 파일의 옛 데이터로 예약을 받지 않고 '다시 불러오기' 안내 */
+  if (typeof DATA_STATE !== "undefined" && !DATA_STATE.ok && p.clinic) return viewNoClinic(p);
   if (!clinicOf(p.clinic)) return viewNoClinic(p);
   const opts = CLINICS.map(c => `<option value="${c.id}" ${c.id === p.clinic ? "selected" : ""}>${esc(c.name)}（${c.region}）</option>`).join("");
   const min = new Date(Date.now() + 864e5).toISOString().slice(0,10);
@@ -767,7 +769,13 @@ function setPrefill(){
 }
 const MODE = new URLSearchParams(location.search).get("mode");
 function route(){ if (MODE === "review") { $("#app").innerHTML = viewReview(); setupReview(); } else if (MODE === "mine") { $("#app").innerHTML = viewMine(); setupMine(); } else { $("#app").innerHTML = viewApply(); setupForm(); } }
-loadData().then(ok => { DATA_STATE.ok = !!ok; }).finally(() => { setPrefill(); route(); initLine(); });
+/* 2026-12-02: 이 브라우저에 보관한 최신 데이터가 있으면 바로 그리고 서버 데이터는 뒤에서 받아 둠(다시 그리지 않아 입력이 흔들리지 않음).
+   없으면 '載入中…'을 보여 주며 서버를 기다림(최대 20초). */
+if (DATA_CACHED) { DATA_STATE.ok = true; setPrefill(); route(); initLine(); loadData(); }
+else {
+  $("#app").innerHTML = `<div class="view bk"><p class="note" style="padding:40px 0;text-align:center">載入中…</p></div>`;
+  loadData().then(ok => { DATA_STATE.ok = !!ok; }).finally(() => { setPrefill(); route(); initLine(); });
+}
 
 </script>
 </body>
