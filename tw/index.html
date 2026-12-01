@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612020446">
+<link rel="stylesheet" href="/tw/sb.css?v=202612020455">
 </head>
 <body>
 <header class="hd">
@@ -48,7 +48,7 @@
     <a href="#me" data-nav="me"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>我的</span></a>
 </nav>
 
-<script src="/tw/sb-common.js?v=202612020446"></script>
+<script src="/tw/sb-common.js?v=202612020455"></script>
 <script>
 /* ===== 화면 ===== */
 const HOME = {
@@ -351,6 +351,7 @@ function viewBook(){
 function viewMe(){
   const line = "https://line.me/R/ti/p/" + encodeURIComponent(LINE_ID);
   const f = favs.all().map(clinicOf).filter(Boolean);
+  const rc = recent.all().slice(0, 6).map(clinicOf).filter(Boolean);
   const pic = c => (c.photos && c.photos[0]) || (c.interior && c.interior[0]) || "";
   const rows = [
     ["list", "/apply/?mode=mine", "我的預約", "查看預約進度", ""],
@@ -362,7 +363,9 @@ function viewMe(){
     ${pgHead("我的", "MY PAGE", "Skinbridge 使用 LINE 登入，預約紀錄與通知都會在 LINE 聊天室中。", "hero-3")}
     <section><h2 class="pg-sh">收藏的診所 <small>SAVED</small></h2>${f.length
       ? `<div class="mf">${f.map(c => `<a href="#c-${c.id}"><span class="mf-img">${pic(c) ? `<img src="${esc(pic(c))}" alt="" loading="lazy">` : `<span>${esc(c.name)}</span>`}</span><b>${esc(c.name)}</b><small>${esc((REGION_EN[c.region] || c.region) + " · " + c.area)}</small></a>`).join("")}</div>`
-      : `<div class="mf-empty">${pgIc("heart")}<p>在診所頁面按 ♡ 即可收藏，收藏只會保存在這台裝置。<br><a href="#clinics">去找診所</a></p></div>`}</section>
+      : `<div class="mf-empty">${pgIc("heart")}<p>在診所頁面按 ♡ 即可收藏，收藏只會保存在這台裝置。<br><a href="#clinics">去找診所</a></p></div>`}
+      ${f.length ? `<div class="mf-share"><a class="btn light sm" data-favshare="line" href="#" target="_blank" rel="noopener">用 LINE 分享給朋友</a><a class="btn light sm" data-favshare="copy" href="#">複製清單連結</a></div>` : ""}</section>
+    ${rc.length ? `<section><h2 class="pg-sh">最近看過 <small>RECENT</small></h2><div class="mf mf-rc">${rc.map(c => `<a href="#c-${c.id}"><span class="mf-img">${pic(c) ? `<img src="${esc(pic(c))}" alt="" loading="lazy">` : `<span>${esc(c.name)}</span>`}</span><b>${esc(c.name)}</b><small>${esc((REGION_EN[c.region] || c.region) + " · " + c.area)}</small></a>`).join("")}</div></section>` : ""}
     <nav class="mm" aria-label="我的選單">${rows.map(([k, h, t, d, ext]) => `<a href="${h}"${ext}>${pgIc(k)}<div><b>${t}</b><span>${d}</span></div><i aria-hidden="true">›</i></a>`).join("")}</nav>
   </div>`;
 }
@@ -377,7 +380,7 @@ function viewPrivacy(){
       <li>預約・體驗團申請：姓名、出生年、希望日期與時段、申請的診所與療程、皮膚困擾（選填）、Instagram 帳號（網紅方案必填，其餘選填）</li>
       <li>LINE 登入：LINE 顯示名稱與用戶識別碼（user ID）。我們不會取得你的 LINE 密碼、好友名單或聊天內容。</li>
       <li>撰寫評價：評分、評價內容，以及你自行上傳的療程前後照片</li>
-      <li>收藏的診所只保存在你目前使用的裝置（瀏覽器），不會傳送給我們。</li></ul>`],
+      <li>收藏與最近看過的診所只保存在你目前使用的裝置（瀏覽器），不會傳送給我們。</li></ul>`],
     ["使用目的", `<ul>
       <li>與你聯繫，並安排諮詢、預約與體驗團</li>
       <li>以 LINE 傳送申請確認、審核結果、到診提醒與到診後說明</li>
@@ -445,6 +448,7 @@ function fsel(key, opts, label){
 /* ===== 병원 찾기 (診所探索) ===== */
 const FKEYS = [
   ["area", "地區", () => areasOf()],
+  ["open", "看診時間", () => OPEN_OPTS],   /* 2026-12-02 진료 요일·야간 필터 */
   ["treat", "療程", () => TREATS],
   ["concern", "肌膚問題", () => CONCERNS],
   ["trait", "診所特色", () => TRAITS],
@@ -790,11 +794,12 @@ function viewClinics(){
     (!f.treat || (c.treats || []).includes(f.treat)) &&
     (!f.lang || (c.langs || "").includes((LANGS.find(l => l[0] === f.lang) || ["", "?"])[1])) &&
     (!f.trait || (c.traits || []).includes(f.trait)) &&
+    (!f.open || openOk(c, f.open)) &&
     (!f.camp || campOf(c.id)) &&
     (!f.ben || c.benefit) &&
     (!state.dirArea || !DIR || DIR.rows.some(r => r[9] === c.id && dirInArea(r, state.dirArea))));
   list = f.sort === "new" ? list.slice().reverse() : list.slice().sort((a, b) => (b.selected ? 1 : 0) - (a.selected ? 1 : 0));
-  const any = q || f.area || f.concern || f.treat || f.lang || f.trait || f.camp || f.ben || state.dirArea;
+  const any = q || f.area || f.open || f.concern || f.treat || f.lang || f.trait || f.camp || f.ben || state.dirArea;
   const regions = [...new Set(list.map(c => c.region))];
   const where = f.area ? f.area : regions.length === 1 ? regions[0] : "";
   const at = Math.min(3, list.length);
@@ -830,6 +835,49 @@ function viewClinics(){
     ${filterSheet()}
   </div>`;
 }
+
+/* 2026-12-02 ② 진료 요일·야간 필터: 시트 hours(월~일 7칸 "10:00-20:00", 빈칸=휴진, null=모름)로 계산. 모르는 요일은 '진료'로 치지 않음.
+   '오늘'은 한국 시간 기준. */
+const OPEN_OPTS = ["今天有看診", "週六看診", "週日看診", "晚上 8 點後也看診"];
+const kstDay = () => (new Date(Date.now() + 9 * 3600e3).getUTCDay() + 6) % 7;
+function openOk(c, v){
+  const h = Array.isArray(c.hours) ? c.hours : [];
+  const open = i => typeof h[i] === "string" && /\d{1,2}:\d{2}\s*[-–~]\s*\d{1,2}:\d{2}/.test(h[i]);
+  if (v === OPEN_OPTS[0]) return open(kstDay());
+  if (v === OPEN_OPTS[1]) return open(5);
+  if (v === OPEN_OPTS[2]) return open(6);
+  if (v === OPEN_OPTS[3]) return h.some(x => { const m = typeof x === "string" && x.match(/[-–~]\s*(\d{1,2}):(\d{2})/); return !!m && (+m[1] * 60 + +m[2]) > 20 * 60; });
+  return true;
+}
+/* 2026-12-02 ④ 최근 본 병원(이 기기에만, 최대 8곳) + 찜 목록 공유(#share-id.id → 친구 화면) */
+const recent = {
+  all(){ try { return (JSON.parse(localStorage.getItem("sb-recent")) || []).filter(id => clinicOf(id)); } catch (_) { return []; } },
+  add(id){ try { const a = this.all().filter(x => x !== id); a.unshift(id); localStorage.setItem("sb-recent", JSON.stringify(a.slice(0, 8))); } catch (_) {} }
+};
+const shareUrl = ids => "https://www.skinbridgekorea.com/tw/#share-" + ids.map(encodeURIComponent).join(".");
+function viewShared(raw){
+  const ids = [...new Set(String(raw || "").split(".").map(s => { try { return decodeURIComponent(s); } catch (_) { return ""; } }))].filter(id => clinicOf(id)).slice(0, 20);
+  return `<div class="view pg">
+    ${pgHead("朋友分享的診所", "SHARED LIST", "朋友傳給你的收藏清單。點進診所看價格與介紹，也可以一次加入你的收藏。", "hero-3")}
+    ${ids.length ? `<div class="cls">${ids.map(id => clinicCard(clinicOf(id))).join("")}</div>
+      <button type="button" class="btn rose wide" data-favall="${esc(ids.join("."))}">全部加入我的收藏</button>`
+      : `<p class="empty">這份清單裡的診所目前沒有公開。<a class="link" href="#clinics">去找診所</a></p>`}
+  </div>`;
+}
+document.addEventListener("click", async e => {
+  const t = e.target.closest && e.target.closest("[data-favshare], [data-favall]");
+  if (!t) return;
+  if (t.dataset.favall) {
+    const now = favs.all();
+    t.dataset.favall.split(".").filter(id => clinicOf(id) && !now.includes(id)).forEach(id => favs.toggle(id));
+    t.textContent = "✓ 已加入收藏"; t.disabled = true; return;
+  }
+  const url = shareUrl(favs.all().filter(id => clinicOf(id)));
+  if (t.dataset.favshare === "line") { t.href = "https://line.me/R/share?text=" + encodeURIComponent("我在 Skinbridge 收藏的韓國診所，一起看看：\n" + url); return; }
+  e.preventDefault();
+  try { await navigator.clipboard.writeText(url); t.textContent = "✓ 已複製連結"; }
+  catch (_) { window.prompt("複製這個連結", url); }
+});
 
 /* 관심 병원(이 기기에만 저장) */
 const favs = {
@@ -1151,12 +1199,16 @@ document.addEventListener("click", async e => {
   catch (_) { b.textContent = "LINE 登入暫時無法使用"; }
 });
 
-function openLb(urls, start){
+function openLb(urls, start, opt){
   const lb = document.createElement("div");
-  lb.className = "lb"; lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true");
+  const fx = opt && opt.fx;   /* 2026-12-02 ③ 가격표 이미지: 원화 → NT$ 참고 환산(TWD_RATE). 계산기일 뿐 병원끼리 비교 X */
+  lb.className = "lb" + (fx ? " fx" : ""); lb.setAttribute("role", "dialog"); lb.setAttribute("aria-modal", "true");
   lb.innerHTML = `<button type="button" class="lb-x" aria-label="關閉">✕</button>
     <div class="lb-track">${urls.map(u => `<img src="${u}" alt="">`).join("")}</div>
+    ${fx ? `<div class="lb-fx"><label><span>₩</span><input type="text" inputmode="numeric" placeholder="輸入韓元金額" aria-label="韓元金額"></label><b aria-live="polite">≈ NT$ —</b><small>參考匯率 1 NT$ ≈ ${TWD_RATE} 韓元，實際以韓元結帳為準</small></div>` : ""}
     <span class="lb-n"></span>`;
+  if (fx) { const inp = lb.querySelector(".lb-fx input"), out = lb.querySelector(".lb-fx b");
+    inp.addEventListener("input", () => { const v = +inp.value.replace(/[^0-9]/g, "").slice(0, 10); inp.value = v ? v.toLocaleString("en-US") : ""; out.textContent = v ? twd(v) : "≈ NT$ —"; }); }
   document.body.appendChild(lb); document.body.style.overflow = "hidden";
   const tr = lb.querySelector(".lb-track"), n = lb.querySelector(".lb-n");
   const upd = () => { n.textContent = `${Math.round(tr.scrollLeft / tr.clientWidth) + 1} / ${urls.length}`; };
@@ -1196,7 +1248,7 @@ function setupDetail(){
     if (th) th.addEventListener("click", e => { const b = e.target.closest("[data-gthumb]"); if (b) g.scrollTo({ left: +b.dataset.gthumb * g.clientWidth, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); });
   }
   const pim = document.getElementById("pimgs");
-  if (pim) pim.addEventListener("click", e => { const b = e.target.closest("[data-pimg]"); if (!b) return; const vis = [...pim.querySelectorAll("[data-pimg]:not([hidden])")]; openLb(vis.map(x => x.querySelector("img").src), Math.max(0, vis.indexOf(b))); });
+  if (pim) pim.addEventListener("click", e => { const b = e.target.closest("[data-pimg]"); if (!b) return; const vis = [...pim.querySelectorAll("[data-pimg]:not([hidden])")]; openLb(vis.map(x => x.querySelector("img").src), Math.max(0, vis.indexOf(b)), { fx: true }); });
   const ptabs = document.getElementById("ptabs");
   if (ptabs && pim) ptabs.addEventListener("click", e => { const t = e.target.closest("[data-ptab]"); if (!t) return;
     ptabs.querySelectorAll("[data-ptab]").forEach(x => x.setAttribute("aria-pressed", x === t ? "true" : "false"));
@@ -1303,8 +1355,9 @@ function route(){
   else if (h === "me") { html = viewMe(); nav = "me"; }
   else if (h === "privacy") { html = viewPrivacy(); }
   else if (h === "clinics") { html = viewClinics(); nav = "clinics"; }
+  else if (h.startsWith("share-")) { html = viewShared(h.slice(6)); nav = "me"; }
   else if (h.startsWith("c-") && clinicOf(h.slice(2))) {
-    const c = clinicOf(h.slice(2)); html = viewClinic(c); nav = "clinics";
+    const c = clinicOf(h.slice(2)); html = viewClinic(c); nav = "clinics"; recent.add(c.id);
     bar = `<a class="btn light d2-line" href="https://line.me/R/ti/p/${encodeURIComponent(LINE_ID)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 4C6.8 4 3 7.2 3 11.2c0 3.5 3 6.4 7.1 7l-.6 2.3 3.3-2.2c4.8-.3 8.2-3.4 8.2-7.1C21 7.2 17.2 4 12 4Z"/></svg> LINE 諮詢</a>` +
           `<button class="btn rose wide" data-apply="booking" data-clinic="${c.id}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg> ${c.benefit ? "9折預約" : "預約"}</button>`;
   }
