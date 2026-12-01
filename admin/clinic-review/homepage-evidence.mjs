@@ -143,7 +143,7 @@ export async function verifyDiscoveredClinics(matches,{concurrency=4,limit=100,r
    try{
     const page=await fetchClinicHtml(c.candidate_url,{request,dns,delayMs},robotsCache,htmlCache);
     results[i]={clinic_id:m.clinic_id,clinic_name:m.clinic_name,row_index:m.row_index,candidate_url:c.candidate_url,
-     source_url:c.source_url,source:"OpenStreetMap ODbL candidate + direct clinic-site attempt",
+     source_url:c.source_url,source:c.source_system==="HIRA"?"HIRA official registry candidate + direct clinic-site attempt":"OpenStreetMap ODbL candidate + direct clinic-site attempt",
      ...assessOfficialHtml(m,page)};
    }catch(e){results[i]={clinic_id:m.clinic_id,candidate_url:c.candidate_url,
       source_url:c.source_url,status:"not_verified",reason:"verification_error"};}
