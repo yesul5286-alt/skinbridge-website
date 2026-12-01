@@ -13,12 +13,12 @@
   "progress": {
     "next_row_index": 70,
     "inspected_rows": 70,
-    "nonpartner_processed": 977,
-    "nonpartner_remaining": 2536,
+    "nonpartner_processed": 993,
+    "nonpartner_remaining": 2520,
     "official_homepage_verified": 685,
     "official_instagram_verified": 8,
     "photo_candidate_found": 3,
-    "last_batch": "20261201_priority0044",
+    "last_batch": "20261201_priority0045",
     "completed": false
   },
   "run_policy": {
@@ -596,6 +596,19 @@
       "nonpartner_processed": 13,
       "website_verified": 0,
       "website_candidates": 13,
+      "hours_verified": 0,
+      "services_verified": 0,
+      "instagram_verified": 0,
+      "photo_candidate_found": 0,
+      "at": "2026-12-01",
+      "source": "HIRA URL snapshot and independent site attempts"
+    },
+    {
+      "batch_id": "20261201_priority0045",
+      "path": "admin/clinic-review/research-batches/20261201_priority0045.json",
+      "nonpartner_processed": 16,
+      "website_verified": 0,
+      "website_candidates": 16,
       "hours_verified": 0,
       "services_verified": 0,
       "instagram_verified": 0,
