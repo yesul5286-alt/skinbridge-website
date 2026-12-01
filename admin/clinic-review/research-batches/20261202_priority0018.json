@@ -7,8 +7,8 @@
   "collected_at": "2026-12-02",
   "status": "research_saved",
   "stats": {
-    "nonpartner_processed": 30,
-    "website_verified": 30,
+    "nonpartner_processed": 29,
+    "website_verified": 29,
     "website_candidates": 0,
     "hours_verified": 19,
     "services_verified": 0,
@@ -22,7 +22,7 @@
     "publication": false,
     "booking_link_allowed": false
   },
-  "audit_note": "Second pass over clinics left as cross_domain_redirect or insufficient_official_identity_evidence: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/hira-review2-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "audit_note": "Second pass over clinics left as cross_domain_redirect or insufficient_official_identity_evidence: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/hira-review2-20261202.json. Ledger update approved by the user on 2026-12-02. 2026-12-02: removed duplicate 4dc2d361 (압구정리더스피부과의원); the more detailed branch-site record in 20261202_priority0023_partial18 is kept.",
   "records": [
     {
       "row_index": 579,
@@ -932,72 +932,6 @@
         "permission_evidence_url": null
       },
       "warnings": [],
-      "first_pass_status": "official_website_checked",
-      "collected_at": "2026-12-02",
-      "publication_status": "not_published"
-    },
-    {
-      "row_index": 796,
-      "clinic_id": "4dc2d361",
-      "clinic_name": "압구정리더스피부과의원",
-      "db_reference": {
-        "district_zh": "江南區",
-        "dong": "신사동",
-        "phone": "1588-7333",
-        "address": "서울특별시 강남구 언주로 843, 4,5층 (신사동)",
-        "partner": "",
-        "hours_source": null
-      },
-      "priority_tier": "dermatology",
-      "official_homepage": {
-        "status": "verified_with_conflicts",
-        "url": "https://beautyleader.co.kr/",
-        "candidate_url": "http://www.beautyleader.co.kr/",
-        "evidence_url": "https://beautyleader.co.kr/",
-        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
-        "identity_match": [
-          "name",
-          "street"
-        ],
-        "review_required": true
-      },
-      "instagram": {
-        "status": "not_verified",
-        "account_url": null,
-        "handle": null,
-        "evidence_url": null
-      },
-      "services": {
-        "status": "not_verified",
-        "categories": [],
-        "evidence_url": null
-      },
-      "hours": {
-        "status": "not_verified",
-        "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
-        ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
-      },
-      "representative_photo": {
-        "status": "not_checked",
-        "candidate_url": null,
-        "source_page_url": null,
-        "photo_type": null,
-        "rights_status": "unverified",
-        "permission_evidence_url": null
-      },
-      "warnings": [
-        "여러 지점이 함께 쓰는 대표 사이트. 이 지점 정보가 같은 페이지에 게시됨"
-      ],
       "first_pass_status": "official_website_checked",
       "collected_at": "2026-12-02",
       "publication_status": "not_published"
