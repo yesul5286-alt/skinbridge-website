@@ -9,3 +9,5 @@ retry_run_2: commit collected candidate report with rebase-safe git push; HIRA k
 
 requested_input: admin/clinic-review/hira-seoul-hospurl-20261113.json
 run_type: verify HIRA snapshot from 2026-11-13; avoid changing ledger
+
+hira_file_retry_20261202_0425: rerun existing HIRA file 1114 rows with safe Git identity for result persistence
