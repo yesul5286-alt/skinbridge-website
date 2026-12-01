@@ -1,0 +1,1529 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0021",
+  "selection_mode": "hira_homepage_second_pass",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 23,
+    "website_verified": 23,
+    "website_candidates": 0,
+    "hours_verified": 0,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Second pass over clinics left as cross_domain_redirect or insufficient_official_identity_evidence: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/hira-review2-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 2647,
+      "clinic_id": "8bd5e2de",
+      "clinic_name": "임이석테마피부과의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "잠원동",
+        "phone": "3446-1110",
+        "address": "서울특별시 서초구 나루터로 78, 임이석 테마피부과 B2,B1,1,2,3,5층 (잠원동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://limeeseoktheme.com/",
+        "candidate_url": "http://www.beautyskin.kr/",
+        "evidence_url": "https://limeeseoktheme.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "심평원 등록 주소에서 다른 주소로 이동: http://www.beautyskin.kr/"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2669,
+      "clinic_id": "b0cf2c57",
+      "clinic_name": "차민성형외과의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "반포동",
+        "phone": "02-517-0120",
+        "address": "서울특별시 서초구 강남대로 503, 청하빌딩 4, 5, 6층 (반포동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.chaminst.com/",
+        "candidate_url": "http://chaminst.com/",
+        "evidence_url": "https://www.chaminst.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2677,
+      "clinic_id": "eb96e301",
+      "clinic_name": "커스텀피부과의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "반포동",
+        "phone": "",
+        "address": "서울특별시 서초구 강남대로 527, 브랜드칸 타워 16층 (반포동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://custom-clinic.com/",
+        "candidate_url": "https://www.custom-clinic.com/",
+        "evidence_url": "https://custom-clinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2700,
+      "clinic_id": "88367981",
+      "clinic_name": "트리니피부과의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "반포동",
+        "phone": "02-3478-5060",
+        "address": "서울특별시 서초구 신반포로 20, A동 307,308,309호 (반포동, 반포래미안트리니원)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.triniskin.co.kr/",
+        "candidate_url": "http://triniskin.co.kr/",
+        "evidence_url": "https://www.triniskin.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2933,
+      "clinic_id": "e8cc7fd4",
+      "clinic_name": "안도의원",
+      "db_reference": {
+        "district_zh": "松坡區",
+        "dong": "잠실동",
+        "phone": "02-421-0416",
+        "address": "서울특별시 송파구 석촌호수로 61, 트리지움 401호 (잠실동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://jamsil-ando.com/",
+        "candidate_url": "https://jamsil-ando.com/",
+        "evidence_url": "https://jamsil-ando.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2945,
+      "clinic_id": "49e5e899",
+      "clinic_name": "연세에이앤비피부과의원",
+      "db_reference": {
+        "district_zh": "松坡區",
+        "dong": "석촌동",
+        "phone": "02-417-7500",
+        "address": "서울특별시 송파구 백제고분로 365, 태문빌딩 3층 (석촌동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://anbskin.com/2023/",
+        "candidate_url": "https://www.anbskin.com/",
+        "evidence_url": "https://anbskin.com/2023/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3045,
+      "clinic_id": "fb5180f7",
+      "clinic_name": "아이피부과의원",
+      "db_reference": {
+        "district_zh": "陽川區",
+        "dong": "신정동",
+        "phone": "02-2647-7588",
+        "address": "서울특별시 양천구 목동동로 63, (신정동, 대영프라자)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://book.whiteipl.com/",
+        "candidate_url": "http://whiteipl.com/",
+        "evidence_url": "https://book.whiteipl.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "심평원 등록 주소에서 다른 주소로 이동: http://whiteipl.com/"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3063,
+      "clinic_id": "55ce4742",
+      "clinic_name": "플라워피부과의원",
+      "db_reference": {
+        "district_zh": "陽川區",
+        "dong": "목동",
+        "phone": "02-2061-9553",
+        "address": "서울특별시 양천구 공항대로 558, (목동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://flowerskin.co.kr/",
+        "candidate_url": "http://www.flowerskin.co.kr/",
+        "evidence_url": "http://flowerskin.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3089,
+      "clinic_id": "68f6c587",
+      "clinic_name": "라마르의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "영등포동4가",
+        "phone": "02-2634-7585",
+        "address": "서울특별시 영등포구 영등포로 208, 7층 (영등포동4가, 뉴포트빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://young-lamar.co.kr/",
+        "candidate_url": "http://www.young-lamar.co.kr/",
+        "evidence_url": "https://young-lamar.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3126,
+      "clinic_id": "6ed81915",
+      "clinic_name": "안톤의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "신길동",
+        "phone": "02-6956-9547",
+        "address": "서울특별시 영등포구 신길로 147, 투란빌딩 5층 (신길동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.antoneclinic.co.kr/",
+        "candidate_url": "https://www.antoneclinic.co.kr/",
+        "evidence_url": "https://www.antoneclinic.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3146,
+      "clinic_id": "6c300130",
+      "clinic_name": "영등포데이뷰의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "영등포동3가",
+        "phone": "02-6952-4842",
+        "address": "서울특별시 영등포구 영중로 12, 에쉐르아이 시네마 쇼핑몰 8003~8005,8007~8015,8017~8020호 (영등포동3가)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://daybeauclinic09.com/branch/index.php",
+        "candidate_url": "https://www.daybeauclinic09.com/",
+        "evidence_url": "https://daybeauclinic09.com/branch/index.php",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "홈페이지에서 DB 병원 이름 그대로는 확인되지 않음(영문·지점명 표기 등). 전화번호와 도로명 주소는 일치"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3158,
+      "clinic_id": "552118f2",
+      "clinic_name": "톤즈의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "영등포동4가",
+        "phone": "02-6952-0304",
+        "address": "서울특별시 영등포구 영중로 21, HIGHEND 63st 2층 201~212호 (영등포동4가)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://yeongdeungpo.tonesclinic.com/?lang=ko",
+        "candidate_url": "https://tonesclinic.co.kr/yeongdeungpo?lang=ko",
+        "evidence_url": "https://yeongdeungpo.tonesclinic.com/?lang=ko",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "심평원 등록 주소에서 다른 주소로 이동: https://tonesclinic.co.kr/yeongdeungpo?lang=ko"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3176,
+      "clinic_id": "0265f69d",
+      "clinic_name": "라엘르의원",
+      "db_reference": {
+        "district_zh": "龍山區",
+        "dong": "남영동",
+        "phone": "02-749-0126",
+        "address": "서울특별시 용산구 한강대로 286-2, 2층 (남영동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.la-aille.com/",
+        "candidate_url": "http://www.la-aille.com/",
+        "evidence_url": "https://www.la-aille.com/laaille/laaille04.php",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3294,
+      "clinic_id": "b01a59bd",
+      "clinic_name": "래인의원",
+      "db_reference": {
+        "district_zh": "鍾路區",
+        "dong": "공평동",
+        "phone": "02-6272-4194",
+        "address": "서울특별시 종로구 삼봉로 94, 94빌딩 205,206호 (공평동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.leinclinic.com/",
+        "candidate_url": "http://www.leinclinic.com/",
+        "evidence_url": "http://www.leinclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3304,
+      "clinic_id": "84becf1c",
+      "clinic_name": "산소의원",
+      "db_reference": {
+        "district_zh": "鍾路區",
+        "dong": "종로2가",
+        "phone": "02-733-7343",
+        "address": "서울특별시 종로구 수표로 105, 3층 (종로2가, 육의전빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.sansoclinic.co.kr/",
+        "candidate_url": "http://www.sansoclinic.co.kr/",
+        "evidence_url": "http://www.sansoclinic.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3365,
+      "clinic_id": "9ab14c27",
+      "clinic_name": "레픽의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "을지로2가",
+        "phone": "02-6011-3360",
+        "address": "서울특별시 중구 을지로 55, 교원명동빌딩 2층 (을지로2가)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://myeongdong.repicclinic.com/",
+        "candidate_url": "https://myeongdong.repicclinic.com/",
+        "evidence_url": "https://myeongdong.repicclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3388,
+      "clinic_id": "0279dcee",
+      "clinic_name": "명동리베리의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로2가",
+        "phone": "02-2088-7070",
+        "address": "서울특별시 중구 명동10길 58, 신일빌딩별관 201,301호 (충무로2가)",
+        "partner": "",
+        "hours_source": "creatrip"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "http://myeongdongskinclinicreberry.com/",
+        "candidate_url": "http://myeongdongskinclinicreberry.com/",
+        "evidence_url": "http://myeongdongskinclinicreberry.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "홈페이지에서 DB 병원 이름 그대로는 확인되지 않음(영문·지점명 표기 등). 전화번호와 도로명 주소는 일치"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3406,
+      "clinic_id": "f4d2932a",
+      "clinic_name": "비엘티의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "을지로6가",
+        "phone": "02-3393-1293",
+        "address": "서울특별시 중구 장충단로 263, 밀리오레상가건물 13층 4호 (을지로6가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://bltclinic.co.kr/",
+        "candidate_url": "http://www.bltclinic.co.kr/",
+        "evidence_url": "https://bltclinic.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3415,
+      "clinic_id": "f1b1f946",
+      "clinic_name": "셀린의원명동점",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "소공동",
+        "phone": "02-3789-0824",
+        "address": "서울특별시 중구 남대문로7길 16, 소공 한국빌딩 1층 (소공동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://myeongdong.cellinclinic.com/ko",
+        "candidate_url": "https://www.cellinclinic8.com/",
+        "evidence_url": "https://myeongdong.cellinclinic.com/ko",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "심평원 등록 주소에서 다른 주소로 이동: https://www.cellinclinic8.com/"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3424,
+      "clinic_id": "b382298a",
+      "clinic_name": "아름다운나라피부과의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로1가",
+        "phone": "02-755-2105",
+        "address": "서울특별시 중구 명동8나길 6, 4층 (충무로1가)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.globalanacli.co.kr/default/",
+        "candidate_url": "http://www.globalanacli.co.kr/",
+        "evidence_url": "https://www.globalanacli.co.kr/default/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3425,
+      "clinic_id": "db6f9421",
+      "clinic_name": "아름다운미탐의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로2가",
+        "phone": "02-3789-1110",
+        "address": "서울특별시 중구 퇴계로 123, 8층 810호 (충무로2가, 하이헤리엇)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://mitam.co.kr/",
+        "candidate_url": "http://www.mitam.co.kr/",
+        "evidence_url": "https://mitam.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3443,
+      "clinic_id": "e78f0b79",
+      "clinic_name": "유제의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "서소문동",
+        "phone": "02-777-0133",
+        "address": "서울특별시 중구 서소문로 133, 송화빌딩 4~5층 (서소문동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.yujeclinic.com/",
+        "candidate_url": "https://www.yujeclinic.com/",
+        "evidence_url": "https://www.yujeclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3507,
+      "clinic_id": "3d70e4cf",
+      "clinic_name": "연세조이의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "면목동",
+        "phone": "02-495-7775",
+        "address": "서울특별시 중랑구 면목로 305, 4층 (면목동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "http://www.joyclinic.co.kr/",
+        "candidate_url": "http://www.joyclinic.co.kr/",
+        "evidence_url": "http://www.joyclinic.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "여러 지점이 함께 쓰는 대표 사이트. 이 지점 정보가 같은 페이지에 게시됨"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}
