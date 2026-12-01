@@ -1,0 +1,7 @@
+HIRA follow-up direct verification
+Date: 2026-12-02
+Source report: admin/clinic-review/homepage-scout-results/hira-1000-20261202.json
+Scope: only the original 146 candidate clinic IDs not attempted in the first 120-site pass
+Before website requests: skip IDs already officially verified in committed research batches
+Output: admin/clinic-review/homepage-scout-results/hira-1000-20261202-followup-146.json
+Rules: no research ledger advance, no main/production changes, no image download, no invented verified website claims
