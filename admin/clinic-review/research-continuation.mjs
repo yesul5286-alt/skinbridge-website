@@ -76,7 +76,7 @@ export function evaluateContinuation({directory,ledger,batches,queue,sourceSha,b
   };
 }
 export function gitBlobSha(bytes){
- return createHash("sha1").update(Buffer.from("blob "+bytes.length+"\\0")).update(bytes).digest("hex");
+ return createHash("sha1").update(Buffer.from("blob "+bytes.length)).update(Buffer.from([0])).update(bytes).digest("hex");
 }
 export function loadContinuation(repoRoot){
  const j=relative=>JSON.parse(readFileSync(join(repoRoot,relative),"utf8"));
