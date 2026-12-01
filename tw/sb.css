@@ -975,6 +975,9 @@ details.pi[open] .pi-h::after{content:"−"}
 .rq-done-st{display:flex;flex-direction:column;gap:6px;text-align:left;background:var(--white);border:1px solid var(--rule);padding:12px 14px;margin:4px 0}
 .rq-done-st span{font-size:.78rem;color:var(--muted)}
 .rq-done-st b{font-weight:500}
+.rq-np{background:var(--white);border:1px solid var(--rule);border-left:3px solid #B99E7E;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.rq-np b{font-weight:500;font-size:.92rem}
+.rq-np p{margin:0;font-size:.84rem;color:var(--muted);line-height:1.7}
 .mine{display:flex;flex-direction:column;gap:12px}
 .mi{background:var(--white);border:1px solid var(--rule);padding:14px 16px;display:flex;flex-direction:column;gap:4px}
 .mi p{margin:0}

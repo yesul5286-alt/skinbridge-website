@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600&family=Libre+Caslon+Text&family=Montserrat:wght@400&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612020219">
+<link rel="stylesheet" href="/tw/sb.css?v=202612020223">
 </head>
 <body>
 <header class="hd">
@@ -45,7 +45,7 @@
     <a href="#me" data-nav="me"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>我的</span></a>
 </nav>
 
-<script src="/tw/sb-common.js?v=202612020219"></script>
+<script src="/tw/sb-common.js?v=202612020223"></script>
 <script>
 /* ===== 화면 ===== */
 const HOME = {
@@ -503,7 +503,7 @@ const wantPinged = {
 };
 function sendWant(o){
   if (!SHEET_URL || !onSite()) return;   /* 미리보기·로컬에서는 운영 시트에 쓰지 않음 */
-  try { fetch(SHEET_URL, { method:"POST", mode:"no-cors", body:new URLSearchParams({ action:"want", ...o }) }).catch(() => {}); } catch (_) {}
+  try { fetch(SHEET_URL, { method:"POST", mode:"no-cors", keepalive:true, body:new URLSearchParams({ action:"want", ...o }) }).catch(() => {}); } catch (_) {}
 }
 /* 서버가 {ok:true}로 답해야 성공. 그 밖(끊김·오류·응답 이상)은 throw */
 async function postWant(o){
@@ -594,7 +594,7 @@ function dirSection(){
   const hits = dirHits(), n = state.dirN || 20, rest = hits.length - n;
   return `<section class="dir" aria-label="其他診所">
     <h2 class="dir-h">${state.dirTab && !q && !area ? "首爾診所名錄" : "其他診所"} <small>尚未合作 · <span class="num">${hits.length}</span> 間</small></h2>
-    ${hits.length ? `<p class="dir-note">以下為公開資料，這些診所尚未與 Skinbridge 合作。按「想預約」，我們會幫您聯繫診所；若日後開放預約或體驗團，將優先通知您。英文與中文名稱為參考譯名，到診時請以韓文名稱為準；營業時間可能變動，出發前請再確認。</p>
+    ${hits.length ? `<p class="dir-note">以下為公開資料，這些診所尚未與 Skinbridge 合作。按「想預約」填寫希望時間，我們會先聯繫診所確認能否安排（不保證一定能預約）。英文與中文名稱為參考譯名，到診時請以韓文名稱為準；營業時間可能變動，出發前請再確認。</p>
       <ul class="drs${wants.size ? "" : " hint"}">${hits.slice(0, n).map(dirRow).join("")}</ul>
       ${rest > 0 ? `<button type="button" class="dir-more" data-dirmore="1">載入更多（還有 <span class="num">${rest}</span> 間）</button>` : ""}
       ${wishRec(hits.slice(0, n))}` : ""}
@@ -1397,7 +1397,10 @@ document.addEventListener("click", e => {
   }
   if (t.dataset.copy) { const v = t.dataset.copy; const done = () => { t.textContent = "已複製"; setTimeout(() => { t.textContent = "複製韓文地址"; }, 1800); }; try { navigator.clipboard.writeText(v).then(done, done); } catch (_) { done(); } return; }
   if (t.dataset.dirmore) { state.dirN = (state.dirN || 20) + 20; reroute(); return; }
-  if (t.dataset.want) { const r = DIR && DIR.rows.find(x => x[0] === t.dataset.want); if (r) wishOpen(r); return; }
+  if (t.dataset.want) {   /* 2026-12-02 v3: 비제휴도 예약 요청 화면(/apply/)으로. 익명 관심 기록 1건은 그대로 남김 */
+    const r = DIR && DIR.rows.find(x => x[0] === t.dataset.want);
+    if (r && !wantPinged.has(r[0])) { wantPinged.add(r[0]); sendWant({ id:r[0], name:r[1], gu:DIR.gu[r[2]], dong:r[3], src:"list" }); }
+    location.href = "/apply/?type=booking&clinic=dir:" + encodeURIComponent(t.dataset.want); return; }
   if (t.dataset.wantask) { askSend(t); return; }
   if (t.dataset.region) { state.region = t.dataset.region; route(); }
   else if (t.dataset.cat) { state.cat = t.dataset.cat; route(); }
