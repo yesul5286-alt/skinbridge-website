@@ -47,6 +47,8 @@ jobs:
             git add admin/clinic-review/homepage-scout-results/hira-1000-20261202.json
             if ! git diff --cached --quiet; then
               git -c user.name='skinbridge-research-bot' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'research: save bounded homepage candidate screening report (not ledger progress)'
+              git config user.name 'skinbridge-research-bot'
+              git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
               for attempt in 1 2 3; do
                 git fetch origin feature/nonpartner-clinic-review-pilot
                 git rebase origin/feature/nonpartner-clinic-review-pilot
