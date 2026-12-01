@@ -1,0 +1,1975 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0011",
+  "selection_mode": "hira_homepage_direct_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 30,
+    "website_verified": 30,
+    "website_candidates": 0,
+    "hours_verified": 0,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "HIRA-registered homepage URL fetched directly (robots.txt and DNS checked); clinic name plus phone or road address found on the clinic's own page. Only verified_direct results from homepage-scout-results/hira-verify-20261202.json and hira-verify-rest-20261202.json. Hours, services, Instagram and photo not yet researched. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 973,
+      "clinic_id": "db70941c",
+      "clinic_name": "올하트성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-515-7789",
+        "address": "서울특별시 강남구 압구정로28길 22, 201호 (신사동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.allheartps.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.allheartps.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 988,
+      "clinic_id": "36e13ca2",
+      "clinic_name": "웰라스피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "대치동",
+        "phone": "02-556-2556",
+        "address": "서울특별시 강남구 삼성로 155, 대치퍼스트빌딩 2층 208,209,210,211,212,213호 (대치동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://wellasclinic.com/",
+        "candidate_url": null,
+        "evidence_url": "http://wellasclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1001,
+      "clinic_id": "be5a9b67",
+      "clinic_name": "유니크성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-561-2255",
+        "address": "서울특별시 강남구 논현로 831, 네오스 4층 (신사동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.uniqueps.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.uniqueps.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1003,
+      "clinic_id": "653c5f9e",
+      "clinic_name": "유레카피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-3446-7515",
+        "address": "서울특별시 강남구 테헤란로 101, 8층 (역삼동, 이즈타워)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.eurekaskin.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.eurekaskin.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1016,
+      "clinic_id": "e95848d0",
+      "clinic_name": "유어타임성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-547-2555",
+        "address": "서울특별시 강남구 강남대로 480, 6층 (논현동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.yourtimeps.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.yourtimeps.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1020,
+      "clinic_id": "2f8c0855",
+      "clinic_name": "유이성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-516-6160",
+        "address": "서울특별시 강남구 강남대로 616, 신사미타워 16층 (신사동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.ueprs.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.ueprs.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1024,
+      "clinic_id": "dc1bb7de",
+      "clinic_name": "윤은성성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-518-2380",
+        "address": "서울특별시 강남구 도산대로58길 14, 3층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.dryesamen.com/",
+        "candidate_url": null,
+        "evidence_url": "http://www.dryesamen.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1034,
+      "clinic_id": "f36b618f",
+      "clinic_name": "이미지성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "대치동",
+        "phone": "02-539-9933",
+        "address": "서울특별시 강남구 테헤란로 514, 10층 (대치동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.imageclinic.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.imageclinic.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1055,
+      "clinic_id": "9082fb17",
+      "clinic_name": "이희문성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-518-6555",
+        "address": "서울특별시 강남구 압구정로 144, 2층 (신사동, 한주빌딩)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.eyemagic.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.eyemagic.co.kr/home/index.php",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1093,
+      "clinic_id": "6f758a5f",
+      "clinic_name": "제이와이성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-512-5800",
+        "address": "서울특별시 강남구 도산대로 509, 에스디바이오센서 청담동 5,11층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://jy-clinic.com/",
+        "candidate_url": null,
+        "evidence_url": "http://jy-clinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1101,
+      "clinic_id": "a509c2a6",
+      "clinic_name": "제이필의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-533-0060",
+        "address": "서울특별시 강남구 강남대로 438, 스타플렉스 지하1층 (역삼동)",
+        "partner": "",
+        "hours_source": "creatrip"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://jfeelclinic.com/",
+        "candidate_url": null,
+        "evidence_url": "https://jfeelclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1106,
+      "clinic_id": "789521d7",
+      "clinic_name": "조앤박의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-517-8830",
+        "address": "서울특별시 강남구 강남대로 598, 5층 (논현동, 보림빌딩)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.joandpark.com/",
+        "candidate_url": null,
+        "evidence_url": "http://www.joandpark.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1116,
+      "clinic_id": "0951ec3c",
+      "clinic_name": "지오성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-546-9909",
+        "address": "서울특별시 강남구 압구정로30길 51, I.S.A 빌딩 6층 (신사동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.drgio.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "http://www.drgio.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1121,
+      "clinic_id": "7634e160",
+      "clinic_name": "진성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-566-6131",
+        "address": "서울특별시 강남구 강남대로 412, 501호 (역삼동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.drchin.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.drchin.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1125,
+      "clinic_id": "3a36c7a1",
+      "clinic_name": "창피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "삼성동",
+        "phone": "02-538-3575",
+        "address": "서울특별시 강남구 테헤란로87길 51, 3층 (삼성동, 여송빌딩)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.changskin.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.changskin.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1155,
+      "clinic_id": "706aa7cb",
+      "clinic_name": "청담비아이의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-501-2727",
+        "address": "서울특별시 강남구 압구정로72길 8, 백원빌딩 2층 (청담동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.cdbi.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "http://www.cdbi.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1159,
+      "clinic_id": "40853661",
+      "clinic_name": "청담성모의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-541-8175",
+        "address": "서울특별시 강남구 학동로 433, 청담클리닉 빌딩 4층 (청담동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.cscell.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "http://www.cscell.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1188,
+      "clinic_id": "8f1aeea6",
+      "clinic_name": "청담이든의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-515-1131",
+        "address": "서울특별시 강남구 테헤란로 226, 태왕빌딩 1층,2층 (역삼동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://idun.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://idun.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1207,
+      "clinic_id": "cb3b16b4",
+      "clinic_name": "청담파크의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-3445-8819",
+        "address": "서울특별시 강남구 선릉로158길 14-2, 2~3층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.clinicpark.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "http://www.clinicpark.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1221,
+      "clinic_id": "38516d03",
+      "clinic_name": "체인지의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-547-0809",
+        "address": "서울특별시 강남구 도산대로 318, SB타워 7층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.changeclinic.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.changeclinic.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1231,
+      "clinic_id": "8d2b6322",
+      "clinic_name": "카라성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-516-8095",
+        "address": "서울특별시 강남구 압구정로28길 49, (신사동, 유림메디컬센터 4층 401호 )",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://kimhyunsoo.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "http://kimhyunsoo.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1241,
+      "clinic_id": "0d2bbb3d",
+      "clinic_name": "코랄성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-516-8333",
+        "address": "서울특별시 강남구 도산대로 134, 10층 (논현동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://coralps.com/",
+        "candidate_url": null,
+        "evidence_url": "https://coralps.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1247,
+      "clinic_id": "9f1ed9c4",
+      "clinic_name": "코웰성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "542-6632",
+        "address": "서울특별시 강남구 학동로 337, H타워 16층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.cozyclinic.co.kr/index.php",
+        "candidate_url": null,
+        "evidence_url": "http://www.cozyclinic.co.kr/index.php",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1255,
+      "clinic_id": "888f18cd",
+      "clinic_name": "큐에이성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-548-1103",
+        "address": "서울특별시 강남구 도산대로 228, 연승빌딩 6층 (논현동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.qaps.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.qaps.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1260,
+      "clinic_id": "f4e6d2cf",
+      "clinic_name": "클레어성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-2138-3177",
+        "address": "서울특별시 강남구 테헤란로 107, 메디타워 10층 (역삼동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://clairps.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "http://clairps.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1261,
+      "clinic_id": "b9b80c85",
+      "clinic_name": "클로재의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-549-9990",
+        "address": "서울특별시 강남구 도산대로 415, 갤러리제이씨 2층 (청담동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://clojaeclinic.com/",
+        "candidate_url": null,
+        "evidence_url": "https://clojaeclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1283,
+      "clinic_id": "6c8f76b5",
+      "clinic_name": "투비성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-544-3222",
+        "address": "서울특별시 강남구 도산대로 134, 4층 (논현동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.2beps.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.2beps.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1286,
+      "clinic_id": "e3e4ea7f",
+      "clinic_name": "티아나성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-552-7744",
+        "address": "서울특별시 강남구 봉은사로 108, 글라스톤빌딩 13층 (역삼동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.tiana.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.tiana.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1295,
+      "clinic_id": "14246ff5",
+      "clinic_name": "파시아의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-3448-3003",
+        "address": "서울특별시 강남구 도산대로 428, 7층 (청담동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.lyhnclinic.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.lyhnclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1296,
+      "clinic_id": "70b4269e",
+      "clinic_name": "파인드피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-511-6004",
+        "address": "서울특별시 강남구 논현로 820, 제이씨빌딩 5층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.pindderma.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.pindderma.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}

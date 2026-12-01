@@ -35,7 +35,7 @@ test("unverified sites only get retry after date threshold, and verified fields 
  assert.equal(noDue.refresh.length,0);
  assert.ok(noDue.enrich.length>0);
  assert.ok(noDue.manual_review.length>0);
- const due=prioritizeFollowups(v,{today:"2027-01-02"});
+ const due=prioritizeFollowups(v,{today:"2027-01-02",limit:5000});
  assert.ok(due.retry.length>0);
  assert.equal(due.refresh.length,v.stats.official_sites);
  assert.ok(due.enrich.length>0);
