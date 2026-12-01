@@ -15,7 +15,7 @@ test("research progress is read from 3513 nonpartner clinic source and distinct 
  assert.equal(v.stats.consistency_ok,true);
  assert.equal(v.stats.batch_count,ledger.batches.length);
  assert.equal(v.issues.length,0);
- assert.ok(v.stats.progress_pct>2 && v.stats.progress_pct<3);
+ assert.equal(v.stats.progress_pct,Math.round(ledger.progress.nonpartner_processed/ledger.source.nonpartner_rows*10000)/100);
 });
 test("missing one batch is a fatal error, not silently a smaller progress report",()=>{
  assert.throws(()=>buildResearchIndex(ledger,batches.slice(0,1)),/누락/);
