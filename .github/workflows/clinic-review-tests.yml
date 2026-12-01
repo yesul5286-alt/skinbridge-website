@@ -20,4 +20,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      - run: node --check admin/clinic-review/core.mjs
+      - run: node --check admin/clinic-review/app.mjs
       - run: node --test admin/clinic-review/core.test.mjs
