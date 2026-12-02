@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600;700&family=Libre+Caslon+Text&family=Montserrat:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612022202">
+<link rel="stylesheet" href="/tw/sb.css?v=202612022245">
 </head>
 <body>
 <header class="hd">
@@ -51,7 +51,7 @@
     <a href="#me" data-nav="me"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>我的</span></a>
 </nav>
 
-<script src="/tw/sb-common.js?v=202612022202"></script>
+<script src="/tw/sb-common.js?v=202612022245"></script>
 <script>
 /* ===== 화면 ===== */
 const HOME = {
@@ -223,7 +223,7 @@ function themeRows(){
       ${th.big ? `<div class="h4-img"><img src="${img(th.big)}" alt="" loading="lazy"></div>` : ""}
     </div>
     <div class="h4-shelf">${xs.map(({ c, why, ph }) => { const src = ph ? img(ph) : (c.photos && c.photos[0]) || (c.interior && c.interior[0]) || "";
-      return `<a class="h4-card" href="#c-${c.id}"><span class="h4-ph">${campOf(c.id) ? "<i>10% 體驗團</i>" : ""}${src ? `<img src="${esc(src)}" alt="${esc(c.name)}" loading="lazy">` : ""}</span>
+      return `<a class="h4-card" href="#c-${c.id}"><span class="h4-ph">${campOf(c.id) ? "<i>體驗團招募中</i>" : ""}${src ? `<img src="${esc(src)}" alt="${esc(c.name)}" loading="lazy">` : ""}</span>
         <span class="h4-bd"><b>${esc(c.name)}</b><small>${esc(c.area || "")}${c.area ? "・" : ""}${esc(why)}</small><span class="h4-ar">${ARR4}</span></span></a>`; }).join("")}</div>
   </section>`;
   }).join("");
@@ -246,7 +246,7 @@ function viewHome(){
   ];
   return `<div class="view home4">
     <section class="h5-hero" aria-label="探索韓國醫美 KOREA BEAUTY CURATION">
-      <img class="h5-bg" src="/tw/img/home/hero-v29.webp" width="1170" height="1035" alt="" fetchpriority="high">
+      <img class="h5-bg" src="/tw/img/home/hero-v29.webp" width="1170" height="1035" alt="" fetchpriority="high"><span class="h5-shade" aria-hidden="true"></span>
       <a class="h5-logo" href="#" aria-label="Skinbridge 首頁"><img src="/tw/img/brand/skinb.webp" width="395" height="120" alt="skinb."></a>
       <nav class="h5-ic" aria-label="快速連結">
         <a href="#clinics" data-hfocus="1" aria-label="搜尋診所"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5l5 5"/></svg></a>
@@ -266,8 +266,8 @@ function viewHome(){
     </section>
     <nav class="h4-quick" aria-label="快速選單">${Q.map(([h, x, d, t]) => `<a href="${h}"${x}><svg viewBox="0 0 32 32" aria-hidden="true">${d}</svg>${t}</a>`).join("")}</nav>
     <div class="h4-themes">${themeRows()}</div>
-    <a class="h4-cta" href="#clinics"><span><small>韓國醫美安心體驗・全程中文</small><b>送出預約需求</b></span><i aria-hidden="true">→</i></a>
-    <a class="hx-fab" href="${LINE_URL()}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4C6.8 4 3 7.2 3 11.2c0 3.5 3 6.4 7.1 7l-.6 2.3 3.3-2.2c4.8-.3 8.2-3.4 8.2-7.1C21 7.2 17.2 4 12 4Z"/></svg>LINE 免費諮詢</a>
+    <a class="h4-cta" href="#clinics"><span><small>韓國醫美安心體驗・全程中文</small><b>先選診所，再送出預約</b></span><i aria-hidden="true">→</i></a>
+    <a class="hx-fab" href="${LINE_URL()}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 4C6.8 4 3 7.2 3 11.2c0 3.5 3 6.4 7.1 7l-.6 2.3 3.3-2.2c4.8-.3 8.2-3.4 8.2-7.1C21 7.2 17.2 4 12 4Z"/></svg><span class="fab-t">LINE 免費諮詢</span></a>
   </div>`;
 }
 /* 기획전 줄: 점 표시 + 자동 넘김(움직임 줄이기 설정이면 멈춤, 손대면 멈춤) */
@@ -1419,6 +1419,8 @@ function route(){
   document.body.classList.remove("past-hero");
   setupHero();
   setupHomeCarousel();
+  const fab = nav === "home" && document.querySelector(".home4 .hx-fab");
+  if (fab) { const fu = () => { const y = scrollY, end = y + innerHeight >= document.documentElement.scrollHeight - 140; fab.classList.toggle("sm", y > 160 && !end); }; window.onscroll = fu; fu(); }
 }
 
 /* ===== 가로로 긴 줄: 스크롤바 대신 좌우 화살표 ===== */
