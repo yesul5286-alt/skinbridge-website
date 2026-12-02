@@ -1615,10 +1615,8 @@ body.h4page .hd{display:none}
 .h5-ic a{display:grid;place-items:center;width:7.2cqw;height:10.6cqw;min-width:28px;color:var(--ink)}
 .h5-ic svg,.h5-sch svg,.h5-go svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .h5-ic svg{width:4.9cqw;height:4.9cqw;stroke-width:1.5}
-/* 12/02 검토 P1-①: 흰 글자 대비 보강(왼쪽만 은은한 그늘, 인물 쪽은 그대로) */
-.h5-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,72,102,.30) 0%,rgba(30,72,102,.16) 34%,rgba(30,72,102,0) 56%);pointer-events:none}
-.h5-txt{position:absolute;left:4.6cqw;top:21.6cqw;text-shadow:0 1px 3px rgba(20,55,80,.35),0 2px 14px rgba(20,55,80,.30)}
-.h5-en{margin:0;font:500 max(10px,2.5cqw)/1.32 "Montserrat",var(--latin);letter-spacing:.3em}
+.h5-txt{position:absolute;left:4.6cqw;top:21.6cqw;text-shadow:0 1px 10px rgba(40,80,110,.18)}
+.h5-en{margin:0;font:400 1.85cqw/2.6cqw "Montserrat",var(--latin);letter-spacing:.38em}
 .h5-en::after{content:"";display:block;width:5.4cqw;height:1px;background:#fff;margin-top:3.6cqw}
 .h5-h{margin:4cqw 0 0;font:500 6.8cqw/7.8cqw "Noto Serif TC",serif;letter-spacing:.02em;color:#fff}
 .h5-row{display:flex;align-items:center;gap:6cqw;margin-top:3.4cqw}
