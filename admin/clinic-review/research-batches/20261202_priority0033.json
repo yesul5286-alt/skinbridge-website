@@ -10,7 +10,7 @@
     "nonpartner_processed": 30,
     "website_verified": 30,
     "website_candidates": 0,
-    "hours_verified": 0,
+    "hours_verified": 24,
     "services_verified": 0,
     "instagram_verified": 0,
     "photo_candidate_found": 0
@@ -62,19 +62,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-14:30",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "화·금 야간; 일·공휴일 휴진",
+        "evidence_url": "https://www.wellskinclinic.net/ko/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -127,19 +128,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-18:30",
+          "10:00-19:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-19:30",
+          "10:00-16:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "화·금 야간; 라벨 없는 13:00-14:00 줄은 점심시간으로 보이나 미확인; 일·공휴일 휴무",
+        "evidence_url": "https://www.scalingskin.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -192,19 +194,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "",
+          "10:00-19:30",
+          "10:00-15:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "목·일 휴진, 공휴일 있는 주는 목요일 진료",
+        "evidence_url": "https://www.leenayoungskin.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -256,19 +259,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "",
+          "14:00-20:00",
+          "09:00-15:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "금 오후·야간만; 목·일·공휴일 휴진",
+        "evidence_url": "http://www.le-derma.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -320,19 +324,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-17:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "없음",
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "https://www.toxnfill1.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -385,19 +390,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
+          "10:00-20:00",
+          "10:00-20:00",
           null,
+          "10:00-17:00",
+          "10:00-20:00",
           null,
-          null,
-          null,
-          null,
-          null,
-          null
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "수(정기휴무 vs 10~20시), 토(16시 vs 17시) 두 표 충돌로 비움; 화·목·금은 목록형 표 기준; 공휴일 진료는 원내 문의",
+        "evidence_url": "https://wangsimni.doctorpetit.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -450,19 +456,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-17:00",
+          "10:30-16:30"
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토·일 점심시간 없음",
+        "notes": "점심 AM 1:00 표기는 13:00으로 해석; 주말 진료",
+        "evidence_url": "https://wangsimni.vandsclinics.com/web/sub/location",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -517,19 +524,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-17:30",
           null
         ],
-        "lunch": null,
+        "lunch": "없음",
         "notes": null,
-        "evidence_url": null
+        "evidence_url": "https://jamsil.vandsclinics.com/web/sub/location",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -650,19 +658,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-17:00",
           null
         ],
         "lunch": null,
         "notes": null,
-        "evidence_url": null
+        "evidence_url": "https://js.vsline.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -717,19 +726,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-15:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "화·목 야간 21시; 일·공휴일 휴무",
+        "evidence_url": "http://www.zionclinic.org/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -781,19 +791,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:30",
+          "10:00-20:00",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-20:00",
+          "09:30-15:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "https://www.able-derm.com/en/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -846,19 +857,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
           null,
+          "09:30-20:30",
+          "",
           null,
           null,
           null,
-          null,
-          null,
-          null
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "라벨 없는 09:30~18:30 줄(월·금 추정) 비움; 목(14:00 vs 09:30 시작), 토(12:00 vs 13:00 종료) 충돌로 비움; 토는 첫째·셋째 주만; 수·일·공휴일 휴진",
+        "evidence_url": "http://heeskin.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -911,19 +923,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-19:00",
+          "11:00-20:00",
+          "",
+          "10:00-19:00",
+          "10:00-14:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "목·일·공휴일 휴진",
+        "evidence_url": "https://yeanskin.com/kr/about/about1012",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -976,19 +989,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "09:00-15:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "https://oganaskinjamsil.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1040,19 +1054,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-20:00",
+          "",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-15:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "화·금 야간; 수·일·공휴일 휴진",
+        "evidence_url": "https://oraclejs.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1105,19 +1120,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          "10:00-15:00"
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:30-14:30; 토·일 점심시간 없음",
+        "notes": "일요일 진료",
+        "evidence_url": "https://www.onoffskin.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1300,19 +1316,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "",
+          "09:30-18:30",
+          "09:30-14:30",
           null
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "목 휴진; 접수마감 평일 18시·토 14시; 일·공휴일 줄 뒤 내용 잘림",
+        "evidence_url": "http://www.hanacli.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1428,19 +1445,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
           null
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "14:00-15:00; 토 점심시간 없음",
+        "notes": "일요일 언급 없음",
+        "evidence_url": "https://jamsil.drevers.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1560,19 +1578,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:30",
+          "10:30-19:00",
+          "10:30-20:30",
+          "10:30-19:00",
+          "10:30-20:30",
+          "10:30-16:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "월·수·금 야간(20:30), 공휴일 휴진",
+        "evidence_url": "https://www.toxnfill29.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1625,19 +1644,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:00",
+          "10:00-20:00",
+          "",
+          "10:00-20:00",
+          "11:00-21:00",
+          "10:00-16:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "매주 수요일 휴진, 금 야간(21시), 공휴일 휴진",
+        "evidence_url": "https://www.toxnfill41.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1690,19 +1710,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-16:30",
+          "10:00-16:30"
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "없음",
+        "notes": "공휴일 진료(10:00-16:30), 마감 10분 전 접수 마감",
+        "evidence_url": "https://mokdong.vandsclinics.com/web/sub/location",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1755,19 +1776,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:00",
+          "10:00-20:00",
+          "",
+          "10:00-20:00",
+          "10:00-20:00",
+          "09:30-15:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "\"월-금\" 표기와 별도로 수·일 정기 휴무 명시 → 수 휴진으로 처리",
+        "evidence_url": "https://faveclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1820,19 +1842,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "공휴일 휴진",
+        "evidence_url": "http://yshuman.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1885,19 +1908,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-20:00",
+          "09:30-18:30",
+          "09:30-14:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "목 야간(20시), 공휴일 휴진",
+        "evidence_url": "http://www.abelskin.com/sub01/sub06.php",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",

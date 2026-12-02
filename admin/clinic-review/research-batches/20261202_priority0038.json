@@ -10,7 +10,7 @@
     "nonpartner_processed": 6,
     "website_verified": 6,
     "website_candidates": 0,
-    "hours_verified": 0,
+    "hours_verified": 3,
     "services_verified": 0,
     "instagram_verified": 0,
     "photo_candidate_found": 0
@@ -127,19 +127,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
+          "10:00-20:00",
+          "10:00-19:00",
           null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-20:00",
+          "10:00-19:00",
           null,
           null
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "요일·시간 목록 순서로 짝지음(월·목 20시, 화·금 19시), 수·토 시간 잘림",
+        "evidence_url": "https://trie.co.kr/sub/hospital/1050.php",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -322,19 +323,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-20:00",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-20:00",
+          "09:30-16:00",
           null
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "월·금 20시까지 야간",
+        "evidence_url": "https://www.thehealjamsil.com/?idx=c6369894fc0d2e/c6989329842fd3",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -387,19 +389,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
           null,
           null
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "월·화·금 야간 진료; 수·목은 한 줄에 묶인 시간으로 해석; 토 시간 없음",
+        "evidence_url": "https://rnmeskin.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",

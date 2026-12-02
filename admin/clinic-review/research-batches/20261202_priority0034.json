@@ -10,7 +10,7 @@
     "nonpartner_processed": 4,
     "website_verified": 4,
     "website_candidates": 0,
-    "hours_verified": 0,
+    "hours_verified": 3,
     "services_verified": 0,
     "instagram_verified": 0,
     "photo_candidate_found": 0
@@ -62,19 +62,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "",
+          "10:00-20:00",
+          "10:00-15:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "연신내점 표기, 월·금 야간, 목·공휴일 휴진",
+        "evidence_url": "https://ysn.oracleclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -127,19 +128,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-15:30",
+          "09:00-13:00"
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토·일 점심시간 없음",
+        "notes": "일요일 진료, 화·목 야간",
+        "evidence_url": "https://epskin.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -192,19 +194,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "09:00-18:30",
+          "09:00-18:30",
+          "09:00-13:00",
+          "09:00-18:30",
+          "09:00-18:30",
+          "09:00-15:00",
           null
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "수 오전 진료만, 일요일 언급 없음",
+        "evidence_url": "https://www.skinworld.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
