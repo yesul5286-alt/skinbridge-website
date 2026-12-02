@@ -1363,6 +1363,13 @@ details.pi[open] .pi-h::after{content:"−"}
 .hx-svc em{font-style:normal;font-size:.7rem;padding:3px 9px;border:1px solid var(--rose);color:var(--rose);white-space:nowrap}
 .hx-fab{position:fixed;z-index:8;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(74px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:7px;background:var(--rose);color:#fff;font-size:.86rem;letter-spacing:.04em;padding:12px 18px;border-radius:999px;box-shadow:0 8px 20px rgba(60,32,30,.3)}
 .hx-fab:active{background:var(--rose-deep)}
+/* 12/02 검토 P1-②: 내려 보는 동안엔 동그라미(52px)로 줄여 카드를 덜 가림. 맨 위·맨 아래에선 글자 다시 보임 */
+.hx-fab{overflow:hidden;white-space:nowrap;transition:padding .25s ease,gap .25s ease}
+.hx-fab svg{flex:none}.hx-fab .fab-t{display:inline-block;max-width:9em;transition:max-width .25s ease,opacity .2s ease}
+.hx-fab.sm{padding:13px 13px;gap:0;width:auto}
+.hx-fab.sm svg{width:24px;height:24px}
+.hx-fab.sm .fab-t{max-width:0;opacity:0}
+@media (prefers-reduced-motion:reduce){.hx-fab,.hx-fab .fab-t{transition:none}}
 @media(min-width:900px){
   .hc{margin-inline:0}.hc-row{padding:0;scroll-padding:0}
   .hc-card{flex-basis:calc((100% - 20px) / 3);height:250px}
