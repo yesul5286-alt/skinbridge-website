@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600;700&family=Libre+Caslon+Text&family=Montserrat:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612022245">
+<link rel="stylesheet" href="/tw/sb.css?v=202612031200">
 </head>
 <body>
 <header class="hd">
@@ -38,7 +38,7 @@
 
 <div class="wrap"><footer>
   <p>Skinbridge 為連接台灣顧客與韓國合作醫療院所的服務，醫療行為皆由各院所醫師執行，是否適合施作須經醫師諮詢判斷。</p>
-  <p>價格以韓元為準，是否含 VAT 依各診所標示；台幣為參考價（1 NT$ ≈ 41.6 韓元，2026.11）。實際療程與價格以診所諮詢為準。部分診所資料來源：健康保險審查評價院（HIRA）。</p>
+  <p>價格以韓元為準，是否含 VAT 依各診所標示；台幣為參考價（<span id="fxFoot">1 NT$ ≈ 41.6 韓元</span>）。實際療程與價格以診所諮詢為準。部分診所資料來源：健康保險審查評價院（HIRA）。</p>
   <p class="fl"><span class="logo-s" aria-label="Skinbridge"><img class="sbl" src="/tw/img/brand/skinb.webp" width="395" height="120" alt="skinb."></span><span class="fl-ln"><a class="link" href="/tw/#privacy">隱私權政策</a><a class="link" href="https://line.me/R/ti/p/%40911xoyoc" target="_blank" rel="noopener">LINE 官方帳號</a></span></p>
 </footer></div>
 
@@ -51,7 +51,7 @@
     <a href="#me" data-nav="me"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>我的</span></a>
 </nav>
 
-<script src="/tw/sb-common.js?v=202612022245"></script>
+<script src="/tw/sb-common.js?v=202612031200"></script>
 <script>
 /* ===== 화면 ===== */
 const HOME = {
@@ -538,6 +538,20 @@ function wantToast(){
   d.innerHTML = "<b>✓ 已收到！</b>想去的人越多，我們越優先邀請這間診所合作。<br>成為合作診所後，就能透過 Skinbridge 預約並享 10% 禮遇。";
   document.body.appendChild(d); setTimeout(() => d.classList.add("out"), 4200); setTimeout(() => d.remove(), 4800);
 }
+/* ===== 台幣 참고 환율: /tw/data/fx.json (GitHub Actions가 평일 매일 갱신 — 수출입은행 원/달러 ÷ 대만 중앙은행 대만달러/달러) ===== */
+const fxNote = () => FX_DATE
+  ? `台幣依 ${FX_DATE} 參考匯率換算（1 NT$ ≈ ${TWD_RATE} 韓元），每日更新・實際以韓元結帳為準`
+  : `台幣依參考匯率換算（1 NT$ ≈ ${TWD_RATE} 韓元），實際以韓元結帳為準`;
+function fxApply(){
+  document.querySelectorAll(".fx-v").forEach(e => { const t = twd(+e.dataset.krw); e.textContent = e.dataset.ap ? t : t.replace("≈ ", ""); });
+  document.querySelectorAll(".fx-n").forEach(e => { e.textContent = fxNote(); });
+  const f = document.getElementById("fxFoot"); if (f) f.textContent = `1 NT$ ≈ ${TWD_RATE} 韓元${FX_DATE ? "，" + FX_DATE : ""}`;
+}
+fetch("/tw/data/fx.json?d=" + new Date().toISOString().slice(0, 10)).then(r => r.json()).then(j => {
+  const v = +j.krw_per_twd, d = String(j.date_kr || "");
+  if (!(v > 20 && v < 80)) return;   /* 이상한 값이면 예비값 유지 */
+  TWD_RATE = v; FX_DATE = d.length === 8 ? d.slice(4, 6) + "/" + d.slice(6) : ""; fxApply();
+}).catch(() => {});
 /* ===== 診所名錄(심평원 공공데이터) · 想去 버튼 ===== */
 let DIR = null, dirLoading = false;
 function loadDir(){
@@ -1044,7 +1058,7 @@ function viewClinic(c){
     return `<div class="ad">
       <a class="ad-img" href="${esc(r.img)}" target="_blank" rel="noopener"><img src="${esc(r.img)}" alt="${esc(r.n)}" loading="lazy"></a>
       <div class="ad-bd"><div class="ad-t">${esc(r.n)}</div>${r.s ? `<div class="ad-s">${esc(r.s)}</div>` : ""}
-        <div class="ad-p">${r.krw ? `${off ? `<s>${won(r.orig)}</s> ` : ""}<b>${won(r.krw)}</b><small>${twd(r.krw)}</small>` : `<span class="ask">LINE 詢價</span>`}</div>
+        <div class="ad-p">${r.krw ? `${off ? `<s>${won(r.orig)}</s> ` : ""}<b>${won(r.krw)}</b><small class="fx-v" data-krw="${r.krw}" data-ap="1">${twd(r.krw)}</small>` : `<span class="ask">LINE 詢價</span>`}</div>
         ${book(r.n + (r.s ? " " + r.s : ""), "預約")}</div></div>`; };
   const adsBox = ads ? `<div class="ads">${ads.map(adCard).join("")}</div>` : "";
 
@@ -1057,7 +1071,7 @@ function viewClinic(c){
     return `<div class="ev">
       <div class="ev-img ph ${c.tone}">${r.img ? `<img src="${esc(r.img)}" alt="${esc(r.n)}" loading="lazy">` : `<b>${esc(r.n)}</b>`}</div>
       <div class="ev-bd"><div class="ev-t">${esc(r.n)}</div>${r.s ? `<div class="ev-s">${esc(r.s)}</div>` : ""}
-        <div class="ev-p">${r.krw ? `${off ? `<s>${won(r.orig)}</s><em>${off}%</em>` : ""}<b>${won(r.krw)}</b><small>${twd(r.krw)}</small>` : `<span class="ask">LINE 詢價</span>`}</div>
+        <div class="ev-p">${r.krw ? `${off ? `<s>${won(r.orig)}</s><em>${off}%</em>` : ""}<b>${won(r.krw)}</b><small class="fx-v" data-krw="${r.krw}" data-ap="1">${twd(r.krw)}</small>` : `<span class="ask">LINE 詢價</span>`}</div>
         ${book(r.n + (r.s ? " " + r.s : ""), "預約這個活動")}</div>
     </div>`; };
   const posterBox = posters ? `<div class="posters">${posters.map((p, i) => `<a class="poster" href="${esc(p.img)}" target="_blank" rel="noopener">
@@ -1066,7 +1080,7 @@ function viewClinic(c){
   const evRow = r => {
     const off = r.orig && r.krw && r.orig > r.krw ? Math.round((1 - r.krw / r.orig) * 100) : 0;
     return `<li class="evr"><div class="evr-t">${esc(r.n)}${r.s ? `<small>${esc(r.s)}</small>` : ""}</div>
-      <div class="evr-p">${r.krw ? `${off ? `<s>${won(r.orig)}</s><em>${off}%</em>` : ""}<b>${won(r.krw)}</b><small>${twd(r.krw)}</small>` : `<span class="ask">LINE 詢價</span>`}</div></li>`; };
+      <div class="evr-p">${r.krw ? `${off ? `<s>${won(r.orig)}</s><em>${off}%</em>` : ""}<b>${won(r.krw)}</b><small class="fx-v" data-krw="${r.krw}" data-ap="1">${twd(r.krw)}</small>` : `<span class="ask">LINE 詢價</span>`}</div></li>`; };
   const evList = items => {
     const gs = []; items.forEach(r => { const g = r.g || ""; let x = gs.find(y => y.g === g); if (!x) gs.push(x = { g, rows: [] }); x.rows.push(r); });
     return `<div class="evl">${gs.map((x, i) => `<details class="evg"${i < 2 ? " open" : ""}><summary>${esc(x.g || (m.month + "活動"))}<span>${x.rows.length}</span></summary><ul>${x.rows.map(evRow).join("")}</ul></details>`).join("")}
@@ -1103,10 +1117,10 @@ function viewClinic(c){
       <div class="ptb-h"><span>規格</span><span>${isBen ? "診所價格" : "價格"}</span><span>${isBen ? "Skinbridge 專屬價" : "約台幣"}</span></div>
       ${it.opts.map(r => `<div class="ptb-r"><span>${esc(r.s || "—")}</span>${r.krw
         ? (isBen ? `<span class="num mut">${won(r.krw)}</span><span class="num sb">${won(sbPrice(c, r.krw))}</span>`
-               : `<span class="num">${won(r.krw)}</span><span class="num mut">${twd(r.krw).replace("≈ ", "")}</span>`)
+               : `<span class="num">${won(r.krw)}</span><span class="num mut fx-v" data-krw="${r.krw}">${twd(r.krw).replace("≈ ", "")}</span>`)
         : `<span class="ask">LINE 詢價</span><span></span>`}</div>`).join("")}
       <div class="ptb-f">${book(it.n, "預約這個療程", "po-bk")}</div>
-    </div>`;
+    </div>${isBen ? "" : `<p class="fx-n">${fxNote()}</p>`}`;
   const DEV = [[/Ulthera/i,"ultherapy"],[/Shurink|舒麗可/i,"shurink"],[/Thermage/i,"thermage"],[/Volnewmer/i,"volnewmer"],[/InMode/i,"inmode"],[/Potenza/i,"potenza"],[/Titanium/i,"titanium"],[/Onda/i,"onda"],
     [/SKINVIVE/i,"skinvive"],[/Lilied/i,"liliedm"],[/Belotero Revive|素妍/i,"belotero-revive"],
     [/Rejuran HB|紅盒/i,"rejuran-hb"],[/Rejuran Eye|白盒/i,"rejuran-i"],[/Rejuran Healer|黑盒/i,"rejuran-healer"],

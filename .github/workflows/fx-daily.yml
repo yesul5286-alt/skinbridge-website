@@ -1,0 +1,31 @@
+name: TWD reference rate (daily)
+on:
+  schedule:
+    - cron: "30 3 * * 1-5"   # 평일 12:30 KST (수출입은행 11시쯤 갱신 뒤)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fx-daily
+  cancel-in-progress: false
+jobs:
+  update-fx:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Fetch rate
+        env:
+          EXIM_KEY: ${{ secrets.EXIM_KEY }}
+        run: python .github/scripts/fx_twd.py
+      - name: Commit if changed
+        run: |
+          git diff --quiet -- tw/data/fx.json && { echo "변경 없음"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tw/data/fx.json
+          git commit -m "data: TWD reference rate $(date -u +%Y-%m-%d)"
+          git push
