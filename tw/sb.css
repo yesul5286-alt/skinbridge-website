@@ -1590,6 +1590,10 @@ body.ws-open{overflow:hidden}
 
 /* 2026-12-02 로고 skinb.(사용자 결정): 예전 .logo 규칙(세리프·자간)을 모두 덮음 */
 .logo,.hd .logo{font:700 1.5rem/1.2 "Montserrat",var(--latin);letter-spacing:-.02em;color:var(--cherry)}
+/* 2026-12-02 진짜 로고(드라이브 PNG) 이미지로 교체 — 글자 로고는 잘못된 것이었음. 높이는 각 자리 글자 크기(em)를 따름 */
+img.sbl{display:block;height:1.1em;width:auto;max-width:none}
+.logo img.sbl{margin:0 auto}.hd .logo img.sbl{margin:0}
+.cd-back span,.d2-logo,.logo-s{display:inline-flex;align-items:center}
 /* ===== 첫 화면 v0.3 (2026-12-02 Design Master v0.2 + 카드 세부 설계 v0.3 사용자 승인) ===== */
 body.h4page .hd{display:none}
 .home4{gap:0;padding-top:0;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));background:var(--cream)}
