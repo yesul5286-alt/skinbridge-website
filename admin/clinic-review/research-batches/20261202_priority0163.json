@@ -1,0 +1,1975 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0163",
+  "selection_mode": "web_search_homepage_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 30,
+    "website_verified": 30,
+    "website_candidates": 0,
+    "hours_verified": 0,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Clinics with no usable HIRA homepage: candidate URLs found by web search (search results used only for discovery), then each candidate fetched directly: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/websearch-verify-other8-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 836,
+      "clinic_id": "4b0e0937",
+      "clinic_name": "에비앙스의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-2135-8583",
+        "address": "서울특별시 강남구 강남대로 626, 엠아이타워빌딩 6층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://evianceclinic.com/",
+        "candidate_url": "http://evianceclinic.com/",
+        "evidence_url": "https://evianceclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 843,
+      "clinic_id": "3e9f3976",
+      "clinic_name": "에스에이치의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-543-0031",
+        "address": "서울특별시 강남구 논현로175길 38, 6층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.shclinic.kr/",
+        "candidate_url": "http://www.shclinic.kr/",
+        "evidence_url": "http://www.shclinic.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 849,
+      "clinic_id": "f162633d",
+      "clinic_name": "에이브의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-543-7501",
+        "address": "서울특별시 강남구 도산대로 119, 5층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://aiveclinic.com/",
+        "candidate_url": "https://aiveclinic.com/",
+        "evidence_url": "https://aiveclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 853,
+      "clinic_id": "1ca14e7e",
+      "clinic_name": "에이스타의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-3443-7785",
+        "address": "서울특별시 강남구 도산대로 104, 1st Avenue 3층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.astarps.com/",
+        "candidate_url": "https://www.astarps.com/",
+        "evidence_url": "https://www.astarps.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 858,
+      "clinic_id": "8f812ef2",
+      "clinic_name": "에이치에스의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-2088-7988",
+        "address": "서울특별시 강남구 논현로 742, 파티오나인 8층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.clinic-hs.com/",
+        "candidate_url": "http://www.clinic-hs.com/",
+        "evidence_url": "http://www.clinic-hs.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 864,
+      "clinic_id": "326b7f94",
+      "clinic_name": "에이포의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "070-4790-1844",
+        "address": "서울특별시 강남구 논현로 857, A857 지하 1층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://aforclinic.com/home",
+        "candidate_url": "https://aforclinic.com/",
+        "evidence_url": "https://aforclinic.com/home",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 873,
+      "clinic_id": "a90cab7f",
+      "clinic_name": "엔젤미의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-1661-8830",
+        "address": "서울특별시 강남구 논현로 868, 구정빌딩 3층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://angelmiclinic.com/",
+        "candidate_url": "https://angelmiclinic.com/",
+        "evidence_url": "https://angelmiclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 880,
+      "clinic_id": "ea330339",
+      "clinic_name": "엠레드의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-543-3110",
+        "address": "서울특별시 강남구 삼성로 731, 청진빌딩 1,3,5층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://amredclinic.com/ko",
+        "candidate_url": "https://amredclinic.com/ko/reservation",
+        "evidence_url": "https://amredclinic.com/ko",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 887,
+      "clinic_id": "8599982a",
+      "clinic_name": "연세라미슈의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "도곡동",
+        "phone": "571-5657",
+        "address": "서울특별시 강남구 남부순환로 2609, 하늘빌딩 2층 (도곡동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://lamichou.co.kr/",
+        "candidate_url": "https://lamichou.co.kr/",
+        "evidence_url": "https://lamichou.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 890,
+      "clinic_id": "36215ac2",
+      "clinic_name": "연세라헨느의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "삼성동",
+        "phone": "553-5335",
+        "address": "서울특별시 강남구 테헤란로87길 17, (삼성동, 마젤란21아스테리움 201,202호)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://queenclinic.com/",
+        "candidate_url": "https://queenclinic.com/",
+        "evidence_url": "https://queenclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 893,
+      "clinic_id": "8a226770",
+      "clinic_name": "연세모나의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-6204-5858",
+        "address": "서울특별시 강남구 강남대로 416, 창림빌딩 6층 601호 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://monahair.co.kr/",
+        "candidate_url": "http://monahair.co.kr/",
+        "evidence_url": "http://monahair.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 894,
+      "clinic_id": "c9cc108d",
+      "clinic_name": "연세모에버의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-540-7588",
+        "address": "서울특별시 강남구 도산대로 104, 1st Avenue 12층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://moever.co.kr/",
+        "candidate_url": "https://moever.co.kr/",
+        "evidence_url": "https://moever.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 895,
+      "clinic_id": "8effcda7",
+      "clinic_name": "연세문상영의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "도곡동",
+        "phone": "02-2057-3050",
+        "address": "서울특별시 강남구 강남대로 240, 양재SK허브프리모, 4층 411,412 (도곡동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.bestprolo.com/",
+        "candidate_url": "https://www.bestprolo.com/",
+        "evidence_url": "https://www.bestprolo.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 898,
+      "clinic_id": "fa9463af",
+      "clinic_name": "연세베러의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-538-2122",
+        "address": "서울특별시 강남구 테헤란로26길 10, 성보빌딩 6층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.betterclinic.kr/",
+        "candidate_url": "https://www.betterclinic.kr/",
+        "evidence_url": "https://www.betterclinic.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 900,
+      "clinic_id": "acdbf430",
+      "clinic_name": "연세새봄의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-3395-0999",
+        "address": "서울특별시 강남구 도산대로 328, 2층, 3층일부 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.yssaebom.com/sub05-01",
+        "candidate_url": "https://www.yssaebom.com/sub05-01",
+        "evidence_url": "https://www.yssaebom.com/sub05-01",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 902,
+      "clinic_id": "b82f7426",
+      "clinic_name": "연세아르미안의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-1544-3132",
+        "address": "서울특별시 강남구 학동로 433, 3층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.ysarmian.com/",
+        "candidate_url": "http://www.ysarmian.com/",
+        "evidence_url": "http://www.ysarmian.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 905,
+      "clinic_id": "6522bb5e",
+      "clinic_name": "연세에스엘의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-3443-4888",
+        "address": "서울특별시 강남구 논현로 833, 4층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "http://www.laserpia.co.kr/new2024/",
+        "candidate_url": "http://www.laserpia.co.kr/",
+        "evidence_url": "http://www.laserpia.co.kr/new2024/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "홈페이지에서 DB 병원 이름 그대로는 확인되지 않음(영문·지점명 표기 등). 전화번호와 도로명 주소는 일치"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 906,
+      "clinic_id": "ab8da6dc",
+      "clinic_name": "연세에스의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-2156-8800",
+        "address": "서울특별시 강남구 학동로 171, 삼익악기 빌딩 2층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.yssh.kr/",
+        "candidate_url": "https://www.yssh.kr/",
+        "evidence_url": "https://www.yssh.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 918,
+      "clinic_id": "e7b2da92",
+      "clinic_name": "예쁜얼굴의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-511-0411",
+        "address": "서울특별시 강남구 강남대로 562, 5층 (논현동, 케이엠빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://beauty-story.co.kr/new2019/mn01_en/mn01_06.php",
+        "candidate_url": "https://beauty-story.co.kr/new2019/mn01_en/mn01_06.php",
+        "evidence_url": "https://beauty-story.co.kr/new2019/mn01_en/mn01_04.php",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 919,
+      "clinic_id": "fb81618c",
+      "clinic_name": "예쁨주의쁨의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-593-3344",
+        "address": "서울특별시 강남구 강남대로 470, 808타워 12~15층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://sinnonhyeon.ppeum.com/about",
+        "candidate_url": "https://sinnonhyeon.ppeum.com/about",
+        "evidence_url": "https://sinnonhyeon.ppeum.com/about",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2691,
+      "clinic_id": "966cffd4",
+      "clinic_name": "타이니스트의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "582-8004",
+        "address": "서울특별시 서초구 강남대로 381, 303(일부)호 (서초동, 두산베어스텔)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://tiniestclinic.com/",
+        "candidate_url": "https://tiniestclinic.com/",
+        "evidence_url": "https://tiniestclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2694,
+      "clinic_id": "e9dfa5ef",
+      "clinic_name": "테이아의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "02-6959-6704",
+        "address": "서울특별시 서초구 강남대로 407, 14,15층 (서초동)",
+        "partner": "",
+        "hours_source": "creatrip"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://theiaclinic.co.kr/en/about",
+        "candidate_url": "https://theiaclinic.co.kr/en/about",
+        "evidence_url": "https://theiaclinic.co.kr/en/about",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2698,
+      "clinic_id": "4920e6b7",
+      "clinic_name": "톤즈의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "02-6953-2667",
+        "address": "서울특별시 서초구 강남대로 403, 9층 (서초동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://gangnam.tonesclinic.com/directions",
+        "candidate_url": "https://www.tonesclinic.com/gangnam/directions",
+        "evidence_url": "https://gangnam.tonesclinic.com/directions",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "검색 결과 주소에서 다른 주소로 이동: https://www.tonesclinic.com/gangnam/directions"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2699,
+      "clinic_id": "6933761b",
+      "clinic_name": "트루맨남성의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "02-1811-7559",
+        "address": "서울특별시 서초구 서초대로77길 3, 아라타워 7층 (서초동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://trueman75.co.kr/",
+        "candidate_url": "https://trueman75.co.kr/",
+        "evidence_url": "https://trueman75.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2701,
+      "clinic_id": "af5543cf",
+      "clinic_name": "트윙클의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "반포동",
+        "phone": "3444-7579",
+        "address": "서울특별시 서초구 강남대로 535, 2층 (반포동, 프린스빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.twinkleclinic.com/",
+        "candidate_url": "https://www.twinkleclinic.com/",
+        "evidence_url": "https://www.twinkleclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2704,
+      "clinic_id": "cfea0e3a",
+      "clinic_name": "팅의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "02-2038-2957",
+        "address": "서울특별시 서초구 강남대로69길 8, 케이아이타워(KI타워) 6층 (서초동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.tingclinic.com/",
+        "candidate_url": "http://www.tingclinic.com",
+        "evidence_url": "https://www.tingclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2705,
+      "clinic_id": "5a6889bb",
+      "clinic_name": "페이지랩의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "반포동",
+        "phone": "02-1522-7785",
+        "address": "서울특별시 서초구 강남대로 477, 1~2층 (반포동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://pagelab.co.kr/",
+        "candidate_url": "https://pagelab.co.kr/",
+        "evidence_url": "https://pagelab.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2706,
+      "clinic_id": "5d7b6d5f",
+      "clinic_name": "포엔의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "02-6952-6351",
+        "address": "서울특별시 서초구 강남대로 439, 유화빌딩 5층 (서초동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://poenclinic.kr/poen-clinic/introduction-to-medical-staff/",
+        "candidate_url": "https://poenclinic.kr/poen-clinic/introduction-to-medical-staff/",
+        "evidence_url": "https://poenclinic.kr/poen-clinic/introduction-to-medical-staff/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2710,
+      "clinic_id": "43afe650",
+      "clinic_name": "프리아의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "6229-3499",
+        "address": "서울특별시 서초구 강남대로 349, 우남빌딩 13,14층 (서초동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.pria.clinic/ko/introduction",
+        "candidate_url": "https://www.pria.clinic/ko/introduction",
+        "evidence_url": "https://www.pria.clinic/ko/introduction",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2712,
+      "clinic_id": "914d2ced",
+      "clinic_name": "플래뉴의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "02-525-5575",
+        "address": "서울특별시 서초구 서초대로78길 22, 홍우제2빌딩 4층 (서초동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://planewclinic.com/content/info_04?co_id=info_04&rewrite=1",
+        "candidate_url": "https://planewclinic.com/content/info_04?co_id=info_04&rewrite=1",
+        "evidence_url": "https://planewclinic.com/content/info_04?co_id=info_04&rewrite=1",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}
