@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600;700&family=Libre+Caslon+Text&family=Montserrat:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612022127">
+<link rel="stylesheet" href="/tw/sb.css?v=202612022202">
 </head>
 <body>
 <header class="hd">
@@ -51,7 +51,7 @@
     <a href="#me" data-nav="me"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>我的</span></a>
 </nav>
 
-<script src="/tw/sb-common.js?v=202612022127"></script>
+<script src="/tw/sb-common.js?v=202612022202"></script>
 <script>
 /* ===== 화면 ===== */
 const HOME = {
@@ -642,12 +642,14 @@ function dirHours(h){
 function dirRow(r){
   const [id, name, gi, , dongZh, , addr, , , partner] = r;
   const map = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(name + " " + addr);
+  /* 2026-12-02 사용자 결정: 비제휴 名錄에만 네이버 지도(플레이스) 검색 링크 — 병원 이름+구로 검색(정확한 플레이스 id는 없음) */
+  const nv = "https://map.naver.com/p/search/" + encodeURIComponent(name.replace(/\([^)]*\)/g, "").trim() + " " + ((addr.match(/\S+구/) || [""])[0]));   /* (의)·(주) 같은 법인 표시는 빼고 검색 */
   const on = wants.has(id);
   const en = r[11] || name, zh = r[12] || "";
   return `<li class="dr"><div class="dr-tx"><b>${esc(en)}</b>${zh ? `<span class="dr-zh">${esc(zh)}</span>` : ""}<span class="dr-ko" lang="ko">${esc(name)}</span><span>${esc(DIR.gu[gi])} · ${esc(dongZh)}${r[15] ? ` · ${esc(r[15])}` : ""}</span>
       ${r[13] ? `<span class="dr-hr">${esc(dirHours(r[13]))}${r[14] ? ` · 午休 ${esc(r[14].replace("-", "–"))}` : ""}</span>` : ""}
       ${r[16] ? `<span class="dr-bd">皮膚科專科醫師 <span class="num">${r[16]}</span> 位</span>` : ""}
-      <span class="dr-act"><a class="dr-map" href="${map}" target="_blank" rel="noopener">地圖 ↗</a><button type="button" class="dr-map dr-copy" data-copy="${esc(addr)}">複製韓文地址</button>${GP_ON ? `<button type="button" class="dr-map dr-copy" data-gp="${id}" aria-expanded="false">Google 資訊 ⌄</button>` : ""}</span></div>
+      <span class="dr-act"><a class="dr-map" href="${map}" target="_blank" rel="noopener">地圖 ↗</a><a class="dr-map" href="${nv}" target="_blank" rel="noopener">Naver 評價・照片 ↗</a><button type="button" class="dr-map dr-copy" data-copy="${esc(addr)}">複製韓文地址</button>${GP_ON ? `<button type="button" class="dr-map dr-copy" data-gp="${id}" aria-expanded="false">Google 資訊 ⌄</button>` : ""}</span></div>
     ${partner ? `<a class="dr-p" href="#c-${esc(partner)}">合作診所 →</a>`
       : `<button type="button" class="dr-want" data-want="${id}" aria-pressed="${on}">${on ? "✓ 已登記" : "想預約"}</button>`}</li>`;
 }
