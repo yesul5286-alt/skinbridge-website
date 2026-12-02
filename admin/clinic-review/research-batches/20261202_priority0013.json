@@ -103,7 +103,7 @@
       },
       "priority_tier": "dermatology",
       "official_homepage": {
-        "status": "verified",
+        "status": "verified_with_conflicts",
         "url": "http://www.allskin.co.kr/",
         "candidate_url": null,
         "evidence_url": "https://www.allskin.co.kr/",
@@ -113,7 +113,7 @@
           "phone",
           "street"
         ],
-        "review_required": false
+        "review_required": true
       },
       "instagram": {
         "status": "not_verified",
@@ -149,7 +149,9 @@
         "rights_status": "unverified",
         "permission_evidence_url": null
       },
-      "warnings": [],
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
       "first_pass_status": "official_website_checked",
       "collected_at": "2026-12-02",
       "publication_status": "not_published"
@@ -298,7 +300,7 @@
       },
       "priority_tier": "other",
       "official_homepage": {
-        "status": "verified",
+        "status": "verified_with_conflicts",
         "url": "https://jfeelclinic.com/",
         "candidate_url": null,
         "evidence_url": "https://jfeelclinic.com/",
@@ -307,7 +309,7 @@
           "name",
           "phone"
         ],
-        "review_required": false
+        "review_required": true
       },
       "instagram": {
         "status": "not_verified",
@@ -344,7 +346,9 @@
         "rights_status": "unverified",
         "permission_evidence_url": null
       },
-      "warnings": [],
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
       "first_pass_status": "official_website_checked",
       "collected_at": "2026-12-02",
       "publication_status": "not_published"
@@ -1869,7 +1873,7 @@
       },
       "priority_tier": "dermatology",
       "official_homepage": {
-        "status": "verified",
+        "status": "verified_with_conflicts",
         "url": "http://www.whitskin.com/",
         "candidate_url": null,
         "evidence_url": "http://www.whitskin.com/2021/index.php",
@@ -1879,7 +1883,7 @@
           "phone",
           "street"
         ],
-        "review_required": false
+        "review_required": true
       },
       "instagram": {
         "status": "not_verified",
@@ -1916,7 +1920,9 @@
         "rights_status": "unverified",
         "permission_evidence_url": null
       },
-      "warnings": [],
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
       "first_pass_status": "official_website_checked",
       "collected_at": "2026-12-02",
       "publication_status": "not_published"

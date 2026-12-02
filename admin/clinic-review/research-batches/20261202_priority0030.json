@@ -629,7 +629,7 @@
       },
       "priority_tier": "dermatology",
       "official_homepage": {
-        "status": "verified",
+        "status": "verified_with_conflicts",
         "url": "https://www.cnpskin.com/pc/branch/main/main.html?jijummid=cnpskin26",
         "candidate_url": "https://www.cnpskin.com/cnpskin26",
         "evidence_url": "https://www.cnpskin.com/pc/branch/main/main.html?jijummid=cnpskin26",
@@ -639,7 +639,7 @@
           "phone",
           "street"
         ],
-        "review_required": false
+        "review_required": true
       },
       "instagram": {
         "status": "not_verified",
@@ -676,7 +676,9 @@
         "rights_status": "unverified",
         "permission_evidence_url": null
       },
-      "warnings": [],
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
       "first_pass_status": "official_website_checked",
       "collected_at": "2026-12-02",
       "publication_status": "not_published"
@@ -1478,7 +1480,7 @@
       },
       "priority_tier": "dermatology",
       "official_homepage": {
-        "status": "verified",
+        "status": "verified_with_conflicts",
         "url": "https://leaders-aj.com/",
         "candidate_url": "https://leaders-aj.com/",
         "evidence_url": "https://leaders-aj.com/",
@@ -1487,7 +1489,7 @@
           "name",
           "street"
         ],
-        "review_required": false
+        "review_required": true
       },
       "instagram": {
         "status": "not_verified",
@@ -1524,7 +1526,9 @@
         "rights_status": "unverified",
         "permission_evidence_url": null
       },
-      "warnings": [],
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
       "first_pass_status": "official_website_checked",
       "collected_at": "2026-12-02",
       "publication_status": "not_published"
