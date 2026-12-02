@@ -3,7 +3,7 @@ const LINE_ID = "@911xoyoc";          // 스킨 브릿지 LINE 공식 계정 ID
 const LIFF_ID = "2012557390-efGtDTc1"; // LIFF 앱 "Skin Bridge 申請" (주소 https://www.skinbridgekorea.com/apply/, 친구 추가 Aggressive)
 const SHEET_URL = "https://script.google.com/macros/s/AKfycbz-YzlW7zmdNgjbvBS_gRTcaHsQduwrXHz3MZAIV4KG3RXmCTUjdIHjwKn8uxBQqBY39g/exec"; // 구글 시트 "Skin Bridge 신청서" 웹 앱
 const IS_SITE = /(^|\.)skinbridgekorea\.com$/.test(location.hostname); // 실제 홈페이지에서만 true
-const TWD_RATE = 41.6;                // 1 NT$ = 41.6원 (2026.11)
+let TWD_RATE = 41.6, FX_DATE = "";   // 1 NT$ = 41.6원(2026.11) = 예비값. 실제 값은 /tw/data/fx.json(매일 자동 갱신)에서 읽음
 
 /* ===== 데이터 ===== */
 const REGIONS = ["首爾","釜山","濟州","大邱"];
