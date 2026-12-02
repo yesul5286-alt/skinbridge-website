@@ -7,6 +7,11 @@
 """
 import datetime, json, os, ssl, sys, urllib.parse, urllib.request
 
+
+def fail(msg):
+    print('::error::' + msg)   # GitHub Actions 화면 Annotations에 보이게
+    sys.exit(1)
+
 OUT = os.path.join(os.path.dirname(__file__), '..', '..', 'tw', 'data', 'fx.json')
 EXIM = 'https://oapi.koreaexim.go.kr/site/program/financial/exchangeJSON?'
 CBC = 'https://www.cbc.gov.tw/public/data/OpenData/' + urllib.parse.quote('外匯局') + '/FTDOpenData015.csv'
@@ -27,12 +32,12 @@ def krw_per_usd(key):
         d = day.strftime('%Y%m%d')
         rows = json.loads(get(EXIM + urllib.parse.urlencode({'authkey': key, 'searchdate': d, 'data': 'AP01'})).decode('utf-8'))
         if rows and rows[0].get('result') not in (1, None):
-            sys.exit('수출입은행 API result=%s (3: 키 오류·만료, 4: 하루 횟수 초과)' % rows[0].get('result'))
+            fail('수출입은행 API result=%s (3: 키 오류·만료, 4: 하루 횟수 초과)' % rows[0].get('result'))
         usd = [x for x in rows if x.get('cur_unit') == 'USD']
         if usd:
             return d, float(usd[0]['deal_bas_r'].replace(',', ''))
         day -= datetime.timedelta(days=1)
-    sys.exit('수출입은행: 최근 10일 미국 달러 환율 없음')
+    fail('수출입은행: 최근 10일 미국 달러 환율 없음')
 
 
 def twd_per_usd():
@@ -43,18 +48,18 @@ def twd_per_usd():
 def main():
     key = os.environ.get('EXIM_KEY', '').strip()
     if not key:
-        sys.exit('EXIM_KEY 없음')
+        fail('EXIM_KEY 없음')
     try:
         dk, k = krw_per_usd(key)
     except Exception as e:
-        sys.exit('수출입은행 실패: %s %s' % (type(e).__name__, str(e)[:200].replace(key, '***')))
+        fail('수출입은행 실패: %s %s' % (type(e).__name__, str(e)[:200].replace(key, '***')))
     try:
         dt, w = twd_per_usd()
     except Exception as e:
-        sys.exit('대만 중앙은행 실패: %s %s' % (type(e).__name__, str(e)[:200]))
+        fail('대만 중앙은행 실패: %s %s' % (type(e).__name__, str(e)[:200]))
     r = round(k / w, 2)
     if not 20 < r < 80:
-        sys.exit('환율 값 이상: %s' % r)
+        fail('환율 값 이상: %s' % r)
     res = {'krw_per_twd': r, 'date_kr': dk, 'date_tw': dt, 'krw_per_usd': k, 'twd_per_usd': w,
            'src': ['한국수출입은행 현재환율 API(매매기준율)', '中央銀行 銀行間市場新台幣對美元收盤匯率'],
            'made': datetime.datetime.now(KST).strftime('%Y-%m-%d %H:%M KST')}
