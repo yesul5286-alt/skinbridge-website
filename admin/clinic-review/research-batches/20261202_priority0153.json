@@ -10,7 +10,7 @@
     "nonpartner_processed": 30,
     "website_verified": 30,
     "website_candidates": 0,
-    "hours_verified": 0,
+    "hours_verified": 26,
     "services_verified": 0,
     "instagram_verified": 0,
     "photo_candidate_found": 0
@@ -62,19 +62,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "",
+          "10:30-21:00",
+          "10:30-15:30",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "금 야간진료; 공휴일 휴진; 예약 순서 진료",
+        "evidence_url": "https://arfill.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -127,19 +128,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:30",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "14:00-15:00; 토 점심시간 없음",
+        "notes": "공휴일 휴무(대체·임시공휴일·명절 전날은 정상 진료)",
+        "evidence_url": "https://abijouonline.com/gangnam-main",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -195,19 +197,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "09:00-16:30",
           null
         ],
-        "lunch": null,
+        "lunch": "14:00-15:00",
         "notes": null,
-        "evidence_url": null
+        "evidence_url": "https://imindclinic.co.kr/price",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -259,19 +262,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-19:00",
+          "10:30-19:00",
+          "10:30-20:30",
+          "10:30-16:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "공휴일 휴진",
+        "evidence_url": "http://ifeelu.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -323,19 +327,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
           null
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "공휴일 휴진; 점심 \"01:00~02:00\"은 13-14시로 해석",
+        "evidence_url": "https://upper11.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -388,19 +393,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-14:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "화·목 20시까지; 매월 셋째 주 토요일 휴진",
+        "evidence_url": "https://aandclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -452,19 +458,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
           null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-13:30",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "월요일은 13:00-19:00과 09:30-19:00 표기가 충돌해 비워 둠",
+        "evidence_url": "http://exomediclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -517,19 +524,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
+          "10:30-20:00",
+          "10:30-20:00",
           null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:30-20:00",
+          "10:30-21:00",
+          "10:30-16:00",
           null
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "14:00-15:00; 주말 점심시간 없음",
+        "notes": "수요일·일요일 언급 없음; 금 야간진료",
+        "evidence_url": "https://elrophe.com/location",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -581,19 +589,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-19:30",
+          "10:30-17:30",
+          "",
+          "10:30-17:30",
+          "10:30-19:30",
+          "10:30-15:30",
+          ""
         ],
         "lunch": null,
         "notes": null,
-        "evidence_url": null
+        "evidence_url": "http://elliyaclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -646,19 +655,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-17:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "공휴일 휴진",
+        "evidence_url": "https://www.summerclinic.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -711,19 +721,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:00-16:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "공휴일 휴진",
+        "evidence_url": "https://ysleeds.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -776,19 +787,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "11:00-20:00",
+          "11:00-20:00",
+          "",
+          "11:00-20:00",
+          "11:00-20:00",
+          "10:00-16:00",
+          ""
         ],
-        "lunch": null,
+        "lunch": "14:00-15:00; 토 점심시간 없음",
         "notes": null,
-        "evidence_url": null
+        "evidence_url": "http://www.cellzclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -841,19 +853,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-19:00",
+          "",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-17:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "공휴일 휴진, 사전 예약 시 상담·수술",
+        "evidence_url": "https://honnete.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -906,19 +919,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-17:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "공휴일 10:00-19:00 진료(추석·설날 당일 휴무)",
+        "evidence_url": "https://gangnam.oceanclinic.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1035,19 +1049,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-17:00",
           null
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "12:00-13:00",
+        "notes": "평일 마지막 예약 19:30, 토 16:30; 법정공휴일 11:00-19:00(점심 없음, 변동 가능); 일요일 시간 미기재",
+        "evidence_url": "https://gn.ollpichae.com/mobile/main/main.php",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1102,19 +1117,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:30-18:00",
+          "09:30-18:00",
+          "09:30-18:00",
+          "09:30-18:00",
+          "09:30-18:00",
+          "",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "공휴일 휴진",
+        "evidence_url": "http://androcho.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1167,19 +1183,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
           null
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "일요일 미기재",
+        "evidence_url": "http://misfillclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1232,19 +1249,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-19:00",
+          "14:00-21:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-16:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "수·금 야간진료, 공휴일 휴진",
+        "evidence_url": "https://www.knyounmeclinic.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1426,19 +1444,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
           null
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "\"휴일/공휴일 휴진\"으로만 적혀 일요일은 비워 둠",
+        "evidence_url": "http://www.miinclinic.co.kr/_page/sub1_3.php",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1490,19 +1509,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "공휴일 휴진",
+        "evidence_url": "https://cdslim.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1555,19 +1575,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
           null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "토요일 \"PM 10:00\"은 오전 10시 오기로 해석; 공휴일 휴진; 토요일이 PM 10:00 시작으로 적혀 있어 비워 둠",
+        "evidence_url": "https://www.kobijou.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1620,19 +1641,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-19:00",
           null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "목 야간진료; 토요일은 10:00-16:00과 \"토·일 휴진\"이 함께 있어 비워 둠; 공휴일 휴진",
+        "evidence_url": "https://cueviss.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1749,19 +1771,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "목·일 정기 휴진",
+        "evidence_url": "https://www.kkseoul.com/web/sub/location",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1814,19 +1837,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-21:00",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-19:00"
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "월·금 야간진료; \"공휴일 / 일요일 10:00-19:00\"으로 공휴일도 진료로 보임",
+        "evidence_url": "https://gangnam.cleorclinic.com/ko/about/location",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1879,19 +1903,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-13:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "공휴일 휴진",
+        "evidence_url": "http://prumedi.com/index.asp",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1943,19 +1968,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-19:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-16:30",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "공휴일 휴진",
+        "evidence_url": "https://piafclinic.com/ko",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",

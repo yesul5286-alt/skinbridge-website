@@ -10,7 +10,7 @@
     "nonpartner_processed": 13,
     "website_verified": 13,
     "website_candidates": 0,
-    "hours_verified": 0,
+    "hours_verified": 10,
     "services_verified": 0,
     "instagram_verified": 0,
     "photo_candidate_found": 0
@@ -128,19 +128,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "공휴일 휴진",
+        "evidence_url": "http://www.aranclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -260,19 +261,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-16:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "월요일·공휴일 휴진; 금요일 야간(21시)",
+        "evidence_url": "http://elliotclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -325,19 +327,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "11:00-20:30",
+          "11:00-20:30",
+          "11:00-20:30",
+          "11:00-20:30",
+          "11:00-20:30",
+          "11:00-17:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 13:00-13:30",
+        "notes": "공휴일 휴무",
+        "evidence_url": "https://www.sosuclinic.com/?lang=KR",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -390,19 +393,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          "10:00-16:00"
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "없음",
+        "notes": "피부과 기준(주말·공휴일 10:00-16:00); 이비인후과는 평일 09:00-19:00, 점심 13:00-14:10, 주말 휴무로 별도",
+        "evidence_url": "https://yonseiroclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -455,19 +459,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-14:30",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:30-14:30; 토 점심시간 없음",
+        "notes": "평일 매일 20시까지; 공휴일 휴진",
+        "evidence_url": "https://ysain.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -520,19 +525,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-21:00",
+          "10:00-21:00",
+          "10:00-21:00",
+          "10:00-21:00",
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-19:00"
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "피부·체형 진료 기준; 바디랩·풋케어·두피는 별도 시간",
+        "evidence_url": "https://oblivseoul.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -649,19 +655,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-17:00",
           null
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "명동점; 일요일 칸은 시간이 비어 있어 비워 둠",
+        "evidence_url": "https://myeongdong.lienjang.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -716,19 +723,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:30-20:00",
+          "09:30-20:00",
+          "09:30-20:00",
+          "09:30-20:00",
+          "09:30-20:00",
+          "09:30-20:00",
+          "09:30-20:00"
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "14:00-15:00",
+        "notes": "연중무휴(공휴일 포함 같은 시간)",
+        "evidence_url": "https://www.lijinclinic.com/ko/about-lijin/lijins-prestige-collection/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -781,19 +789,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-19:30",
+          "11:00-20:00",
+          "10:30-19:30",
+          "11:00-20:00",
+          "10:30-19:30",
+          "10:30-15:30",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "공휴일 휴진",
+        "evidence_url": "http://www.medicos.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -846,19 +855,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-20:30",
+          "10:00-20:30",
+          "",
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-17:30",
           null
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "없음",
+        "notes": "수요일 정기휴무; \"주말 및 공휴일 10:00-17:30\"과 \"일요일·공휴일 휴진\"이 엇갈려 일요일 비워 둠",
+        "evidence_url": "http://mayclinic.kr/default/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",

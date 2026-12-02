@@ -10,7 +10,7 @@
     "nonpartner_processed": 20,
     "website_verified": 20,
     "website_candidates": 0,
-    "hours_verified": 0,
+    "hours_verified": 17,
     "services_verified": 0,
     "instagram_verified": 0,
     "photo_candidate_found": 0
@@ -61,19 +61,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:00-19:00",
+          "09:00-19:00",
+          "09:00-19:00",
+          "09:00-19:00",
+          "09:00-19:00",
+          "09:00-14:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:30-14:30; 토 점심시간 없음",
+        "notes": "도수치료센터는 평일 21시까지; 공휴일 휴진",
+        "evidence_url": "http://www.parc1ysmadi.com/bbs/content.php?co_id=a_3",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -191,19 +192,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-17:00",
+          ""
         ],
-        "lunch": null,
+        "lunch": "없음",
         "notes": null,
-        "evidence_url": null
+        "evidence_url": "https://summitclinic.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -256,19 +258,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "11:00-18:00",
+          "11:00-18:00"
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "없음",
+        "notes": "예약제; 주말·공휴일 11:00-18:00 연중무휴",
+        "evidence_url": "https://aureaclinic.co.kr/eyebrow",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -320,19 +323,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-20:00",
+          "14:00-20:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-15:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:30-14:30; 토 점심시간 없음",
+        "notes": "영문 Mon-Thu 표기는 한국어 월·목/화·금/수 구분으로 해석; 공휴일 휴진",
+        "evidence_url": "https://anewskin.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -386,19 +390,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "",
+          "10:30-19:30",
+          "10:00-18:00",
+          "10:00-18:00"
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://eviaclinic.com/eviaclinic/about-evia/",
+        "checked": "2026-11-13"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -451,19 +456,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "11:00-21:00",
+          "11:00-21:00",
+          "11:00-21:00",
+          "11:00-21:00",
+          "11:00-21:00",
+          "11:00-16:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "매일 야간 진료; 공휴일 휴진",
+        "evidence_url": "https://www.allclinic.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -581,19 +587,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-18:00",
+          "10:00-18:00"
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "공휴일 10:00-18:00 진료; 접수마감 평일 19:30·주말 16:00; 주말 종료 6:00은 오후로 해석",
+        "evidence_url": "https://umi-clinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -646,19 +653,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "11:00-21:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-21:00",
+          "11:00-17:00",
+          "11:00-17:00"
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "공휴일 11:00-17:00 진료",
+        "evidence_url": "https://md.upicclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -710,19 +718,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-13:30",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "공휴일 휴진",
+        "evidence_url": "http://koreafamily.co.kr/intro/map.asp",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -775,19 +784,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-20:00",
+          "10:00-20:00",
+          "",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "없음",
+        "notes": "공휴일 진료 여부는 달마다 다름(12/25·1/1 휴진)",
+        "evidence_url": "https://karinclinic.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -840,19 +850,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-17:00",
           null
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "일요일·공휴일 항목은 내용이 잘려 비워 둠",
+        "evidence_url": "https://kindglobalclinic.com/en/location",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -905,19 +916,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
           null,
           null
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "토·일 시작 시간 누락(종료 18:00)이고 일요일 휴진 문구와 충돌해 비워 둠",
+        "evidence_url": "https://curvelineclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -969,19 +981,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:00-18:00",
+          "09:00-18:00"
         ],
-        "lunch": null,
+        "lunch": "없음",
         "notes": null,
-        "evidence_url": null
+        "evidence_url": "https://myeongdong.kleam.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1034,19 +1047,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-18:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "없음",
+        "notes": "명동역점; 공휴일 시간 불명확; 다른 지점 시간표 줄은 무시",
+        "evidence_url": "https://myeongdong.tonesclinic.com/location",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1100,19 +1114,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-20:00",
+          "",
+          "09:00-18:00",
+          "09:00-15:00",
           null
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "수 야간 예약필수; 목 휴진(그 주에 다른 휴일 있으면 목 진료); 일요일·공휴일은 예약자에 한해 진료라 일요일 비워 둠",
+        "evidence_url": "https://trueman75.co.kr/Branch/Myeongdong",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1167,19 +1182,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-16:30",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:30-14:30",
+        "notes": "공휴일 휴무",
+        "evidence_url": "http://www.triomphedr.com/bbs/content.php?co_id=jinmap",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -1297,19 +1313,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "13:00-20:30",
+          "13:00-20:30",
+          "13:00-20:30",
+          "13:00-20:30",
+          "13:00-20:30",
+          "11:00-16:00",
           null
         ],
         "lunch": null,
         "notes": null,
-        "evidence_url": null
+        "evidence_url": "http://happymedi.net/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",

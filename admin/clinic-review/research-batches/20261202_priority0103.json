@@ -10,7 +10,7 @@
     "nonpartner_processed": 2,
     "website_verified": 2,
     "website_candidates": 0,
-    "hours_verified": 0,
+    "hours_verified": 2,
     "services_verified": 0,
     "instagram_verified": 0,
     "photo_candidate_found": 0
@@ -62,19 +62,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-17:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "공휴일 정상진료; 점심시간 칸은 \"-\"로만 표기",
+        "evidence_url": "https://sb.vivtone.kr/introduce/schedule",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -127,19 +128,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-13:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "월/수/목 13:00-14:00; 화/금 12:00-14:00; 토 점심시간 없음",
+        "notes": "첫째·셋째 주 화요일 야간진료(종료 시각 미기재); 공휴일 휴진",
+        "evidence_url": "http://www.drwoori.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",

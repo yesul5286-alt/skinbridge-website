@@ -10,7 +10,7 @@
     "nonpartner_processed": 4,
     "website_verified": 4,
     "website_candidates": 0,
-    "hours_verified": 0,
+    "hours_verified": 2,
     "services_verified": 0,
     "instagram_verified": 0,
     "photo_candidate_found": 0
@@ -62,19 +62,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
+          "09:30-19:00",
+          "09:30-20:30",
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-20:30",
+          "09:30-15:00",
           null
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "화·금 야간진료; 공휴일·둘째 주 수요일 휴진; 일요일 언급 없음",
+        "evidence_url": "https://www.mirabelclinic.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -256,19 +257,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:30",
+          "10:00-20:30",
+          "10:00-19:30",
+          "10:00-20:30",
+          "10:00-19:30",
+          "10:00-14:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "화·목 야간진료; 공휴일 휴진",
+        "evidence_url": "https://taemian.com/hours/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",

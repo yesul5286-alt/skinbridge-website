@@ -10,7 +10,7 @@
     "nonpartner_processed": 12,
     "website_verified": 12,
     "website_candidates": 0,
-    "hours_verified": 0,
+    "hours_verified": 7,
     "services_verified": 0,
     "instagram_verified": 0,
     "photo_candidate_found": 0
@@ -62,19 +62,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "13:00-21:00",
+          "",
+          "10:00-19:00",
+          "13:00-21:00",
+          "10:00-16:00",
+          "10:00-16:00"
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "화·금 야간진료; 수요일 휴진; 공휴일도 진료; 마지막 접수 종료 1시간 30분 전",
+        "evidence_url": "https://cococlinic.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -191,19 +192,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-16:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00",
+        "notes": "금요일 야간 21시; 공휴일 휴진",
+        "evidence_url": "https://hayeclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -321,19 +323,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "09:00-18:00",
+          "09:00-18:30",
+          "09:00-18:00",
+          "09:00-18:30",
+          "09:00-18:00",
+          "09:00-13:30",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "화·목 연장진료; 접수는 마감 1시간 전까지",
+        "evidence_url": "https://jongroyonsei.com/ko/map/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -386,19 +389,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
           null,
+          "10:00-19:00",
+          "",
+          "10:00-20:00",
           null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-15:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "월요일(10-20 vs 10-19)·금요일(10-19 vs 10-20) 표기 충돌로 비움; 수요일 정기휴진; 공휴일 휴진, 대체공휴일 정상진료",
+        "evidence_url": "https://terraceclinic.com/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -451,19 +455,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-19:30",
+          "10:30-19:30",
+          "",
+          "10:30-19:30",
+          "10:30-20:30",
+          "10:30-15:00",
+          ""
         ],
-        "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "lunch": "14:00-15:00",
+        "notes": "종로(새문안로) 지점; 수요일 휴진; 금요일 20:30까지",
+        "evidence_url": "https://primielclinic.co.kr/",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -582,19 +587,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:30-19:30",
+          "10:30-19:30",
+          "",
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:00-14:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "수요일 휴진; 마지막 접수 평일 18:30·토 13:00",
+        "evidence_url": "https://www.btnanda.com/en",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
@@ -712,19 +718,20 @@
         "evidence_url": null
       },
       "hours": {
-        "status": "not_verified",
+        "status": "official_site_listed",
         "days": [
-          null,
-          null,
-          null,
-          null,
-          null,
-          null,
-          null
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-17:00",
+          ""
         ],
         "lunch": null,
-        "notes": null,
-        "evidence_url": null
+        "notes": "화·목 야간 21시; 일요일 정기휴무; 예약 권장",
+        "evidence_url": "https://twmyeongdong.com/layout/basic/sub1_3.html",
+        "checked": "2026-12-02"
       },
       "representative_photo": {
         "status": "not_checked",
