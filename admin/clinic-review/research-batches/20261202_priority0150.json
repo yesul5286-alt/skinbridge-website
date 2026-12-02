@@ -1,0 +1,1968 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0150",
+  "selection_mode": "web_search_homepage_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 30,
+    "website_verified": 30,
+    "website_candidates": 0,
+    "hours_verified": 0,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Clinics with no usable HIRA homepage: candidate URLs found by web search (search results used only for discovery), then each candidate fetched directly: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/websearch-verify-other7-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 276,
+      "clinic_id": "2b4309cf",
+      "clinic_name": "디의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-541-7500",
+        "address": "서울특별시 강남구 압구정로 445, 롤스로이스 오토스 7층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://dclinic.co.kr/",
+        "candidate_url": "https://dclinic.co.kr/",
+        "evidence_url": "https://dclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 278,
+      "clinic_id": "fa4688d9",
+      "clinic_name": "디캐럿의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-3443-7117",
+        "address": "서울특별시 강남구 논현로 807, 2,3,4,5층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://sinsa.dicarat.com/",
+        "candidate_url": "https://sinsa.dicarat.com/",
+        "evidence_url": "https://sinsa.dicarat.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 284,
+      "clinic_id": "49d7d6b0",
+      "clinic_name": "뚜뚜의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-501-0824",
+        "address": "서울특별시 강남구 봉은사로24길 24, 1~2층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://tutuclinic.com/",
+        "candidate_url": "https://tutuclinic.com/",
+        "evidence_url": "https://tutuclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 287,
+      "clinic_id": "d7f58619",
+      "clinic_name": "라리안청담의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "031-221-3335",
+        "address": "서울특별시 강남구 도산대로59길 9, 카페티 빌딩 2층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.lalianclinic.com/",
+        "candidate_url": "https://www.lalianclinic.com/",
+        "evidence_url": "https://www.lalianclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 291,
+      "clinic_id": "9eda2f89",
+      "clinic_name": "라비앙의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-543-1000",
+        "address": "서울특별시 강남구 선릉로 805, W빌딩 지하1층 일부 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://www.lavianps.com/",
+        "candidate_url": "https://www.lavianps.com/",
+        "evidence_url": "https://www.lavianps.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 292,
+      "clinic_id": "9cc71603",
+      "clinic_name": "라비체의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-6346-1234",
+        "address": "서울특별시 강남구 강남대로 488, 센트럴스퀘어강남 3층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://lavicheclinic.com/",
+        "candidate_url": "https://lavicheclinic.com/",
+        "evidence_url": "https://lavicheclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 293,
+      "clinic_id": "b060135c",
+      "clinic_name": "라셀라의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-547-4546",
+        "address": "서울특별시 강남구 도산대로57길 6, 지하1층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.lacelawells.co.kr/",
+        "candidate_url": "https://www.lacelawells.co.kr/",
+        "evidence_url": "https://www.lacelawells.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 300,
+      "clinic_id": "4aba3305",
+      "clinic_name": "라이프의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "도곡동",
+        "phone": "02-529-7111",
+        "address": "서울특별시 강남구 남부순환로351길 4, 도곡동 STAY77 (도곡동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://lifeclinic.co.kr/",
+        "candidate_url": "http://lifeclinic.co.kr/",
+        "evidence_url": "http://lifeclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 304,
+      "clinic_id": "5e6ef8f3",
+      "clinic_name": "라인컬처의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-543-0070",
+        "address": "서울특별시 강남구 압구정로30길 51, I.S.A 빌딩 지하2층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://line-culture.com/",
+        "candidate_url": "https://line-culture.com/",
+        "evidence_url": "https://line-culture.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 306,
+      "clinic_id": "9840fe17",
+      "clinic_name": "라파셀의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-542-5577",
+        "address": "서울특별시 강남구 압구정로28길 24, 2층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://raphacellclinic.com/",
+        "candidate_url": "http://raphacellclinic.com/",
+        "evidence_url": "http://raphacellclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 309,
+      "clinic_id": "8b9f55f5",
+      "clinic_name": "라해의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-522-9021",
+        "address": "서울특별시 강남구 강남대로 548, 건우빌딩 7층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.rahae2.co.kr/",
+        "candidate_url": "https://www.rahae2.co.kr/",
+        "evidence_url": "https://www.rahae2.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 310,
+      "clinic_id": "3fae1537",
+      "clinic_name": "라현의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-3445-1155",
+        "address": "서울특별시 강남구 도산대로 420, 청담스퀘어 5층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.lahyeon.co.kr/",
+        "candidate_url": "https://lahyeon.co.kr/",
+        "evidence_url": "https://www.lahyeon.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 325,
+      "clinic_id": "679e67fe",
+      "clinic_name": "로렐의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-543-0407",
+        "address": "서울특별시 강남구 선릉로152길 17, 아시아청담부띠끄 7층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.laurelclinic.com/",
+        "candidate_url": "https://www.laurelclinic.com/",
+        "evidence_url": "https://www.laurelclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 327,
+      "clinic_id": "88a28ba6",
+      "clinic_name": "로사의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-555-3388",
+        "address": "서울특별시 강남구 도산대로55길 26, 하늘빌딩 1~2층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://rosaclinic.co.kr/",
+        "candidate_url": "https://rosaclinic.co.kr/",
+        "evidence_url": "https://rosaclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 332,
+      "clinic_id": "74eb9b46",
+      "clinic_name": "로이셀의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-511-5560",
+        "address": "서울특별시 강남구 도산대로81길 51, 루미안빌 2층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.roycelclinic.com/",
+        "candidate_url": "https://www.roycelclinic.com/",
+        "evidence_url": "https://www.roycelclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 337,
+      "clinic_id": "d66d2d43",
+      "clinic_name": "루미에의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "558-8275",
+        "address": "서울특별시 강남구 강남대로 446, (역삼동, 6층일부)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.lumieskin.co.kr/",
+        "candidate_url": "https://www.lumieskin.co.kr/",
+        "evidence_url": "https://www.lumieskin.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 341,
+      "clinic_id": "01b9541a",
+      "clinic_name": "루비의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "도곡동",
+        "phone": "02-577-7203",
+        "address": "서울특별시 강남구 강남대로 238, 스카이쏠라빌딩 11층 (도곡동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://en.ruby-clinic.com/",
+        "candidate_url": "http://en.ruby-clinic.com/",
+        "evidence_url": "http://en.ruby-clinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 343,
+      "clinic_id": "b3f8c3ab",
+      "clinic_name": "루센느의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-6952-3663",
+        "address": "서울특별시 강남구 봉은사로 105, 동양빌딩 5층 502호 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://lucenne.co.kr/",
+        "candidate_url": "https://lucenne.co.kr/",
+        "evidence_url": "https://lucenne.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 344,
+      "clinic_id": "6f33b558",
+      "clinic_name": "루셀의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-511-5944",
+        "address": "서울특별시 강남구 압구정로72길 8, 백원빌딩 3층 301호 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://lu-cell.co.kr/",
+        "candidate_url": "https://www.lu-cell.co.kr/",
+        "evidence_url": "https://lu-cell.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 348,
+      "clinic_id": "94d104f6",
+      "clinic_name": "루이샤의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-515-7588",
+        "address": "서울특별시 강남구 학동로 501, 삼화와이즈빌딩 3층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.louicha.com/",
+        "candidate_url": "http://www.louicha.com/",
+        "evidence_url": "http://www.louicha.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 353,
+      "clinic_id": "cb8842a2",
+      "clinic_name": "르로제의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-543-9053",
+        "address": "서울특별시 강남구 압구정로 450, 6~7층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://leroseclinic.com/",
+        "candidate_url": "https://www.leroseclinic.com/",
+        "evidence_url": "https://leroseclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 354,
+      "clinic_id": "77c3884e",
+      "clinic_name": "르메디크의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-596-3838",
+        "address": "서울특별시 강남구 도산대로57길 20, 오페라하우스 4층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.lmedique.com/ko",
+        "candidate_url": "https://www.lmedique.com/ko",
+        "evidence_url": "https://www.lmedique.com/ko",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 355,
+      "clinic_id": "cd271661",
+      "clinic_name": "르모아의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-565-2486",
+        "address": "서울특별시 강남구 선릉로 301, 201호 (역삼동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://lemoirclinic.com/",
+        "candidate_url": "https://lemoirclinic.com/",
+        "evidence_url": "https://lemoirclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 358,
+      "clinic_id": "f5865efe",
+      "clinic_name": "르쏘메의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-543-8754",
+        "address": "서울특별시 강남구 도산대로 518, 더모자익 빌딩 13층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://lesommetclinic.com/",
+        "candidate_url": "http://lesommetclinic.com/",
+        "evidence_url": "http://lesommetclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 359,
+      "clinic_id": "85f200b1",
+      "clinic_name": "르제이의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-549-3153",
+        "address": "서울특별시 강남구 도산대로 134, 7층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://lejclinic.com/",
+        "candidate_url": "https://lejclinic.com/",
+        "evidence_url": "https://lejclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 360,
+      "clinic_id": "9fcd3a37",
+      "clinic_name": "리노보의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-593-1356",
+        "address": "서울특별시 강남구 논현로 841, 제이비 미소 빌딩 503호,504호,층 B103호 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://renovo.co.kr/",
+        "candidate_url": "http://www.renovo.co.kr",
+        "evidence_url": "https://renovo.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 361,
+      "clinic_id": "4c41c5a8",
+      "clinic_name": "리뉴아의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-2135-2149",
+        "address": "서울특별시 강남구 선릉로153길 8, 4층 (신사동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://renuaclinic.co.kr/",
+        "candidate_url": "http://renuaclinic.co.kr/",
+        "evidence_url": "http://renuaclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 362,
+      "clinic_id": "26e7b5aa",
+      "clinic_name": "리뉴얼의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "512-8800",
+        "address": "서울특별시 강남구 선릉로157길 18, 에스앤케이 스퀘어(S&K SQUARE) 4층, 5층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://psrenewall.com/",
+        "candidate_url": "http://psrenewall.com/",
+        "evidence_url": "http://psrenewall.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 374,
+      "clinic_id": "56d0ff65",
+      "clinic_name": "리브영의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-517-3338",
+        "address": "서울특별시 강남구 압구정로 208, 본경빌딩 2층 202호 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.liveyoungclinic.kr/",
+        "candidate_url": "https://www.liveyoungclinic.kr/",
+        "evidence_url": "https://www.liveyoungclinic.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 375,
+      "clinic_id": "ae27edb6",
+      "clinic_name": "리브의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-6952-6608",
+        "address": "서울특별시 강남구 강남대로 470, 808타워 제지2층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://gangnam.reevclinic.com/",
+        "candidate_url": "https://gangnam.reevclinic.com/",
+        "evidence_url": "https://gangnam.reevclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}
