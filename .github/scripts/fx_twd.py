@@ -44,8 +44,14 @@ def main():
     key = os.environ.get('EXIM_KEY', '').strip()
     if not key:
         sys.exit('EXIM_KEY 없음')
-    dk, k = krw_per_usd(key)
-    dt, w = twd_per_usd()
+    try:
+        dk, k = krw_per_usd(key)
+    except Exception as e:
+        sys.exit('수출입은행 실패: %s %s' % (type(e).__name__, str(e)[:200].replace(key, '***')))
+    try:
+        dt, w = twd_per_usd()
+    except Exception as e:
+        sys.exit('대만 중앙은행 실패: %s %s' % (type(e).__name__, str(e)[:200]))
     r = round(k / w, 2)
     if not 20 < r < 80:
         sys.exit('환율 값 이상: %s' % r)
