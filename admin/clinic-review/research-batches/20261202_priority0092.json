@@ -1,0 +1,486 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0092",
+  "selection_mode": "web_search_homepage_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 7,
+    "website_verified": 7,
+    "website_candidates": 0,
+    "hours_verified": 5,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Clinics with no usable HIRA homepage: candidate URLs found by web search (search results used only for discovery), then each candidate fetched directly: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/websearch-verify-other1-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 3352,
+      "clinic_id": "4782507b",
+      "clinic_name": "닥터디자이너의원명동점",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "을지로2가",
+        "phone": "02-3789-8810",
+        "address": "서울특별시 중구 명동3길 44, 6층 (을지로2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://md.drdclinic.co.kr/",
+        "candidate_url": "https://md.drdclinic.co.kr/",
+        "evidence_url": "https://md.drdclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-17:00",
+          null
+        ],
+        "lunch": "없음",
+        "notes": "일요일 값 누락",
+        "evidence_url": "https://md.drdclinic.co.kr/introduce/schedule",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3354,
+      "clinic_id": "d239606e",
+      "clinic_name": "단아의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "을지로2가",
+        "phone": "02-779-7412",
+        "address": "서울특별시 중구 명동7길 21, 314, 315호 (을지로2가, 명동아르누보센텀)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://myeongdongclinic.com/",
+        "candidate_url": "http://myeongdongclinic.com/",
+        "evidence_url": "http://myeongdongclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "",
+          "11:00-20:00",
+          "11:00-17:00",
+          ""
+        ],
+        "lunch": "14:00-15:00; 토 점심시간 없음",
+        "notes": "목·일·공휴일 휴진",
+        "evidence_url": "http://myeongdongclinic.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3356,
+      "clinic_id": "28249d0d",
+      "clinic_name": "당신만의가치벨유의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동2가",
+        "phone": "02-2039-7431",
+        "address": "서울특별시 중구 명동길 32, 4층 (명동2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.valu-clinic.kr/",
+        "candidate_url": "https://www.valu-clinic.kr/",
+        "evidence_url": "https://www.valu-clinic.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-17:00",
+          "10:00-17:00"
+        ],
+        "lunch": null,
+        "notes": "토·일 10-17시 진료",
+        "evidence_url": "https://www.valu-clinic.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3470,
+      "clinic_id": "8a9b6b12",
+      "clinic_name": "(의) 열린의료재단 상봉열린의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "상봉동",
+        "phone": "02-435-0875",
+        "address": "서울특별시 중랑구 면목로 492, 주연빌딩 7,8 일부층 (상봉동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://ymf-sb.co.kr/kor/main/",
+        "candidate_url": "https://ymf-sb.co.kr/",
+        "evidence_url": "https://ymf-sb.co.kr/kor/main/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3471,
+      "clinic_id": "3a481d84",
+      "clinic_name": "건강한성심의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "망우동",
+        "phone": "02-437-6152",
+        "address": "서울특별시 중랑구 용마산로 503, 2~5층 (망우동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://soulheart.kr/",
+        "candidate_url": "http://soulheart.kr/",
+        "evidence_url": "http://soulheart.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-15:00",
+          ""
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "일요일·공휴일 휴진; 초진 신분증 지참",
+        "evidence_url": "http://soulheart.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3486,
+      "clinic_id": "9d83c2f1",
+      "clinic_name": "미앤지의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "면목동",
+        "phone": "02-433-0107",
+        "address": "서울특별시 중랑구 면목로39길 8, 한성빌딩 7층 (면목동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.esupia.com/",
+        "candidate_url": "http://www.esupia.com/",
+        "evidence_url": "http://www.esupia.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3487,
+      "clinic_id": "7895d29c",
+      "clinic_name": "바이린의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "망우동",
+        "phone": "02-2135-6506",
+        "address": "서울특별시 중랑구 용마산로 670, C동 231~233호 (망우동, 신내역 프라디움 더 테라스)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://bylynnclinic.co.kr/",
+        "candidate_url": "https://bylynnclinic.co.kr/",
+        "evidence_url": "https://bylynnclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": "13:30-14:30; 토 점심시간 없음",
+        "notes": "진료 종료 30분 전 접수 마감; 일요일 휴무",
+        "evidence_url": "https://bylynnclinic.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}

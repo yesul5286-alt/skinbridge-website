@@ -1,0 +1,160 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0103",
+  "selection_mode": "web_search_homepage_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 2,
+    "website_verified": 2,
+    "website_candidates": 0,
+    "hours_verified": 2,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Clinics with no usable HIRA homepage: candidate URLs found by web search (search results used only for discovery), then each candidate fetched directly: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/websearch-verify-other2-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 3491,
+      "clinic_id": "ca238386",
+      "clinic_name": "상봉비브톤의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "상봉동",
+        "phone": "02-433-7969",
+        "address": "서울특별시 중랑구 면목로 492, 주연빌딩 5층 (상봉동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://sb.vivtone.kr/",
+        "candidate_url": "https://sb.vivtone.kr/",
+        "evidence_url": "https://sb.vivtone.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "공휴일 정상진료; 점심시간 칸은 \"-\"로만 표기",
+        "evidence_url": "https://sb.vivtone.kr/introduce/schedule",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3497,
+      "clinic_id": "146d5d07",
+      "clinic_name": "신내우리의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "신내동",
+        "phone": "02-435-2277",
+        "address": "서울특별시 중랑구 신내로 50-3, 3층 (신내동, 선일빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.drwoori.com/",
+        "candidate_url": "http://www.drwoori.com/",
+        "evidence_url": "http://www.drwoori.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-13:00",
+          ""
+        ],
+        "lunch": "월/수/목 13:00-14:00; 화/금 12:00-14:00; 토 점심시간 없음",
+        "notes": "첫째·셋째 주 화요일 야간진료(종료 시각 미기재); 공휴일 휴진",
+        "evidence_url": "http://www.drwoori.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}

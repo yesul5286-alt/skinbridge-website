@@ -1,0 +1,101 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "batch_id": "20261202_priority0049",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "collected_at": "2026-12-02",
+  "status": "research_saved_needs_review",
+  "records": [
+    {
+      "row_index": 592,
+      "clinic_id": "5da8bbcc",
+      "clinic_name": "비아이오성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-535-9000",
+        "address": "서울특별시 강남구 도산대로 107, 2층, 3층, 4층 / 도산대로1길 107, 2층, 3층, 4층 / 도산대로1길 7, 2층, 3층, 4층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.biops.kr/",
+        "evidence_url": null,
+        "discovery_source": "https://www.data.go.kr/data/15001698/openapi.do",
+        "review_required": true
+      },
+      "source_checks": [
+        {
+          "type": "HIRA_registry_url_candidate",
+          "source_url": "https://www.data.go.kr/data/15001698/openapi.do",
+          "source_date": "2026-11-13",
+          "license": "건강보험심사평가원 병원정보서비스 (공공누리 제1유형) https://www.data.go.kr/data/15001698/openapi.do",
+          "name_match": true,
+          "phone_match": true,
+          "road_match": true
+        },
+        {
+          "type": "direct_site_attempt",
+          "url": "http://www.biops.kr/",
+          "evidence_url": "http://www.biops.kr/",
+          "status": "not_verified",
+          "reason": "insufficient_official_identity_evidence",
+          "name_match": false,
+          "phone_match": false,
+          "street_match": false,
+          "checked_at": "2026-12-02T03:07:02.100Z"
+        }
+      ],
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지 직접 확인 미완료: insufficient_official_identity_evidence; 홈페이지 부재로 단정하지 않음"
+      ],
+      "first_pass_status": "official_website_attempted_unverified",
+      "collected_at": "2026-12-02",
+      "last_checked_at": "2026-12-02T03:07:02.100Z",
+      "publication_status": "not_published"
+    }
+  ],
+  "stats": {
+    "nonpartner_processed": 1,
+    "website_verified": 0,
+    "website_candidates": 1,
+    "hours_verified": 0,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  }
+}

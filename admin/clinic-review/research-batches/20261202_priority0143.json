@@ -1,0 +1,1345 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0143",
+  "selection_mode": "web_search_homepage_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 20,
+    "website_verified": 20,
+    "website_candidates": 0,
+    "hours_verified": 17,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Clinics with no usable HIRA homepage: candidate URLs found by web search (search results used only for discovery), then each candidate fetched directly: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/websearch-verify-other6-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 3159,
+      "clinic_id": "47c19de9",
+      "clinic_name": "파크원연세마디의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "여의도동",
+        "phone": "",
+        "address": "서울특별시 영등포구 여의대로 108, 파크원 2층 202호 (여의도동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.parc1ysmadi.com/",
+        "candidate_url": "http://www.parc1ysmadi.com/",
+        "evidence_url": "http://www.parc1ysmadi.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:00-19:00",
+          "09:00-19:00",
+          "09:00-19:00",
+          "09:00-19:00",
+          "09:00-19:00",
+          "09:00-14:00",
+          ""
+        ],
+        "lunch": "13:30-14:30; 토 점심시간 없음",
+        "notes": "도수치료센터는 평일 21시까지; 공휴일 휴진",
+        "evidence_url": "http://www.parc1ysmadi.com/bbs/content.php?co_id=a_3",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3228,
+      "clinic_id": "38ae1e4e",
+      "clinic_name": "호안의원",
+      "db_reference": {
+        "district_zh": "龍山區",
+        "dong": "한남동",
+        "phone": "02-6497-5050",
+        "address": "서울특별시 용산구 독서당로 78, 고은빌딩 2~4층 (한남동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://hoan.clinic/",
+        "candidate_url": "https://hoan.clinic/",
+        "evidence_url": "https://hoan.clinic/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3422,
+      "clinic_id": "9a880345",
+      "clinic_name": "써밋의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "태평로1가",
+        "phone": "02-739-0119",
+        "address": "서울특별시 중구 세종대로22길 12, 뉴국제호텔 3층 (태평로1가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://summitclinic.co.kr/",
+        "candidate_url": "https://summitclinic.co.kr/",
+        "evidence_url": "https://summitclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": "없음",
+        "notes": null,
+        "evidence_url": "https://summitclinic.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3428,
+      "clinic_id": "7bb05d33",
+      "clinic_name": "아우레아의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동1가",
+        "phone": "02-318-6003",
+        "address": "서울특별시 중구 명동길 13, 6,7,8층 (명동1가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://aureaclinic.co.kr/eyebrow",
+        "candidate_url": "https://aureaclinic.co.kr/eyebrow",
+        "evidence_url": "https://aureaclinic.co.kr/eyebrow",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "11:00-18:00",
+          "11:00-18:00"
+        ],
+        "lunch": "없음",
+        "notes": "예약제; 주말·공휴일 11:00-18:00 연중무휴",
+        "evidence_url": "https://aureaclinic.co.kr/eyebrow",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3430,
+      "clinic_id": "2aa3b9dc",
+      "clinic_name": "어뉴(Anew)의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "무교동",
+        "phone": "02-755-1010",
+        "address": "서울특별시 중구 무교로 12, 7층 (무교동, 정오빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://anewskin.kr/",
+        "candidate_url": "http://anewskin.kr/",
+        "evidence_url": "https://anewskin.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-20:00",
+          "14:00-20:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-15:00",
+          ""
+        ],
+        "lunch": "13:30-14:30; 토 점심시간 없음",
+        "notes": "영문 Mon-Thu 표기는 한국어 월·목/화·금/수 구분으로 해석; 공휴일 휴진",
+        "evidence_url": "https://anewskin.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "홈페이지에서 DB 병원 이름 그대로는 확인되지 않음(영문·지점명 표기 등). 전화번호와 도로명 주소는 일치"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3431,
+      "clinic_id": "119c5879",
+      "clinic_name": "에비아의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로2가",
+        "phone": "02-776-7779",
+        "address": "서울특별시 중구 명동8가길 11, 이화빌딩(명동) A동 4층 (충무로2가)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://eviaclinic.com/eviaclinic/about-evia/",
+        "candidate_url": "https://eviaclinic.com/eviaclinic/about-evia/",
+        "evidence_url": "https://eviaclinic.com/eviaclinic/about-evia/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "",
+          "10:30-19:30",
+          "10:00-18:00",
+          "10:00-18:00"
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://eviaclinic.com/eviaclinic/about-evia/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3437,
+      "clinic_id": "f2541ba0",
+      "clinic_name": "올의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "남산동3가",
+        "phone": "02-544-1110",
+        "address": "서울특별시 중구 퇴계로 132, LK빌딩 3,4층 (남산동3가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.allclinic.co.kr/",
+        "candidate_url": "https://www.allclinic.co.kr/",
+        "evidence_url": "https://www.allclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "11:00-21:00",
+          "11:00-21:00",
+          "11:00-21:00",
+          "11:00-21:00",
+          "11:00-21:00",
+          "11:00-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "매일 야간 진료; 공휴일 휴진",
+        "evidence_url": "https://www.allclinic.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3438,
+      "clinic_id": "971ed663",
+      "clinic_name": "와이즈유의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로2가",
+        "phone": "02-777-0528",
+        "address": "서울특별시 중구 명동8가길 52, 3층 (충무로2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://wiseyouclinic.com/bizdemo69770/company/company_02.php",
+        "candidate_url": "https://wiseyouclinic.com/bizdemo69770/company/company_02.php",
+        "evidence_url": "https://wiseyouclinic.com/bizdemo69770/company/company_02.php",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3439,
+      "clinic_id": "df8dc5c8",
+      "clinic_name": "우미의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동1가",
+        "phone": "02-778-0188",
+        "address": "서울특별시 중구 명동7길 13, 명동증권빌딩 2층 (명동1가)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://umi-clinic.com/",
+        "candidate_url": "https://umi-clinic.com/",
+        "evidence_url": "https://umi-clinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-18:00",
+          "10:00-18:00"
+        ],
+        "lunch": null,
+        "notes": "공휴일 10:00-18:00 진료; 접수마감 평일 19:30·주말 16:00; 주말 종료 6:00은 오후로 해석",
+        "evidence_url": "https://umi-clinic.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3444,
+      "clinic_id": "46e22731",
+      "clinic_name": "유픽의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동2가",
+        "phone": "02-6013-9999",
+        "address": "서울특별시 중구 명동길 14, Noon Square 5층 (명동2가)",
+        "partner": "",
+        "hours_source": "creatrip"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://md.upicclinic.com/",
+        "candidate_url": "https://md.upicclinic.com/",
+        "evidence_url": "https://md.upicclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "11:00-21:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-20:00",
+          "11:00-21:00",
+          "11:00-17:00",
+          "11:00-17:00"
+        ],
+        "lunch": null,
+        "notes": "공휴일 11:00-17:00 진료",
+        "evidence_url": "https://md.upicclinic.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3447,
+      "clinic_id": "3459f6db",
+      "clinic_name": "이가정의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "황학동",
+        "phone": "2231-5705",
+        "address": "서울특별시 중구 퇴계로 447, 3층 307,308,309호 (황학동, 황학 아크로타워)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://koreafamily.co.kr/index.asp",
+        "candidate_url": "http://koreafamily.co.kr/",
+        "evidence_url": "http://koreafamily.co.kr/intro/map.asp",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-13:30",
+          ""
+        ],
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "공휴일 휴진",
+        "evidence_url": "http://koreafamily.co.kr/intro/map.asp",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3451,
+      "clinic_id": "28f60ccd",
+      "clinic_name": "카린의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동2가",
+        "phone": "02-318-7730",
+        "address": "서울특별시 중구 명동10길 18, 4층 (명동2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://karinclinic.co.kr/",
+        "candidate_url": "https://karinclinic.co.kr/",
+        "evidence_url": "https://karinclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": "없음",
+        "notes": "공휴일 진료 여부는 달마다 다름(12/25·1/1 휴진)",
+        "evidence_url": "https://karinclinic.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3452,
+      "clinic_id": "ae89cd4e",
+      "clinic_name": "카인드글로벌의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동2가",
+        "phone": "02-318-2888",
+        "address": "서울특별시 중구 명동길 26, 유네스코회관 603~605호 (명동2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://kindglobalclinic.com/en",
+        "candidate_url": "https://kindglobalclinic.com/en",
+        "evidence_url": "https://kindglobalclinic.com/en",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-17:00",
+          null
+        ],
+        "lunch": null,
+        "notes": "일요일·공휴일 항목은 내용이 잘려 비워 둠",
+        "evidence_url": "https://kindglobalclinic.com/en/location",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3453,
+      "clinic_id": "989c46af",
+      "clinic_name": "커브라인의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "을지로2가",
+        "phone": "02-6954-2565",
+        "address": "서울특별시 중구 명동9가길 21, 2~5층층 (을지로2가)",
+        "partner": "",
+        "hours_source": "creatrip"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://curvelineclinic.com/",
+        "candidate_url": "https://curvelineclinic.com/",
+        "evidence_url": "https://curvelineclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": "토·일 시작 시간 누락(종료 18:00)이고 일요일 휴진 문구와 충돌해 비워 둠",
+        "evidence_url": "https://curvelineclinic.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3455,
+      "clinic_id": "479fe57e",
+      "clinic_name": "클림의원명동점",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동1가",
+        "phone": "-",
+        "address": "서울특별시 중구 명동길 43, 4,5층 (명동1가)",
+        "partner": "",
+        "hours_source": "visuvisu"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://myeongdong.kleam.kr/",
+        "candidate_url": "https://myeongdong.kleam.kr/",
+        "evidence_url": "https://myeongdong.kleam.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:00-18:00",
+          "09:00-18:00"
+        ],
+        "lunch": "없음",
+        "notes": null,
+        "evidence_url": "https://myeongdong.kleam.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3457,
+      "clinic_id": "9ced49cc",
+      "clinic_name": "톤즈의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "남대문로2가",
+        "phone": "02-6956-6789",
+        "address": "서울특별시 중구 남대문로 90, 세미콜론명동 14층 (남대문로2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://myeongdong.tonesclinic.com/location",
+        "candidate_url": "https://tonesclinic.com/myeongdong/location",
+        "evidence_url": "https://myeongdong.tonesclinic.com/location",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-18:00",
+          ""
+        ],
+        "lunch": "없음",
+        "notes": "명동역점; 공휴일 시간 불명확; 다른 지점 시간표 줄은 무시",
+        "evidence_url": "https://myeongdong.tonesclinic.com/location",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "검색 결과 주소에서 다른 주소로 이동: https://tonesclinic.com/myeongdong/location"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3459,
+      "clinic_id": "37dfc117",
+      "clinic_name": "트루맨남성의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "남산동1가",
+        "phone": "02-2298-8119",
+        "address": "서울특별시 중구 퇴계로 120, 5층 (남산동1가, 영창빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://trueman75.co.kr/Branch/Myeongdong",
+        "candidate_url": "https://trueman75.co.kr/Branch/Myeongdong",
+        "evidence_url": "https://trueman75.co.kr/Branch/Myeongdong",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-20:00",
+          "",
+          "09:00-18:00",
+          "09:00-15:00",
+          null
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "수 야간 예약필수; 목 휴진(그 주에 다른 휴일 있으면 목 진료); 일요일·공휴일은 예약자에 한해 진료라 일요일 비워 둠",
+        "evidence_url": "https://trueman75.co.kr/Branch/Myeongdong",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3460,
+      "clinic_id": "e209396f",
+      "clinic_name": "트리옹프닥터의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동1가",
+        "phone": "02-6237-7771",
+        "address": "서울특별시 중구 명동9길 16, 명동센트럴빌딩 2층 (명동1가)",
+        "partner": "",
+        "hours_source": "creatrip"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.triomphedr.com/",
+        "candidate_url": "http://www.triomphedr.com/",
+        "evidence_url": "http://www.triomphedr.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-16:30",
+          ""
+        ],
+        "lunch": "13:30-14:30",
+        "notes": "공휴일 휴무",
+        "evidence_url": "http://www.triomphedr.com/bbs/content.php?co_id=jinmap",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3463,
+      "clinic_id": "29e4409f",
+      "clinic_name": "프리디크의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "남산동1가",
+        "phone": "02-6367-6868",
+        "address": "서울특별시 중구 퇴계로 120, 8층 (남산동1가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://pridq.com/",
+        "candidate_url": "http://pridq.com/",
+        "evidence_url": "http://pridq.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3468,
+      "clinic_id": "c5f21eef",
+      "clinic_name": "해피메디의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "순화동",
+        "phone": "02-775-6100",
+        "address": "서울특별시 중구 통일로 86, 2층 205호 (순화동, 바비엥3빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://happymedi.net/",
+        "candidate_url": "http://happymedi.net/",
+        "evidence_url": "http://happymedi.net/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "13:00-20:30",
+          "13:00-20:30",
+          "13:00-20:30",
+          "13:00-20:30",
+          "13:00-20:30",
+          "11:00-16:00",
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": "http://happymedi.net/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+Skinbridge homepage throughput pilot
+requested_at: 2026-12-02
+scope: admin/clinic-review/research-cohort-1000-20261202.json
+mode: OSM one bounded discovery query, <=120 bounded direct official site checks
+approval: research-only, no operational main or production DB changes
+outcome: write report only; never count source candidates as completed clinic verification
+
+retry_run_2: commit collected candidate report with rebase-safe git push; HIRA key used automatically if configured
+
+requested_input: admin/clinic-review/hira-seoul-hospurl-20261113.json
+run_type: verify HIRA snapshot from 2026-11-13; avoid changing ledger
+
+hira_file_retry_20261202_0425: rerun existing HIRA file 1114 rows with safe Git identity for result persistence

@@ -1,0 +1,2000 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0061",
+  "selection_mode": "web_search_homepage_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 30,
+    "website_verified": 30,
+    "website_candidates": 0,
+    "hours_verified": 17,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Clinics with no usable HIRA homepage: candidate URLs found by web search (search results used only for discovery), then each candidate fetched directly: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/websearch-verify-r4-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 473,
+      "clinic_id": "8d27a5d2",
+      "clinic_name": "모원성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-543-1190",
+        "address": "서울특별시 강남구 도산대로 119, 10층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://mo1.co.kr/clinic-main/",
+        "candidate_url": "https://mo1.co.kr/clinic-main/",
+        "evidence_url": "https://mo1.co.kr/clinic-main/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 478,
+      "clinic_id": "b1aac9cc",
+      "clinic_name": "모티브성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-517-7911",
+        "address": "서울특별시 강남구 논현로 838, 4층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.motiveps.co.kr/?cate=sub1_1_1",
+        "candidate_url": "https://www.motiveps.co.kr/?cate=sub1_1_1",
+        "evidence_url": "https://www.motiveps.co.kr/?cate=sub1_1_1",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "https://www.motiveps.co.kr/page/company",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 480,
+      "clinic_id": "97b1b4a8",
+      "clinic_name": "모플러스성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-555-5879",
+        "address": "서울특별시 강남구 봉은사로 110, 7층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://moplusps.com",
+        "candidate_url": "http://moplusps.com",
+        "evidence_url": "http://moplusps.com",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "http://moplusps.com/bbs/content.php?co_id=ms_mm00_4",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 489,
+      "clinic_id": "8922c6a9",
+      "clinic_name": "미고성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "512-1919",
+        "address": "서울특별시 강남구 논현로 838, 2층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.migoclinic.com/main/main.php",
+        "candidate_url": "http://www.migoclinic.com/main/main.php",
+        "evidence_url": "http://www.migoclinic.com/main/main.php",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 490,
+      "clinic_id": "5c93d9f1",
+      "clinic_name": "미나성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-561-8221",
+        "address": "서울특별시 강남구 테헤란로 105, 12층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.minaps.com/",
+        "candidate_url": "https://www.minaps.com/",
+        "evidence_url": "https://www.minaps.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-16:00",
+          null
+        ],
+        "lunch": null,
+        "notes": "금 21시까지; 일요일·공휴일 항목은 있으나 내용 없음",
+        "evidence_url": "https://www.minaps.com/page/sub01_03",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 491,
+      "clinic_id": "f28cc76a",
+      "clinic_name": "미노성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-6204-6333",
+        "address": "서울특별시 강남구 봉은사로 108, 글라스톤빌딩 7층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.minops.co.kr/",
+        "candidate_url": "https://www.minops.co.kr/",
+        "evidence_url": "https://www.minops.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 508,
+      "clinic_id": "3e056341",
+      "clinic_name": "미인만들기성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "",
+        "address": "서울특별시 강남구 학동로 110, 세원빌딩 지하1층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.koreaps.com/",
+        "candidate_url": "http://www.koreaps.com/",
+        "evidence_url": "http://www.koreaps.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 512,
+      "clinic_id": "837421b8",
+      "clinic_name": "미플러스성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "511-2970",
+        "address": "서울특별시 강남구 논현로167길 11, 5층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://miplusclinic.com/",
+        "candidate_url": "https://miplusclinic.com/",
+        "evidence_url": "https://miplusclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-15:30",
+          ""
+        ],
+        "lunch": null,
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "https://miplusclinic.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 513,
+      "clinic_id": "66073d46",
+      "clinic_name": "미호성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-595-5503",
+        "address": "서울특별시 강남구 강남대로 492, 한맥빌딩 7~9층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://mihops.co.kr/",
+        "candidate_url": "https://mihops.co.kr/",
+        "evidence_url": "https://mihops.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          null,
+          null,
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "한 곳은 목요일 야간(21시)·금 19시, 다른 곳은 금(야간진료) 표기로 충돌해 목·금 비움; 일·공휴일 휴진",
+        "evidence_url": "https://mihops.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 517,
+      "clinic_id": "970001b7",
+      "clinic_name": "바나나성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-517-9979",
+        "address": "서울특별시 강남구 도산대로 110, 케이비엘 센터 3층 일부 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.bananaps.co.kr/",
+        "candidate_url": "https://www.bananaps.co.kr/",
+        "evidence_url": "https://www.bananaps.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "https://www.bananaps.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 518,
+      "clinic_id": "38629a54",
+      "clinic_name": "바노바기성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "1588-6508",
+        "address": "서울특별시 강남구 논현로 517, 바노바기 지하1,지상1~6층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.banobagi.com/",
+        "candidate_url": "https://www.banobagi.com/",
+        "evidence_url": "https://www.banobagi.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 533,
+      "clinic_id": "74a2cabd",
+      "clinic_name": "박진석성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "514-0500",
+        "address": "서울특별시 강남구 논현로 841, (신사동, 제이비 미소빌딩 B111, B112)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.parkjs.co.kr/",
+        "candidate_url": "http://www.parkjs.co.kr",
+        "evidence_url": "https://www.parkjs.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 535,
+      "clinic_id": "47bf1c2b",
+      "clinic_name": "반니성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-558-2260",
+        "address": "서울특별시 강남구 테헤란로 107, 메디타워 8층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://vannyps.com/",
+        "candidate_url": "https://vannyps.com/index.php",
+        "evidence_url": "https://vannyps.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "금 야간진료",
+        "evidence_url": "https://vannyps.com/location",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 540,
+      "clinic_id": "7ec46568",
+      "clinic_name": "밴스모자이너의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-501-9001",
+        "address": "서울특별시 강남구 강남대로 470, 808타워 9층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.vandsmosigner.com/",
+        "candidate_url": "https://www.vandsmosigner.com/",
+        "evidence_url": "https://www.vandsmosigner.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 542,
+      "clinic_id": "f1fa646e",
+      "clinic_name": "버틀러성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-547-8777",
+        "address": "서울특별시 강남구 도산대로 326, 대동타워 7층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.butlerpsclinic.com/location/",
+        "candidate_url": "https://www.butlerpsclinic.com/location/",
+        "evidence_url": "https://www.butlerpsclinic.com/location/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-20:30",
+          "09:30-16:30",
+          ""
+        ],
+        "lunch": "없음",
+        "notes": "금 20:30까지; 일·공휴일 휴진",
+        "evidence_url": "https://www.butlerpsclinic.com/location/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 550,
+      "clinic_id": "f5bf3a20",
+      "clinic_name": "베스트웰김진왕성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "511-3713",
+        "address": "서울특별시 강남구 압구정로 310, 고려빌딩 (301호일부,302호일부) (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://m.bestwellps.com/",
+        "candidate_url": "http://m.bestwellps.com/",
+        "evidence_url": "http://m.bestwellps.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 556,
+      "clinic_id": "8087d051",
+      "clinic_name": "벨더마의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "삼성동",
+        "phone": "02-567-9993",
+        "address": "서울특별시 강남구 테헤란로 513, 5층 (삼성동, 삼성동 K타워)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://veldermaclinic.co.kr/",
+        "candidate_url": "https://veldermaclinic.co.kr/",
+        "evidence_url": "https://veldermaclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 567,
+      "clinic_id": "16be7521",
+      "clinic_name": "봄결성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-516-8767",
+        "address": "서울특별시 강남구 논현로 841, 제이비 미소 빌딩 3층 303, 304호 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.bomgyeol.co.kr/",
+        "candidate_url": "https://www.bomgyeol.co.kr/",
+        "evidence_url": "https://www.bomgyeol.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 571,
+      "clinic_id": "58744852",
+      "clinic_name": "뷰라밸성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-536-1104",
+        "address": "서울특별시 강남구 강남대로 422, 9층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://beulibalps.com/bbs/content.php?co_id=info_03",
+        "candidate_url": "https://beulibalps.com/bbs/content.php?co_id=info_03",
+        "evidence_url": "https://beulibalps.com/bbs/content.php?co_id=info_03",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "평일 표기 없이 토요일 앞 줄을 평일로 해석; 일·공휴일 휴무",
+        "evidence_url": "https://beulibalps.com/bbs/content.php?co_id=info_03",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 572,
+      "clinic_id": "e4fcfd94",
+      "clinic_name": "뷰성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-539-1177",
+        "address": "서울특별시 강남구 봉은사로 107, B1층, 1층 일부, 3~5층, 7, 8, 10~14층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://viewplasticsurgery.com/id/introduction/direction3/",
+        "candidate_url": "https://viewplasticsurgery.com/id/introduction/direction3/",
+        "evidence_url": "https://viewplasticsurgery.com/id/introduction/direction3/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-21:00",
+          null
+        ],
+        "lunch": null,
+        "notes": "금 야간진료; 토요일도 21시로 표기됨(원문 그대로)",
+        "evidence_url": "https://viewplasticsurgery.com/id/introduction/direction3/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 575,
+      "clinic_id": "85dd2f26",
+      "clinic_name": "뷰티라운지의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-6952-9295",
+        "address": "서울특별시 강남구 강남대로 442, 8층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://www.beautyloungeclinic.com/ko",
+        "candidate_url": "https://www.beautyloungeclinic.com/",
+        "evidence_url": "https://www.beautyloungeclinic.com/ko",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 576,
+      "clinic_id": "397760a3",
+      "clinic_name": "뷰티라인성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-544-0600",
+        "address": "서울특별시 강남구 강남대로 590, 12층 (논현동, 미혜빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.beauline.co.kr/",
+        "candidate_url": "https://www.beauline.co.kr/",
+        "evidence_url": "https://www.beauline.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "금 20시까지; 일·공휴일 휴진",
+        "evidence_url": "https://www.beauline.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 577,
+      "clinic_id": "761b2c34",
+      "clinic_name": "뷰티바성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-535-5335",
+        "address": "서울특별시 강남구 도산대로 107, BIO 19층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://beautybarclinics.co.kr/",
+        "candidate_url": "https://beautybarclinics.co.kr/",
+        "evidence_url": "https://beautybarclinics.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-14:30",
+          ""
+        ],
+        "lunch": null,
+        "notes": "토 점심시간 없음; 일·공휴일 휴진",
+        "evidence_url": "https://beautybarclinics.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 578,
+      "clinic_id": "8c1dc344",
+      "clinic_name": "뷰티앤영의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-6326-0229",
+        "address": "서울특별시 강남구 강남대로 616, 신사미타워 2층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.beautynyoung.co.kr/",
+        "candidate_url": "http://beautynyoung.co.kr/",
+        "evidence_url": "https://www.beautynyoung.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:15-20:00",
+          "10:15-20:00",
+          "10:15-20:00",
+          "10:15-20:00",
+          "10:15-20:00",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": "12:30-13:30",
+        "notes": "일·공휴일 휴무",
+        "evidence_url": "https://www.beautynyoung.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 585,
+      "clinic_id": "abb31ea8",
+      "clinic_name": "브이에스라인의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-6949-3727",
+        "address": "서울특별시 강남구 압구정로30길 51, I.S.A 빌딩 3층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://vslineclinic.web-factory.co.kr/",
+        "candidate_url": "http://vsline.co.kr",
+        "evidence_url": "https://vslineclinic.web-factory.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "검색 결과 주소에서 다른 주소로 이동: http://vsline.co.kr"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 597,
+      "clinic_id": "5f9db552",
+      "clinic_name": "비에스티성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "삼성동",
+        "phone": "02-542-2050",
+        "address": "서울특별시 강남구 영동대로 616, 6,7층 (삼성동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://bst-ps.com/",
+        "candidate_url": "http://bst-ps.com/",
+        "evidence_url": "https://bst-ps.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "https://bst-ps.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 615,
+      "clinic_id": "f8c16d1f",
+      "clinic_name": "삼사오성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-538-3450",
+        "address": "서울특별시 강남구 봉은사로 116, 3,4,7층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://345-ps.com/",
+        "candidate_url": "http://345-ps.com",
+        "evidence_url": "https://345-ps.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 616,
+      "clinic_id": "efeb7ecd",
+      "clinic_name": "삼성밴스의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "삼성동",
+        "phone": "02-6956-0035",
+        "address": "서울특별시 강남구 테헤란로 511, PARK TEN 삼성 2층 (삼성동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://samseong.vandsclinics.com/",
+        "candidate_url": "https://samseong.vandsclinic.co.kr/",
+        "evidence_url": "https://samseong.vandsclinics.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-18:00",
+          "10:00-18:00"
+        ],
+        "lunch": "없음",
+        "notes": "토·일 진료",
+        "evidence_url": "https://samseong.vandsclinics.com/web/sub/location",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "검색 결과 주소에서 다른 주소로 이동: https://samseong.vandsclinic.co.kr/"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 620,
+      "clinic_id": "fc996e42",
+      "clinic_name": "삼성톡스앤필의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "삼성동",
+        "phone": "02-501-1777",
+        "address": "서울특별시 강남구 테헤란로87길 29, M TOWER 3층 (삼성동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.toxnfill51.com/",
+        "candidate_url": "https://www.toxnfill51.com/",
+        "evidence_url": "https://www.toxnfill51.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": "토요일로 보이는 10:30-16:30 줄이 있으나 요일 표기 없어 비움",
+        "evidence_url": "https://www.toxnfill51.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 623,
+      "clinic_id": "8c2afcaf",
+      "clinic_name": "새김성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "1833-7227",
+        "address": "서울특별시 강남구 언주로 856, TKS빌딩 지하2층, 1~6층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://saekimps.co.kr/",
+        "candidate_url": "http://www.saekimps.co.kr",
+        "evidence_url": "https://saekimps.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "",
+          "10:00-20:00",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "목·일·공휴일 휴진; 금 20시까지",
+        "evidence_url": "https://saekimps.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}

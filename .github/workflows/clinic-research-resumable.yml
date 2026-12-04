@@ -1,0 +1,52 @@
+name: Skinbridge clinic research - resumable (staging)
+on:
+  push:
+    branches:
+      - feature/nonpartner-clinic-review-pilot
+    paths:
+      - admin/clinic-review/source-worker-run-request.txt
+  workflow_dispatch:
+    inputs:
+      run_mode:
+        description: "check = audit only; continue = run verified source worker"
+        required: true
+        default: check
+        type: choice
+        options:
+          - check
+          - continue
+permissions:
+  contents: write
+concurrency:
+  group: skinbridge-clinic-research-feature
+  cancel-in-progress: false
+jobs:
+  research:
+    if: github.ref == 'refs/heads/feature/nonpartner-clinic-review-pilot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/nonpartner-clinic-review-pilot
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Audit source integrity and run safeguards before any requests
+        run: |
+          set -euo pipefail
+          node --check admin/clinic-review/research-source-worker.mjs
+          node --test admin/clinic-review/research-continuation.test.mjs admin/clinic-review/homepage-hira-source.test.mjs admin/clinic-review/homepage-throughput.test.mjs admin/clinic-review/research-source-worker.test.mjs
+          node admin/clinic-review/research-source-worker.mjs
+      - name: Verify eligible sources and save successive checkpoints
+        if: github.event_name == 'push' || inputs.run_mode == 'continue'
+        run: |
+          set -euo pipefail
+          git config user.name 'skinbridge-research-bot'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          node admin/clinic-review/research-source-worker.mjs --apply --batch-size 30 --max-minutes 240
+      - name: Audit final checkpoint
+        if: always()
+        run: node admin/clinic-review/research-source-worker.mjs

@@ -1,0 +1,44 @@
+name: Clinic research review safeguards
+on:
+  push:
+    paths:
+      - "admin/clinic-review/**"
+      - ".github/workflows/clinic-review-tests.yml"
+  pull_request:
+    paths:
+      - "admin/clinic-review/**"
+      - ".github/workflows/clinic-review-tests.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test-review-core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node --check admin/clinic-review/core.mjs
+      - run: node --check admin/clinic-review/app.mjs
+      - run: node --check admin/clinic-review/facility-photo-scout.mjs
+      - run: node --check admin/clinic-review/run-facility-photo-scout.mjs
+      - run: node --check admin/clinic-review/research-ops.mjs
+      - run: node --check admin/clinic-review/research-queue.mjs
+      - run: node --test admin/clinic-review/core.test.mjs admin/clinic-review/pilot100.test.mjs admin/clinic-review/facility-photo-scout.test.mjs admin/clinic-review/research-ops.test.mjs
+      - run: node --check admin/clinic-review/research-continuation.mjs
+      - run: node --test admin/clinic-review/research-continuation.test.mjs
+      - run: node --check admin/clinic-review/homepage-hira-source.mjs
+      - run: node --test admin/clinic-review/homepage-hira-source.test.mjs
+      - run: node --check admin/clinic-review/homepage-candidate-source.mjs
+      - run: node --check admin/clinic-review/homepage-evidence.mjs
+      - run: node --check admin/clinic-review/run-homepage-throughput.mjs
+      - run: node --test admin/clinic-review/homepage-throughput.test.mjs
+      - run: node --check admin/clinic-review/verify-pending-homepage-candidates.mjs
+      - run: node --test admin/clinic-review/verify-pending-homepage-candidates.test.mjs
+      - run: node --check admin/clinic-review/priority-planner.mjs
+      - run: node --test admin/clinic-review/priority-planner.test.mjs
+      - run: node --test admin/clinic-review/bulk-queue.test.mjs
+      - run: node admin/clinic-review/research-queue.mjs
+      - run: node admin/clinic-review/priority-planner.mjs > /tmp/skinbridge-priority-plan.json

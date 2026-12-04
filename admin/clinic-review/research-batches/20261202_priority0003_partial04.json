@@ -1,0 +1,279 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0003_partial04",
+  "selection_mode": "weighted_priority_full_census",
+  "collected_at": "2026-12-02",
+  "status": "research_saved_needs_review",
+  "records": [
+    {
+      "row_index": 3234,
+      "clinic_id": "3cf145bd",
+      "clinic_name": "닥터스피부과의원 은평점",
+      "db_reference": {
+        "district_zh": "恩平區",
+        "dong": "불광동",
+        "phone": "02-356-7572",
+        "address": "서울특별시 은평구 통일로 750, 4층 (불광동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://eunpyeong.doctors365.co.kr/location",
+        "candidate_url": null,
+        "evidence_url": "https://eunpyeong.doctors365.co.kr/location",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "official_site_listed",
+        "categories": [
+          "리프팅",
+          "부스팅",
+          "여드름·홍조",
+          "색소",
+          "흉터·모공",
+          "제모"
+        ],
+        "evidence_url": "https://eunpyeong.doctors365.co.kr/location"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:30",
+          "10:00-20:00",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-20:00",
+          "10:00-16:00",
+          "휴진"
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "일요일 휴진",
+        "evidence_url": "https://eunpyeong.doctors365.co.kr/location"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1971,
+      "clinic_id": "d287b0ce",
+      "clinic_name": "동대문닥터스피부과의원",
+      "db_reference": {
+        "district_zh": "東大門區",
+        "dong": "전농동",
+        "phone": "02-6949-1201",
+        "address": "서울특별시 동대문구 왕산로 186, 청량리역 우남SL타워300 2층 203~216호 (전농동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://dongdaemun.doctors365.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://dongdaemun.doctors365.co.kr/",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "official_site_listed",
+        "categories": [
+          "리프팅",
+          "부스팅",
+          "여드름·홍조",
+          "색소",
+          "흉터·모공",
+          "제모"
+        ],
+        "evidence_url": "https://dongdaemun.doctors365.co.kr/"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          "휴진"
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "일요일 휴진",
+        "evidence_url": "https://dongdaemun.doctors365.co.kr/"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 85,
+      "clinic_id": "e4bbe56e",
+      "clinic_name": "그로브원피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02",
+        "address": "서울특별시 강남구 도산대로 427, 파모소빌딩 4~5층 (청담동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://www.groveoneskin.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.groveoneskin.com/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "verified_official_site_link",
+        "account_url": "https://www.instagram.com/groveoneskin",
+        "handle": "groveoneskin",
+        "evidence_url": "https://www.groveoneskin.com/"
+      },
+      "services": {
+        "status": "official_site_listed",
+        "categories": [
+          "피부주치의 프로그램",
+          "프라임셀",
+          "디자인 스킨부스터"
+        ],
+        "evidence_url": "https://www.groveoneskin.com/"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          "휴진"
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "일요일 휴진",
+        "evidence_url": "https://www.groveoneskin.com/"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "Official site: 5F 02-6227-0426; original DB: 4~5F phone 02 (inconsistent).",
+        "Instagram linked from official site; profile not separately loaded."
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3068,
+      "clinic_id": "ab5566fe",
+      "clinic_name": "계피부과의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "영등포동5가",
+        "phone": "02-2634-0109",
+        "address": "서울특별시 영등포구 영중로 68, (영등포동5가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNTgxOTYxIzIxIyQxIyQxIyQ5MiQzNjE4MzIjNjEjJDEjJDAjJDgz",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA hospital identity verified; official clinic homepage unavailable"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ],
+  "stats": {
+    "nonpartner_processed": 4,
+    "website_verified": 3,
+    "hours_verified": 3,
+    "services_verified": 3,
+    "instagram_verified": 1,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_publication": true,
+    "photos_rights_unverified": true,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Official clinic-owned pages directly inspected; HIRA used for clinic identity only when official site unavailable."
+}

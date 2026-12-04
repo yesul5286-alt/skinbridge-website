@@ -1,0 +1,4828 @@
+[
+ {
+  "clinic_id": "24263e59",
+  "clinic_name": "키올의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.kyol.world/booknow",
+  "pages": [
+   {
+    "url": "https://www.kyol.world/booknow",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.kyol.world/booknow",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "24263e59",
+  "clinic_name": "키올의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://kyol.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "966cffd4",
+  "clinic_name": "타이니스트의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://tiniestclinic.com/",
+  "pages": [
+   {
+    "url": "https://tiniestclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://tiniestclinic.com/sub/sub_01.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://tiniestclinic.com/sub/sub_03.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://tiniestclinic.com/sub/sub_04.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://tiniestclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://tiniestclinic.com/"
+ },
+ {
+  "clinic_id": "58746686",
+  "clinic_name": "미드나잇의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://midnightclinic.co.kr/bbs/board.php?bo_table=0101",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "e9dfa5ef",
+  "clinic_name": "테이아의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://theiaclinic.co.kr/en/about",
+  "pages": [
+   {
+    "url": "https://theiaclinic.co.kr/en/about",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://theiaclinic.co.kr/files/non-insurance-price-list.pdf",
+    "name": false,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://theiaclinic.co.kr/en/about",
+  "result": "verified",
+  "evidence_url": "https://theiaclinic.co.kr/en/about"
+ },
+ {
+  "clinic_id": "6f1e49a6",
+  "clinic_name": "미라젠의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://miragen.clinic/",
+  "pages": [
+   {
+    "url": "https://miragen.clinic/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://miragen.clinic/about/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://miragen.clinic/",
+  "result": "verified",
+  "evidence_url": "https://miragen.clinic/"
+ },
+ {
+  "clinic_id": "40c93d43",
+  "clinic_name": "톡스미의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://toxme.co.kr",
+  "pages": [
+   {
+    "url": "http://toxme.co.kr/sub-2/link_url.asp?ma_url=sub_1",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "http://toxme.co.kr/sub-2/link_url.asp?ma_url=sub_1",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "d9844a8f",
+  "clinic_name": "미랩의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://melabclinic.com/",
+  "pages": [
+   {
+    "url": "http://melabclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://melabclinic.com/htm/intro_greeting.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://melabclinic.com/htm/intro_youngface.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://melabclinic.com/htm/intro_accurate.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://melabclinic.com/htm/intro_satisfactory.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://melabclinic.com/",
+  "result": "verified",
+  "evidence_url": "http://melabclinic.com/"
+ },
+ {
+  "clinic_id": "4920e6b7",
+  "clinic_name": "톤즈의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.tonesclinic.com/gangnam/directions",
+  "pages": [
+   {
+    "url": "https://gangnam.tonesclinic.com/directions",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://gangnam.tonesclinic.com/location",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://gangnam.tonesclinic.com/directions",
+  "result": "verified",
+  "evidence_url": "https://gangnam.tonesclinic.com/directions"
+ },
+ {
+  "clinic_id": "4920e6b7",
+  "clinic_name": "톤즈의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.tonesclinic.co.kr/gangnam/location",
+  "pages": [
+   {
+    "url": "https://gangnam.tonesclinic.com/location",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://gangnam.tonesclinic.com/directions",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://gangnam.tonesclinic.com/location",
+  "result": "verified",
+  "evidence_url": "https://gangnam.tonesclinic.com/location"
+ },
+ {
+  "clinic_id": "6933761b",
+  "clinic_name": "트루맨남성의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://trueman75.co.kr/Manclinic/Branch/Gangnam",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "6933761b",
+  "clinic_name": "트루맨남성의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://trueman75.co.kr/",
+  "pages": [
+   {
+    "url": "https://trueman75.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://trueman75.co.kr/About/Honesty",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://trueman75.co.kr/About/Decision",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://trueman75.co.kr/About/Certificate",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://trueman75.co.kr/About/Contribution",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://trueman75.co.kr/Manclinic/Impotence/Intro",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://trueman75.co.kr/About/Customer",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://trueman75.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://trueman75.co.kr/"
+ },
+ {
+  "clinic_id": "40c36ddc",
+  "clinic_name": "미샹떼의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.misangte.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "TimeoutError: timed out"
+ },
+ {
+  "clinic_id": "af5543cf",
+  "clinic_name": "트윙클의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.twinkleclinic.com/",
+  "pages": [
+   {
+    "url": "https://www.twinkleclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.twinkleclinic.com/about_twinkle",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.twinkleclinic.com/about_twinkle",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.twinkleclinic.com/about_doctor",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.twinkleclinic.com/about_interview",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.twinkleclinic.com/about_map",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.twinkleclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://www.twinkleclinic.com/"
+ },
+ {
+  "clinic_id": "cfea0e3a",
+  "clinic_name": "팅의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.tingclinic.com",
+  "pages": [
+   {
+    "url": "https://www.tingclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.tingclinic.com/company/introduction",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://www.tingclinic.com/company/about",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://www.tingclinic.com/support/useinfo",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.tingclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://www.tingclinic.com/"
+ },
+ {
+  "clinic_id": "b8d7bf9e",
+  "clinic_name": "미인도의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.miindoclinic.com/page/page3",
+  "pages": [
+   {
+    "url": "http://www.miindoclinic.com/page/page3",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.miindoclinic.com/myboard/st_intro2",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.miindoclinic.com/shop_info/privacy.htm",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.miindoclinic.com/shop_info/agree.htm",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.miindoclinic.com/page/page3",
+  "result": "verified",
+  "evidence_url": "http://www.miindoclinic.com/page/page3"
+ },
+ {
+  "clinic_id": "b8d7bf9e",
+  "clinic_name": "미인도의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.miindoclinic.com/",
+  "pages": [
+   {
+    "url": "http://www.miindoclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.miindoclinic.com/myboard/st_intro2",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.miindoclinic.com/page/page3",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.miindoclinic.com/shop_info/privacy.htm",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.miindoclinic.com/shop_info/agree.htm",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.miindoclinic.com/",
+  "result": "verified",
+  "evidence_url": "http://www.miindoclinic.com/"
+ },
+ {
+  "clinic_id": "5a6889bb",
+  "clinic_name": "페이지랩의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://pagelab.co.kr/",
+  "pages": [
+   {
+    "url": "https://pagelab.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://pagelab.co.kr/about-us/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://pagelab.co.kr/contact-us/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://pagelab.co.kr/news/ultherapy-prime-introduction/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://pagelab.co.kr/news/sofwave-introduction/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://pagelab.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://pagelab.co.kr/"
+ },
+ {
+  "clinic_id": "5d7b6d5f",
+  "clinic_name": "포엔의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://en.poenclinic.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "clinic_id": "5d7b6d5f",
+  "clinic_name": "포엔의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://poenclinic.kr/poen-clinic/introduction-to-medical-staff/",
+  "pages": [
+   {
+    "url": "https://poenclinic.kr/poen-clinic/introduction-to-medical-staff/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://poenclinic.kr/poen-clinic/about/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://poenclinic.kr/poen-clinic/equipment-introduction/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://poenclinic.kr/join/?redirect_to=%2Fpoen-clinic%2Fintroduction-to-medical-staff%2F",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://poenclinic.kr/poen-clinic/clinic-hours-directions/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://poenclinic.kr/poen-clinic/facility-information/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://poenclinic.kr/procedure-information/botox-contouring-injection/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://poenclinic.kr/poen-clinic/introduction-to-medical-staff/",
+  "result": "verified",
+  "evidence_url": "https://poenclinic.kr/poen-clinic/introduction-to-medical-staff/"
+ },
+ {
+  "clinic_id": "d5a5a012",
+  "clinic_name": "민앤민의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://minhospital.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "43afe650",
+  "clinic_name": "프리아의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.pria.clinic/ko/introduction",
+  "pages": [
+   {
+    "url": "https://www.pria.clinic/ko/introduction",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.pria.clinic/ko/introduction",
+  "result": "verified",
+  "evidence_url": "https://www.pria.clinic/ko/introduction"
+ },
+ {
+  "clinic_id": "43afe650",
+  "clinic_name": "프리아의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.pria.clinic/en",
+  "pages": [
+   {
+    "url": "https://www.pria.clinic/en",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.pria.clinic/en/introduction",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.pria.clinic/en/introduction/treatments",
+    "name": false,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.pria.clinic/en",
+  "result": "contact_only"
+ },
+ {
+  "clinic_id": "0775d487",
+  "clinic_name": "밀리의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://dosan.miliclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://dosan.miliclinic.co.kr/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://dosan.miliclinic.co.kr/mili/%ec%98%a4%ec%8b%9c%eb%8a%94-%ea%b8%b8/",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://dosan.miliclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://dosan.miliclinic.co.kr/"
+ },
+ {
+  "clinic_id": "914d2ced",
+  "clinic_name": "플래뉴의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://planewclinic.com/content/info_04?co_id=info_04&rewrite=1",
+  "pages": [
+   {
+    "url": "https://planewclinic.com/content/info_04?co_id=info_04&rewrite=1",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://planewclinic.com/bbs/content.php?co_id=info_01",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://planewclinic.com/bbs/content.php?co_id=info_02",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://planewclinic.com/bbs/content.php?co_id=info_03",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://planewclinic.com/bbs/content.php?co_id=info_04",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://planewclinic.com/plugin/social/popup.php?provider=naver&amp;url=%2Fcontent%2Finfo_04%3Fco_id%3Dinfo_04%26rewrite%3D1",
+    "name": false,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://planewclinic.com/plugin/social/popup.php?provider=kakao&amp;url=%2Fcontent%2Finfo_04%3Fco_id%3Dinfo_04%26rewrite%3D1",
+    "name": false,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://planewclinic.com/content/info_04?co_id=info_04&rewrite=1",
+  "result": "verified",
+  "evidence_url": "https://planewclinic.com/content/info_04?co_id=info_04&rewrite=1"
+ },
+ {
+  "clinic_id": "e23a42bb",
+  "clinic_name": "플래티넘의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://derma.platinumclinic.co.kr/about",
+  "pages": [
+   {
+    "url": "https://derma.platinumclinic.co.kr/about",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://derma.platinumclinic.co.kr/about",
+  "result": "verified",
+  "evidence_url": "https://derma.platinumclinic.co.kr/about"
+ },
+ {
+  "clinic_id": "e23a42bb",
+  "clinic_name": "플래티넘의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://platinumclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://platinumclinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://platinumclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://platinumclinic.co.kr/"
+ },
+ {
+  "clinic_id": "6c7162f5",
+  "clinic_name": "피네의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://thefineclinic.com/en",
+  "pages": [
+   {
+    "url": "https://thefineclinic.com/en",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://thefineclinic.com/en",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://thefineclinic.com/en/the-fine",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://thefineclinic.com/en",
+  "result": "verified",
+  "evidence_url": "https://thefineclinic.com/en"
+ },
+ {
+  "clinic_id": "6c7162f5",
+  "clinic_name": "피네의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.fine-clinic.kr/",
+  "pages": [
+   {
+    "url": "https://thefineclinic.com/en",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://thefineclinic.com/en",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://thefineclinic.com/en/the-fine",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://thefineclinic.com/en",
+  "result": "verified",
+  "evidence_url": "https://thefineclinic.com/en"
+ },
+ {
+  "clinic_id": "fc33199e",
+  "clinic_name": "바로그의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://barogclinic.com/branch/br12/subindex.php",
+  "pages": [
+   {
+    "url": "https://barogclinic.com/gangnam/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://barogclinic.com/contact/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://barogclinic.com/about/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://barogclinic.com/gangnam/event/en/",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://barogclinic.com/gangnam/",
+  "result": "verified",
+  "evidence_url": "https://barogclinic.com/gangnam/"
+ },
+ {
+  "clinic_id": "fc33199e",
+  "clinic_name": "바로그의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://barogclinic.com/",
+  "pages": [
+   {
+    "url": "https://barogclinic.com/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://barogclinic.com/contact/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://barogclinic.com/about/",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://barogclinic.com/",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "63108682",
+  "clinic_name": "피어봄의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://sc.pieobom.com/",
+  "pages": [
+   {
+    "url": "http://sc.pieobom.com/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "http://sc.pieobom.com/sub/sub04.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "http://sc.pieobom.com/",
+  "result": "verified",
+  "evidence_url": "http://sc.pieobom.com/"
+ },
+ {
+  "clinic_id": "08b5f524",
+  "clinic_name": "바로미의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://varomi.net/page/sub1_3.php?top=1&sub=3",
+  "pages": [
+   {
+    "url": "http://varomi.net/page/sub1_3.php?top=1&sub=3",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://varomi.net/page/sub1_2.php?top=1&sub=2",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "http://varomi.net/page/sub1_3.php?top=1&sub=3",
+  "result": "verified",
+  "evidence_url": "http://varomi.net/page/sub1_3.php?top=1&sub=3"
+ },
+ {
+  "clinic_id": "c1b6c84e",
+  "clinic_name": "핑슬림의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.pingclinic.kr/",
+  "pages": [
+   {
+    "url": "https://www.pingclinic.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.pingclinic.kr/15",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.pingclinic.kr/23",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.pingclinic.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.pingclinic.kr/"
+ },
+ {
+  "clinic_id": "c1b6c84e",
+  "clinic_name": "핑슬림의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://pingslim1.imweb.me/",
+  "pages": [],
+  "final_url": "https://pingslim1.imweb.me/",
+  "result": "platform_page"
+ },
+ {
+  "clinic_id": "7e9bd6e1",
+  "clinic_name": "바비라인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://babiline-clinic.com/",
+  "pages": [
+   {
+    "url": "https://babiline-clinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://babiline-clinic.com/index.php/html/9",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://babiline-clinic.com/index.php/html/12",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://babiline-clinic.com/index.php/login/loginform/30/returnUrl/L2luZGV4LnBocA==",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://babiline-clinic.com/",
+  "result": "verified",
+  "evidence_url": "https://babiline-clinic.com/"
+ },
+ {
+  "clinic_id": "7e9bd6e1",
+  "clinic_name": "바비라인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://babiline-clinic.com/page/introduce.php?type=location",
+  "pages": [
+   {
+    "url": "https://babiline-clinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://babiline-clinic.com/index.php/html/9",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://babiline-clinic.com/index.php/html/12",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://babiline-clinic.com/index.php/login/loginform/30/returnUrl/L2luZGV4LnBocA==",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://babiline-clinic.com/",
+  "result": "verified",
+  "evidence_url": "https://babiline-clinic.com/"
+ },
+ {
+  "clinic_id": "2cfc615e",
+  "clinic_name": "하루하나문민철의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://haruhana-moon.imweb.me/",
+  "pages": [],
+  "final_url": "https://haruhana-moon.imweb.me/",
+  "result": "platform_page"
+ },
+ {
+  "clinic_id": "00e7c473",
+  "clinic_name": "바우스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.clinicbaus.com/",
+  "pages": [
+   {
+    "url": "https://www.clinicbaus.com/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.clinicbaus.com/doctor.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.clinicbaus.com/",
+  "result": "verified",
+  "evidence_url": "https://www.clinicbaus.com/"
+ },
+ {
+  "clinic_id": "3bd6ff26",
+  "clinic_name": "하이맵의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://himapclinic.com/",
+  "pages": [
+   {
+    "url": "https://himapclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://himapclinic.com/about/philosophy",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://himapclinic.com/himap-system/iv-therapy-recovery",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://himapclinic.com/himap-system/detox",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://himapclinic.com/himap-system/personalized-nutrition",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://himapclinic.com/about/about",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://himapclinic.com/about/doctors",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://himapclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://himapclinic.com/"
+ },
+ {
+  "clinic_id": "4382e8da",
+  "clinic_name": "바이슈의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.byshu-clinic.com",
+  "pages": [
+   {
+    "url": "https://www.byshu-clinic.com",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.byshu-clinic.com/byshu",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.byshu-clinic.com",
+  "result": "verified",
+  "evidence_url": "https://www.byshu-clinic.com"
+ },
+ {
+  "clinic_id": "1c333aa1",
+  "clinic_name": "한미인(韓美人)의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.hanmiin.kr/",
+  "pages": [
+   {
+    "url": "https://www.hanmiin.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.hanmiin.kr/?idx=c5dc37616ee031/c5dc37639ee03c",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.hanmiin.kr/?idx=c5dc37616ee031/c5dc37639ee03c",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.hanmiin.kr/?idx=c5dc37616ee031/c5dc37639ee040/c5e436cff51569",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.hanmiin.kr/?idx=c5dc37616ee031/c5dc37639ee040/c5e436cff51569",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.hanmiin.kr/?idx=c5dc37616ee031/c5dc37639ee040/c5e436cff5156b",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.hanmiin.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.hanmiin.kr/"
+ },
+ {
+  "clinic_id": "625ff5c7",
+  "clinic_name": "바이원의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://bywonclinic.com/",
+  "pages": [
+   {
+    "url": "http://bywonclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://bywonclinic.com/34",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "http://bywonclinic.com/62",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "http://bywonclinic.com/59",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://bywonclinic.com/",
+  "result": "verified",
+  "evidence_url": "http://bywonclinic.com/"
+ },
+ {
+  "clinic_id": "4ea5f2a1",
+  "clinic_name": "해피스타의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.dryi.co.kr/",
+  "pages": [
+   {
+    "url": "http://www.dryi.co.kr/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "http://www.dryi.co.kr/sub1/sub1_total.asp",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.dryi.co.kr/",
+  "result": "verified",
+  "evidence_url": "http://www.dryi.co.kr/"
+ },
+ {
+  "clinic_id": "0faddf7e",
+  "clinic_name": "반딧불의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.banditbulclinic.com/",
+  "pages": [
+   {
+    "url": "https://banditbulclinic.com/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://banditbulclinic.com/sub/sub_1/sub_1.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://banditbulclinic.com/sub/sub_1/sub_2.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://banditbulclinic.com/sub/sub_1/sub_4.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://banditbulclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://banditbulclinic.com/"
+ },
+ {
+  "clinic_id": "75cff2ea",
+  "clinic_name": "반의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://vaanclinic.com/",
+  "pages": [
+   {
+    "url": "https://vaanclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://vaanclinic.com/vaanclinic/medical-staff-introduction/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://vaanclinic.com/vaanclinic/location/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://vaanclinic.com/about-vaan/bnf/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://vaanclinic.com/about-vaan/promotion/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://vaanclinic.com/about-vaan/bnf/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://vaanclinic.com/about-vaan/media/",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://vaanclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://vaanclinic.com/"
+ },
+ {
+  "clinic_id": "2f96e303",
+  "clinic_name": "헤어온의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.haironclinic.com/",
+  "pages": [
+   {
+    "url": "https://haironclinic.com/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://haironclinic.com/location/",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://haironclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://haironclinic.com/"
+ },
+ {
+  "clinic_id": "dfbf6917",
+  "clinic_name": "방지성에이스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://acebanghair.com/html/",
+  "pages": [
+   {
+    "url": "https://acebanghair.com/html/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://acebanghair.com/html/sub01/sub01_0106.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://acebanghair.com/html/",
+  "result": "verified",
+  "evidence_url": "https://acebanghair.com/html/"
+ },
+ {
+  "clinic_id": "97a42a6c",
+  "clinic_name": "베르미의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.verme.co.kr/",
+  "pages": [
+   {
+    "url": "https://www.verme.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.verme.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.verme.co.kr/"
+ },
+ {
+  "clinic_id": "027c1d8d",
+  "clinic_name": "베이드의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.baidclinic.com/",
+  "pages": [
+   {
+    "url": "https://baidclinic.com/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://baidclinic.com/18",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://baidclinic.com/20",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://baidclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://baidclinic.com/"
+ },
+ {
+  "clinic_id": "f61f68bf",
+  "clinic_name": "벨로이스의원 압구정점",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.belloiseclinic.com/",
+  "pages": [
+   {
+    "url": "https://www.belloiseclinic.com/",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.belloiseclinic.com/index.php/html/34",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.belloiseclinic.com/index.php/login/loginform/42/returnUrl/L2luZGV4LnBocA==",
+    "name": false,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.belloiseclinic.com/",
+  "result": "contact_only"
+ },
+ {
+  "clinic_id": "5f1ab442",
+  "clinic_name": "벨리시모의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://bellissimo.co.kr/",
+  "pages": [
+   {
+    "url": "http://bellissimo.co.kr/new2022/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://bellissimo.co.kr/new2022/mn01/mn01_06.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://bellissimo.co.kr/new2022/",
+  "result": "verified",
+  "evidence_url": "http://bellissimo.co.kr/new2022/"
+ },
+ {
+  "clinic_id": "6f193e91",
+  "clinic_name": "벨포인트의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://bellepoint.co.kr/",
+  "pages": [
+   {
+    "url": "https://bellepoint.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://bellepoint.co.kr/%ec%a7%84%eb%a3%8c%ec%8b%9c%ea%b0%84/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://bellepoint.co.kr/%ec%9c%84%ec%b9%98/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://bellepoint.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://bellepoint.co.kr/"
+ },
+ {
+  "clinic_id": "4819bad0",
+  "clinic_name": "보셀르의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://bocelle.co.kr/",
+  "pages": [
+   {
+    "url": "https://bocelle.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://bocelle.co.kr/bocelle/map",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://bocelle.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://bocelle.co.kr/"
+ },
+ {
+  "clinic_id": "e9750d30",
+  "clinic_name": "본라인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.boneline.co.kr/",
+  "pages": [
+   {
+    "url": "http://www.boneline.co.kr/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "http://www.boneline.co.kr/archive",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.boneline.co.kr/bone-1_4",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.boneline.co.kr/bone-1_5",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.boneline.co.kr/",
+  "result": "verified",
+  "evidence_url": "http://www.boneline.co.kr/archive"
+ },
+ {
+  "clinic_id": "6b53a061",
+  "clinic_name": "본앤미의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://bonenme.com/",
+  "pages": [
+   {
+    "url": "http://bonenme.com/",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "http://bonenme.com/",
+  "result": "verified",
+  "evidence_url": "http://bonenme.com/"
+ },
+ {
+  "clinic_id": "bf7d2ff9",
+  "clinic_name": "봄마루의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://bmrclinic.co.kr/",
+  "pages": [
+   {
+    "url": "http://bmrclinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://bmrclinic.co.kr/bbs/board.php?bo_table=bomInfo02&wr_id=1",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://bmrclinic.co.kr/bbs/board.php?bo_table=bomInfo05&wr_id=1",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://bmrclinic.co.kr/bbs/board.php?bo_table=bomInfo01&wr_id=2",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://bmrclinic.co.kr/bbs/board.php?bo_table=bomInfo02&wr_id=1",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://bmrclinic.co.kr/bbs/board.php?bo_table=bomInfo03&wr_id=1",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://bmrclinic.co.kr/bbs/board.php?bo_table=bomInfo05&wr_id=1",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "http://bmrclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "http://bmrclinic.co.kr/"
+ },
+ {
+  "clinic_id": "326510a3",
+  "clinic_name": "뷰앤플의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://bnp.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다>"
+ },
+ {
+  "clinic_id": "2203fb22",
+  "clinic_name": "뷰테스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://beautesclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://beautesclinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://beautesclinic.co.kr/22",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://beautesclinic.co.kr/23",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://beautesclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://beautesclinic.co.kr/"
+ },
+ {
+  "clinic_id": "2b6a1853",
+  "clinic_name": "브리에의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://brillerclinic.com/",
+  "pages": [
+   {
+    "url": "https://brillerclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://brillerclinic.com/about_sub01",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://brillerclinic.com/about_sub02",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://brillerclinic.com/about_sub03",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://brillerclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://brillerclinic.com/"
+ },
+ {
+  "clinic_id": "d1590be4",
+  "clinic_name": "브릴린의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://brillynclinic.com/",
+  "pages": [
+   {
+    "url": "http://brillynclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://brillynclinic.com/sub/sub3.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://brillynclinic.com/sub/sub1.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "http://brillynclinic.com/",
+  "result": "verified",
+  "evidence_url": "http://brillynclinic.com/"
+ },
+ {
+  "clinic_id": "5dc09219",
+  "clinic_name": "브이모먼트의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://vmoment.co.kr/",
+  "pages": [
+   {
+    "url": "https://vmoment.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://vmoment.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://vmoment.co.kr/"
+ },
+ {
+  "clinic_id": "13a4d37d",
+  "clinic_name": "블랑드비의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://blancdevie.com/apgujeong/",
+  "pages": [
+   {
+    "url": "https://blancdevie.com/apgujeong/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://blancdevie.com/apgujeong/about/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://blancdevie.com/apgujeong/about/doctor.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://blancdevie.com/apgujeong/about/gallery.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://blancdevie.com/apgujeong/about/location.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://blancdevie.com/apgujeong/community/contactus.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://blancdevie.com/apgujeong/",
+  "result": "verified",
+  "evidence_url": "https://blancdevie.com/apgujeong/"
+ },
+ {
+  "clinic_id": "13a4d37d",
+  "clinic_name": "블랑드비의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://blancdevie.com/",
+  "pages": [
+   {
+    "url": "https://blancdevie.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://blancdevie.com/",
+  "result": "verified",
+  "evidence_url": "https://blancdevie.com/"
+ },
+ {
+  "clinic_id": "2ae4a987",
+  "clinic_name": "블리비의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.velyb.kr/",
+  "pages": [
+   {
+    "url": "https://www.velyb.kr/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.velyb.kr/intro/intro01.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.velyb.kr/intro/intro02.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.velyb.kr/community/community02.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.velyb.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.velyb.kr/"
+ },
+ {
+  "clinic_id": "e2857f68",
+  "clinic_name": "비더뉴의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.bethenew.co.kr/",
+  "pages": [
+   {
+    "url": "https://www.bethenew.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.bethenew.co.kr/htm/intro_hospital.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.bethenew.co.kr/htm/intro_doctor.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.bethenew.co.kr/htm/intro_safety.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.bethenew.co.kr/htm/intro_interior.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.bethenew.co.kr/htm/intro_guide.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.bethenew.co.kr/htm/intro_notice.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.bethenew.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.bethenew.co.kr/"
+ },
+ {
+  "clinic_id": "44e3d34f",
+  "clinic_name": "비브이의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://bvclinic.co.kr/bvclinic/mo/sub/06/sub0605.html",
+  "pages": [
+   {
+    "url": "https://bvclinic.co.kr/bvclinic/mo/sub/06/sub0605.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://bvclinic.co.kr/bvclinic/mo/sub/member/nonpay.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://bvclinic.co.kr/bvclinic/mo/sub/06/sub0605.html",
+  "result": "verified",
+  "evidence_url": "https://bvclinic.co.kr/bvclinic/mo/sub/06/sub0605.html"
+ },
+ {
+  "clinic_id": "44e3d34f",
+  "clinic_name": "비브이의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://bvclinic.co.kr/landing/",
+  "pages": [
+   {
+    "url": "http://bvclinic.co.kr/landing/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://bvclinic.co.kr/landing/pri.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://bvclinic.co.kr/landing/",
+  "result": "verified",
+  "evidence_url": "http://bvclinic.co.kr/landing/"
+ },
+ {
+  "clinic_id": "2cd726b9",
+  "clinic_name": "비에스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.bsclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://www.bsclinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.bsclinic.co.kr/contact",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.bsclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.bsclinic.co.kr/"
+ },
+ {
+  "clinic_id": "5e9b024d",
+  "clinic_name": "비욘드의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://beyondclinic.kr/",
+  "pages": [
+   {
+    "url": "https://beyondclinic.kr/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://beyondclinic.kr/about",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://beyondclinic.kr/",
+  "result": "verified",
+  "evidence_url": "https://beyondclinic.kr/"
+ },
+ {
+  "clinic_id": "f0a3d7cf",
+  "clinic_name": "비테라의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://vitheraclinic.com/",
+  "pages": [
+   {
+    "url": "http://vitheraclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://vitheraclinic.com/21",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://vitheraclinic.com/24",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://vitheraclinic.com/",
+  "result": "verified",
+  "evidence_url": "http://vitheraclinic.com/"
+ },
+ {
+  "clinic_id": "4b648dd7",
+  "clinic_name": "비티에프의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://btfclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://btfclinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://btfclinic.co.kr/bbs/content.php?co_id=center_01",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://btfclinic.co.kr/bbs/content.php?co_id=center_03",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://btfclinic.co.kr/bbs/content.php?co_id=center_04",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://btfclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://btfclinic.co.kr/"
+ },
+ {
+  "clinic_id": "ced2c706",
+  "clinic_name": "뽐나게빼의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://bbae-bbae.com/",
+  "pages": [
+   {
+    "url": "https://bbae-bbae.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://bbae-bbae.com/sub/sub-7/sub-1",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://bbae-bbae.com/sub/sub-7/sub-4",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://bbae-bbae.com/",
+  "result": "verified",
+  "evidence_url": "https://bbae-bbae.com/"
+ },
+ {
+  "clinic_id": "c5de8d5f",
+  "clinic_name": "삐땅기의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.ipitangui.com/",
+  "pages": [
+   {
+    "url": "https://www.ipitangui.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.ipitangui.com/?idx=c660d0f1e0fe34/c660d0f650fe47",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.ipitangui.com/?idx=c660d0f1e0fe34/c660d0f670fe53",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.ipitangui.com/?redirect=1",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.ipitangui.com/",
+  "result": "verified",
+  "evidence_url": "https://www.ipitangui.com/"
+ },
+ {
+  "clinic_id": "d814dcc9",
+  "clinic_name": "사르티네의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.sartine.kr/",
+  "pages": [
+   {
+    "url": "https://www.sartine.kr/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.sartine.kr/introduce",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.sartine.kr/introduce/staff",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.sartine.kr/introduce/schedule",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.sartine.kr/introduce/space",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.sartine.kr/brandings/4474",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.sartine.kr/brandings/4342",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.sartine.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.sartine.kr/"
+ },
+ {
+  "clinic_id": "701d9360",
+  "clinic_name": "사점사의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.4-4clinic.com/sh_page/page44.php",
+  "pages": [
+   {
+    "url": "https://www.4-4clinic.com/ko/about/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.4-4clinic.com/en/about/",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.4-4clinic.com/cn/about/",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.4-4clinic.com/tw/about/",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.4-4clinic.com/ja/about/",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.4-4clinic.com/mn/about/",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.4-4clinic.com/ru/about/",
+    "name": false,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.4-4clinic.com/ko/about/",
+  "result": "verified",
+  "evidence_url": "https://www.4-4clinic.com/ko/about/"
+ },
+ {
+  "clinic_id": "a0c9bb36",
+  "clinic_name": "삼대국민의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.nationalmedical.co.kr/01/",
+  "pages": [
+   {
+    "url": "http://www.nationalmedical.co.kr/01/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "http://www.nationalmedical.co.kr/01/bbs/board.php?bo_table=1_2",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "http://www.nationalmedical.co.kr/01/bbs/board.php?bo_table=1_1",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "http://www.nationalmedical.co.kr/01/",
+  "result": "verified",
+  "evidence_url": "http://www.nationalmedical.co.kr/01/bbs/board.php?bo_table=1_2"
+ },
+ {
+  "clinic_id": "914bb627",
+  "clinic_name": "상상의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://sangsangclinic.com/",
+  "pages": [],
+  "result": "robots"
+ },
+ {
+  "clinic_id": "914bb627",
+  "clinic_name": "상상의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://gn.sangsangclinic.com/",
+  "pages": [],
+  "result": "robots"
+ },
+ {
+  "clinic_id": "4d9daf64",
+  "clinic_name": "서울ND(엔디)의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.seoulnd.kr/index.asp",
+  "pages": [
+   {
+    "url": "http://www.seoulnd.kr/index.asp",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.seoulnd.kr/intro/GalleryView.asp?gubun=1",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.seoulnd.kr/intro/GuideView.asp",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.seoulnd.kr/intro/aboutView.asp",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.seoulnd.kr/medi_info/medi_info_dis_l.asp",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.seoulnd.kr/medi_info/medi_info_ins_l.asp",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.seoulnd.kr/medi_info/medi_info_eat_l.asp",
+    "name": false,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "http://www.seoulnd.kr/index.asp",
+  "result": "contact_only"
+ },
+ {
+  "clinic_id": "f7512397",
+  "clinic_name": "서울리샤인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://reshineclinic.com/",
+  "pages": [
+   {
+    "url": "https://reshineclinic.com/",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://reshineclinic.com/location",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://reshineclinic.com/doctor",
+    "name": false,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://reshineclinic.com/",
+  "result": "contact_only"
+ },
+ {
+  "clinic_id": "a8131acb",
+  "clinic_name": "서울아트라인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://seoulartline.co.kr",
+  "pages": [
+   {
+    "url": "http://seoulartline.co.kr",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://seoulartline.co.kr/roadmap",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://seoulartline.co.kr",
+  "result": "verified",
+  "evidence_url": "http://seoulartline.co.kr"
+ },
+ {
+  "clinic_id": "55e32e28",
+  "clinic_name": "서울연세21세기의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.xn--21-j52i383d9dc665fyrbmgj4c.com/",
+  "pages": [
+   {
+    "url": "https://www.xn--21-j52i383d9dc665fyrbmgj4c.com/",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.xn--21-j52i383d9dc665fyrbmgj4c.com/",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "55e32e28",
+  "clinic_name": "서울연세21세기의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://yonsei21.wcw.co.kr/",
+  "pages": [
+   {
+    "url": "http://yonsei21.wcw.co.kr/shop_goods/jumun_info_form.htm?direct_yn=&jorgi_yn=&",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "http://yonsei21.wcw.co.kr/shop_goods/jumun_info_form.htm?direct_yn=&jorgi_yn=&",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "076768f6",
+  "clinic_name": "서울탑초이스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://topchoiceclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://topchoiceclinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://topchoiceclinic.co.kr/about/about-us.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://topchoiceclinic.co.kr/about/our-doctors.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://topchoiceclinic.co.kr/about/hours-location.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://topchoiceclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://topchoiceclinic.co.kr/"
+ },
+ {
+  "clinic_id": "1fbd41bf",
+  "clinic_name": "서울하이케어의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.seoulhifu.com/",
+  "pages": [
+   {
+    "url": "http://www.seoulhifu.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.seoulhifu.com/page/7_3.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.seoulhifu.com/page/7_5.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.seoulhifu.com/bbs/board.php?bo_table=media&wr_id=30",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.seoulhifu.com/",
+  "result": "verified",
+  "evidence_url": "http://www.seoulhifu.com/"
+ },
+ {
+  "clinic_id": "fd447863",
+  "clinic_name": "선릉디온의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://dion-sl.com/",
+  "pages": [
+   {
+    "url": "https://dion-sl.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://dion-sl.com/location-%ec%98%a4%ec%8b%9c%eb%8a%94-%ea%b8%b8/",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://dion-sl.com/dion-seolleung-%ec%84%a0%eb%a6%89%ec%a0%90%ec%86%8c%ea%b0%9c/",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://dion-sl.com/opening-hours-%ec%a7%84%eb%a3%8c%ec%8b%9c%ea%b0%84/",
+    "name": false,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://dion-sl.com/",
+  "result": "verified",
+  "evidence_url": "https://dion-sl.com/"
+ },
+ {
+  "clinic_id": "a1a7ade9",
+  "clinic_name": "세렌메르의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.serenmer.com/",
+  "pages": [
+   {
+    "url": "http://www.serenmer.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.serenmer.com/aboutdoctor",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.serenmer.com/aboutdoctor",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.serenmer.com/",
+  "result": "verified",
+  "evidence_url": "http://www.serenmer.com/"
+ },
+ {
+  "clinic_id": "95fa5a53",
+  "clinic_name": "세이예스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.sayyes-clinic.com/kor/info/come/",
+  "pages": [
+   {
+    "url": "https://www.sayyes-clinic.com/kor/info/come/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.sayyes-clinic.com/kor/info/about/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.sayyes-clinic.com/kor/info/doctor/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.sayyes-clinic.com/kor/info/inside/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.sayyes-clinic.com/kor/event/menu_event_set.php?p_no=557",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.sayyes-clinic.com/kor/info/come/",
+  "result": "verified",
+  "evidence_url": "https://www.sayyes-clinic.com/kor/info/come/"
+ },
+ {
+  "clinic_id": "695b6e0c",
+  "clinic_name": "세이의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://seiclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://seiclinic.co.kr/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://seiclinic.co.kr/seiclinic/about_sei.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://seiclinic.co.kr/seiclinic/visit.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://seiclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://seiclinic.co.kr/"
+ },
+ {
+  "clinic_id": "958f7694",
+  "clinic_name": "세이지의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://sageclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://sageclinic.co.kr/ai/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://sageclinic.co.kr/?menu=1",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://sageclinic.co.kr/ai/",
+  "result": "verified",
+  "evidence_url": "https://sageclinic.co.kr/ai/"
+ },
+ {
+  "clinic_id": "1c72e424",
+  "clinic_name": "셀나인청담의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://cellnine.co.kr/",
+  "pages": [
+   {
+    "url": "https://cellnine.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://cellnine.co.kr/schedule.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://cellnine.co.kr/board/notice/1/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://cellnine.co.kr/shopinfo/guide.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://cellnine.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://cellnine.co.kr/"
+ },
+ {
+  "clinic_id": "aabc3a48",
+  "clinic_name": "셀더영의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://celltheyoung.com/%ED%99%88/",
+  "pages": [
+   {
+    "url": "https://celltheyoung.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://celltheyoung.com/%ec%85%80%eb%8d%94%ec%98%81-%ec%86%8c%ea%b0%9c/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://celltheyoung.com/",
+  "result": "verified",
+  "evidence_url": "https://celltheyoung.com/"
+ },
+ {
+  "clinic_id": "2ca661ba",
+  "clinic_name": "셀레스티얼의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://celestial25.com/",
+  "pages": [
+   {
+    "url": "https://celestial25.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://celestial25.com/",
+  "result": "verified",
+  "evidence_url": "https://celestial25.com/"
+ },
+ {
+  "clinic_id": "157fa5a6",
+  "clinic_name": "셀루오의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://cellruoh.com/bbs/content.php?co_id=filler_01",
+  "pages": [
+   {
+    "url": "https://cellruoh.com/bbs/content.php?co_id=filler_01",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://cellruoh.com/bbs/content.php?co_id=info_01",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://cellruoh.com/bbs/content.php?co_id=info_02",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://cellruoh.com/bbs/content.php?co_id=info_03",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://cellruoh.com/bbs/content.php?co_id=info_04",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://cellruoh.com/bbs/content.php?co_id=info_05",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://cellruoh.com/bbs/content.php?co_id=filler_01",
+  "result": "verified",
+  "evidence_url": "https://cellruoh.com/bbs/content.php?co_id=filler_01"
+ },
+ {
+  "clinic_id": "848960ba",
+  "clinic_name": "셀리데이의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://crfclinic.com/",
+  "pages": [
+   {
+    "url": "https://crfclinic.com/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://crfclinic.com/%eb%b8%8c%eb%9e%9c%eb%93%9c-%ed%95%b5%ec%8b%ac%ea%b0%80%ec%b9%98/",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://crfclinic.com/",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "5957d9fb",
+  "clinic_name": "셀앤의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.cellnclinic.com/info/page02.html",
+  "pages": [
+   {
+    "url": "http://www.cellnclinic.com/info/page02.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.cellnclinic.com/info/page01.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.cellnclinic.com/info/page03.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.cellnclinic.com/info/page04.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.cellnclinic.com/info/page02.html",
+  "result": "verified",
+  "evidence_url": "http://www.cellnclinic.com/info/page02.html"
+ },
+ {
+  "clinic_id": "100481b2",
+  "clinic_name": "셀피아의료생활협동조합셀피아의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.cellpia.net/",
+  "pages": [
+   {
+    "url": "https://www.cellpia.net/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.cellpia.net/intro/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.cellpia.net/intro/staff/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.cellpia.net/intro/stem.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.cellpia.net/intro/laboratory.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.cellpia.net/intro/location.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.cellpia.net/",
+  "result": "verified",
+  "evidence_url": "https://www.cellpia.net/"
+ },
+ {
+  "clinic_id": "af588f65",
+  "clinic_name": "소엘의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://soelle.kr/",
+  "pages": [
+   {
+    "url": "https://soelle.kr/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://soelle.kr/about/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://soelle.kr/visit/",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://soelle.kr/",
+  "result": "verified",
+  "evidence_url": "https://soelle.kr/"
+ },
+ {
+  "clinic_id": "f9890fff",
+  "clinic_name": "소운의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://ksy-clinic.co.kr/program/lifting.php",
+  "pages": [
+   {
+    "url": "https://sounclinic.kr/program/lifting.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://sounclinic.kr/about/about.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://sounclinic.kr/about/promotion.php?&etype=all",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://sounclinic.kr/program/lifting.php",
+  "result": "verified",
+  "evidence_url": "https://sounclinic.kr/program/lifting.php"
+ },
+ {
+  "clinic_id": "10509511",
+  "clinic_name": "소유의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://soyouclinic.com/doc/about.php/soyou",
+  "pages": [
+   {
+    "url": "http://soyouclinic.com/doc/about.php/soyou",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "http://soyouclinic.com/doc/about.php/soyou",
+  "result": "verified",
+  "evidence_url": "http://soyouclinic.com/doc/about.php/soyou"
+ },
+ {
+  "clinic_id": "dfa970b4",
+  "clinic_name": "솔린의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://thesolinclinic.com/",
+  "pages": [
+   {
+    "url": "https://thesolinclinic.com/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://thesolinclinic.com/members/mypage/info",
+    "name": false,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://thesolinclinic.com/",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "bf5bc7f5",
+  "clinic_name": "스노우의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.snowprs.com/13_member/mem2.html",
+  "pages": [
+   {
+    "url": "https://www.snowprs.com/13_member/mem2.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.snowprs.com/01_snow/snow_01.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.snowprs.com/01_snow/snow_03.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.snowprs.com/01_snow/snow_05.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.snowprs.com/13_member/mem2.html",
+  "result": "verified",
+  "evidence_url": "https://www.snowprs.com/13_member/mem2.html"
+ },
+ {
+  "clinic_id": "bf5bc7f5",
+  "clinic_name": "스노우의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.snowpsc.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "9efca584",
+  "clinic_name": "스카이라인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://skylineclinic.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "9efca584",
+  "clinic_name": "스카이라인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://face.skylineclinic.co.kr/",
+  "pages": [
+   {
+    "url": "http://face.skylineclinic.co.kr/",
+    "name": false,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "http://face.skylineclinic.co.kr/",
+  "result": "no_evidence"
+ },
+ {
+  "clinic_id": "638dd721",
+  "clinic_name": "스카이쁘아뜨의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://pureart.co.kr/",
+  "pages": [
+   {
+    "url": "http://pureart.co.kr/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "http://pureart.co.kr/inc/sub1.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "http://pureart.co.kr/inc/sub2.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "http://pureart.co.kr/",
+  "result": "verified",
+  "evidence_url": "http://pureart.co.kr/"
+ },
+ {
+  "clinic_id": "7786201a",
+  "clinic_name": "스케줄의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://scheduleclinic.kr/sub1.php?page=3",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "67911c22",
+  "clinic_name": "스페이드의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.spadeclinic.com/",
+  "pages": [
+   {
+    "url": "https://www.spadeclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.spadeclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://www.spadeclinic.com/"
+ },
+ {
+  "clinic_id": "f84c539d",
+  "clinic_name": "슬림에디션의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.slimedition.com/",
+  "pages": [
+   {
+    "url": "https://www.slimedition.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.slimedition.com/?idx=c67edd536dce1e/c67edd551dce29",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.slimedition.com/?idx=c67edd536dce1e/c67edd551dce2d",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.slimedition.com/",
+  "result": "verified",
+  "evidence_url": "https://www.slimedition.com/"
+ },
+ {
+  "clinic_id": "db1e7975",
+  "clinic_name": "시네마의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.cinemaclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://www.cinemaclinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.cinemaclinic.co.kr/?idx=cinemaclinic/about",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.cinemaclinic.co.kr/?idx=cinemaclinic/location",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.cinemaclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.cinemaclinic.co.kr/"
+ },
+ {
+  "clinic_id": "7893d529",
+  "clinic_name": "시아의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://gangnam.sia-clinic.com/",
+  "pages": [
+   {
+    "url": "https://gangnam.sia-clinic.com/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://gangnam.sia-clinic.com/about",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://gangnam.sia-clinic.com/location",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://gangnam.sia-clinic.com/",
+  "result": "verified",
+  "evidence_url": "https://gangnam.sia-clinic.com/"
+ },
+ {
+  "clinic_id": "f4cdb358",
+  "clinic_name": "시즈의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://xyzclinic.co.kr/map",
+  "pages": [
+   {
+    "url": "https://xyzclinic.co.kr/map",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://xyzclinic.co.kr/xyzintro",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://xyzclinic.co.kr/xyzintro",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://xyzclinic.co.kr/map",
+  "result": "verified",
+  "evidence_url": "https://xyzclinic.co.kr/map"
+ },
+ {
+  "clinic_id": "2d7df2a3",
+  "clinic_name": "시크릿의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://mysecretclinic.com/?mir_code=19350",
+  "pages": [
+   {
+    "url": "https://mysecretclinic.com/?mir_code=19350",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://mysecretclinic.com/?mir_code=19347",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://mysecretclinic.com/?mir_code=19350",
+  "result": "verified",
+  "evidence_url": "https://mysecretclinic.com/?mir_code=19350"
+ },
+ {
+  "clinic_id": "5198e901",
+  "clinic_name": "신사넘버파이브의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://no5clinic.com/privacy",
+  "pages": [
+   {
+    "url": "http://no5clinic.com/privacy",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://no5clinic.com/main",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://no5clinic.com/index.php?mid=privacy&amp;act=dispMemberLoginForm",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://no5clinic.com/privacy",
+  "result": "verified",
+  "evidence_url": "http://no5clinic.com/privacy"
+ },
+ {
+  "clinic_id": "33b04238",
+  "clinic_name": "신사디온의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://dion-ss.com/",
+  "pages": [
+   {
+    "url": "https://dion-ss.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://dion-ss.com/location/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://dion-ss.com/dion-sinsa/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://dion-ss.com/opening-hours/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://dion-ss.com/",
+  "result": "verified",
+  "evidence_url": "https://dion-ss.com/"
+ },
+ {
+  "clinic_id": "837cd381",
+  "clinic_name": "신사세레아의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.serea.co.kr/",
+  "pages": [
+   {
+    "url": "https://www.serea.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.serea.co.kr/introduce/staff",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.serea.co.kr/introduce",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.serea.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.serea.co.kr/"
+ },
+ {
+  "clinic_id": "530fafef",
+  "clinic_name": "신사옵티마의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://optimaclinic-sinsa.com/kr",
+  "pages": [
+   {
+    "url": "https://optimaclinic-sinsa.com/kr",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://optimaclinic-sinsa.com/kr/about",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://optimaclinic-sinsa.com/kr",
+  "result": "verified",
+  "evidence_url": "https://optimaclinic-sinsa.com/kr"
+ },
+ {
+  "clinic_id": "86b9ef70",
+  "clinic_name": "아니다웰니스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://anidarwellness.kr/",
+  "pages": [
+   {
+    "url": "https://anidarwellness.kr/",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://anidarwellness.kr/",
+  "result": "verified",
+  "evidence_url": "https://anidarwellness.kr/"
+ },
+ {
+  "clinic_id": "eb55f759",
+  "clinic_name": "아르나의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://arnaclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://arnaclinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://arnaclinic.co.kr/about/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://arnaclinic.co.kr/visit/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://arnaclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://arnaclinic.co.kr/"
+ },
+ {
+  "clinic_id": "687e6b84",
+  "clinic_name": "아르네의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://arne-clinic.com/",
+  "pages": [
+   {
+    "url": "https://arne-clinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://arne-clinic.com/location",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://arne-clinic.com/",
+  "result": "verified",
+  "evidence_url": "https://arne-clinic.com/"
+ },
+ {
+  "clinic_id": "c3dd83a2",
+  "clinic_name": "아르케의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.arkeplasticsurgery.com/ko-KR",
+  "pages": [
+   {
+    "url": "https://www.arkeplasticsurgery.com/ko-KR",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.arkeplasticsurgery.com/ko-KR/contact-us",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.arkeplasticsurgery.com/ko-KR/about-us",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.arkeplasticsurgery.com/ko-KR",
+  "result": "verified",
+  "evidence_url": "https://www.arkeplasticsurgery.com/ko-KR"
+ },
+ {
+  "clinic_id": "c2725a1c",
+  "clinic_name": "아름라인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://arumps.com/",
+  "pages": [
+   {
+    "url": "https://arumps.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://arumps.com/htm/intro_hospital.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://arumps.com/htm/intro_system.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://arumps.com/htm/intro_doctor.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://arumps.com/htm/intro_guide.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://arumps.com/htm/intro_interior.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://arumps.com/htm/intro_notice.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://arumps.com/",
+  "result": "verified",
+  "evidence_url": "https://arumps.com/"
+ },
+ {
+  "clinic_id": "3f75f565",
+  "clinic_name": "아이러브강남의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://ilovegangnam.com/",
+  "pages": [
+   {
+    "url": "https://ilovegangnam.com/signature/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://ilovegangnam.com/intro/intro02.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://ilovegangnam.com/m/intro/intro02.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://ilovegangnam.com/signature/",
+  "result": "verified",
+  "evidence_url": "https://ilovegangnam.com/signature/"
+ },
+ {
+  "clinic_id": "341db372",
+  "clinic_name": "아이백의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://iback.kr/",
+  "pages": [
+   {
+    "url": "https://iback.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://iback.kr/",
+  "result": "verified",
+  "evidence_url": "https://iback.kr/"
+ },
+ {
+  "clinic_id": "774dd9e8",
+  "clinic_name": "아이에이치의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://ihclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://ihclinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://ihclinic.co.kr/about",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://ihclinic.co.kr/about/doctors",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://ihclinic.co.kr/about/space",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://ihclinic.co.kr/about/directions",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://ihclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://ihclinic.co.kr/"
+ },
+ {
+  "clinic_id": "1c7d7c77",
+  "clinic_name": "아이엘의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://iel-ps.com/page/s1/s3.php",
+  "pages": [
+   {
+    "url": "http://iel-ps.com/page/s1/s3.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://iel-ps.com/page/s1/s1.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://iel-ps.com/page/s1/s3.php",
+  "result": "verified",
+  "evidence_url": "http://iel-ps.com/page/s1/s3.php"
+ },
+ {
+  "clinic_id": "8298e3bc",
+  "clinic_name": "아임의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://im-clinic.co.kr/en/en-us/",
+  "pages": [
+   {
+    "url": "https://global.im-clinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://global.im-clinic.co.kr/about/doctor.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://global.im-clinic.co.kr/about/info.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://global.im-clinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://global.im-clinic.co.kr/"
+ },
+ {
+  "clinic_id": "eb2c49ef",
+  "clinic_name": "아카이브청담의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://archive.beauty/",
+  "pages": [
+   {
+    "url": "https://archive.beauty/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://archive.beauty/",
+  "result": "verified",
+  "evidence_url": "https://archive.beauty/"
+ },
+ {
+  "clinic_id": "8f5d0b4a",
+  "clinic_name": "아트너의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.artnercd.com/",
+  "pages": [
+   {
+    "url": "https://www.artnercd.com/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.artnercd.com/page/contact.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.artnercd.com/page/directions.php",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.artnercd.com/",
+  "result": "verified",
+  "evidence_url": "https://www.artnercd.com/"
+ },
+ {
+  "clinic_id": "438bddba",
+  "clinic_name": "알파모의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://alphamoclinic.com/",
+  "pages": [
+   {
+    "url": "https://alphamoclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://alphamoclinic.com/about",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://alphamoclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://alphamoclinic.com/"
+ },
+ {
+  "clinic_id": "965e17f0",
+  "clinic_name": "압구정더모의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://dermoclinic.co.kr/",
+  "pages": [
+   {
+    "url": "https://dermoclinic.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://dermoclinic.co.kr/introduce",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://dermoclinic.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://dermoclinic.co.kr/"
+ },
+ {
+  "clinic_id": "965e17f0",
+  "clinic_name": "압구정더모의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.dermoclinic.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "f70f2240",
+  "clinic_name": "압구정리치모아의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://richmore.kr/",
+  "pages": [
+   {
+    "url": "https://richmore.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://richmore.kr/",
+  "result": "verified",
+  "evidence_url": "https://richmore.kr/"
+ },
+ {
+  "clinic_id": "35c8cb82",
+  "clinic_name": "압구정비앤미의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.benme.co.kr/sung/",
+  "pages": [
+   {
+    "url": "https://www.benme.co.kr/sung/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.benme.co.kr/sung/about/info.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.benme.co.kr/sung/about/doctor.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.benme.co.kr/sung/about/floor_info.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.benme.co.kr/sung/about/map.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.benme.co.kr/sung/about/online.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.benme.co.kr/sung/eye/relocation_fat.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.benme.co.kr/sung/",
+  "result": "verified",
+  "evidence_url": "https://www.benme.co.kr/sung/"
+ },
+ {
+  "clinic_id": "6ff26bba",
+  "clinic_name": "압구정세가지소원의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://3wishesps.com/",
+  "pages": [
+   {
+    "url": "https://www.3wishesps.com/",
+    "name": false,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.3wishesps.com/",
+  "result": "no_evidence"
+ },
+ {
+  "clinic_id": "d7f7d30e",
+  "clinic_name": "압구정에테르나의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://eternaclinic.co.kr/en/",
+  "pages": [
+   {
+    "url": "https://eternaclinic.co.kr/en/",
+    "name": false,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://eternaclinic.co.kr/en/",
+  "result": "contact_only"
+ },
+ {
+  "clinic_id": "7f3df973",
+  "clinic_name": "압구정탑라인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://ap-topline.com/",
+  "pages": [
+   {
+    "url": "https://ap-topline.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://ap-topline.com/about",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://ap-topline.com/about/doctors",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://ap-topline.com/about/visit",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://ap-topline.com/",
+  "result": "verified",
+  "evidence_url": "https://ap-topline.com/"
+ },
+ {
+  "clinic_id": "963c0e66",
+  "clinic_name": "앤퍼센트의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.npercentclinic.com/web/index.html",
+  "pages": [
+   {
+    "url": "http://www.npercentclinic.com/web/index.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.npercentclinic.com/web/contents/clinic/sub08_9.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.npercentclinic.com/web/contents/clinic/sub08_1.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.npercentclinic.com/web/contents/clinic/sub08_5.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.npercentclinic.com/web/index.html",
+  "result": "verified",
+  "evidence_url": "http://www.npercentclinic.com/web/index.html"
+ },
+ {
+  "clinic_id": "916b1222",
+  "clinic_name": "얀의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://yaanclinic.com",
+  "pages": [
+   {
+    "url": "https://yaanclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://yaanclinic.com/hospital/index.php?section=1",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://yaanclinic.com/hospital/index.php?section=7",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://yaanclinic.com/hospital",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://yaanclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://yaanclinic.com/"
+ },
+ {
+  "clinic_id": "9ab53179",
+  "clinic_name": "어반힐의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.urbanheal.co.kr/",
+  "pages": [
+   {
+    "url": "http://www.urbanheal.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.urbanheal.co.kr/?idx=c695f05e1f557b/c695f062df5596",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "http://www.urbanheal.co.kr/",
+  "result": "verified",
+  "evidence_url": "http://www.urbanheal.co.kr/"
+ },
+ {
+  "clinic_id": "b55c6b25",
+  "clinic_name": "에르시아의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.hercia-clinic.com/",
+  "pages": [
+   {
+    "url": "http://www.hercia-clinic.com/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "http://www.hercia-clinic.com/?idx=c619e27a4b5d63",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "http://www.hercia-clinic.com/",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "36e6f4f6",
+  "clinic_name": "에반스연세의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.evansyonsei.com/",
+  "pages": [
+   {
+    "url": "https://www.evansyonsei.com/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.evansyonsei.com/about",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.evansyonsei.com/location",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.evansyonsei.com/",
+  "result": "verified",
+  "evidence_url": "https://www.evansyonsei.com/"
+ },
+ {
+  "clinic_id": "4b0e0937",
+  "clinic_name": "에비앙스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://evianceclinic.com/",
+  "pages": [
+   {
+    "url": "https://evianceclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://evianceclinic.com/page/about/intro.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://evianceclinic.com/page/about/doctor.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://evianceclinic.com/page/about/info.html",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://evianceclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://evianceclinic.com/"
+ },
+ {
+  "clinic_id": "3e9f3976",
+  "clinic_name": "에스에이치의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.shclinic.kr/",
+  "pages": [
+   {
+    "url": "http://www.shclinic.kr/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.shclinic.kr/theme/hospital/html/location.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.shclinic.kr/theme/hospital/html/contact.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.shclinic.kr/theme/hospital/html/ceo_message.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "http://www.shclinic.kr/",
+  "result": "verified",
+  "evidence_url": "http://www.shclinic.kr/"
+ },
+ {
+  "clinic_id": "f162633d",
+  "clinic_name": "에이브의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://aiveclinic.com/",
+  "pages": [
+   {
+    "url": "https://aiveclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://aiveclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://aiveclinic.com/"
+ },
+ {
+  "clinic_id": "1ca14e7e",
+  "clinic_name": "에이스타의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.astarps.com/",
+  "pages": [
+   {
+    "url": "https://www.astarps.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.astarps.com/about/notice/?type=view&return_url=%2Fabout%2Fnotice&idx=380",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://www.astarps.com/about/greeting",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.astarps.com/about/greeting",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.astarps.com/about/contact_us",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.astarps.com/about/notice",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.astarps.com/about/notice/?type=view&return_url=%2Fabout%2Fnotice&idx=601",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.astarps.com/",
+  "result": "verified",
+  "evidence_url": "https://www.astarps.com/"
+ },
+ {
+  "clinic_id": "8f812ef2",
+  "clinic_name": "에이치에스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.clinic-hs.com/",
+  "pages": [
+   {
+    "url": "http://www.clinic-hs.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.clinic-hs.com/AboutHS/HSclinic",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.clinic-hs.com/AboutHS/doctor",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.clinic-hs.com/AboutHS/interior",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.clinic-hs.com/AboutHS/info",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.clinic-hs.com/Info/privacy",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.clinic-hs.com/Info/provision",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.clinic-hs.com/",
+  "result": "verified",
+  "evidence_url": "http://www.clinic-hs.com/"
+ },
+ {
+  "clinic_id": "326b7f94",
+  "clinic_name": "에이포의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://aforclinic.com/",
+  "pages": [
+   {
+    "url": "https://aforclinic.com/home",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://aforclinic.com/home",
+  "result": "verified",
+  "evidence_url": "https://aforclinic.com/home"
+ },
+ {
+  "clinic_id": "cc54dc65",
+  "clinic_name": "엔슬림의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://m.naslim.net/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "a90cab7f",
+  "clinic_name": "엔젤미의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://angelmiclinic.com/",
+  "pages": [
+   {
+    "url": "https://angelmiclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://angelmiclinic.com/?mir_code=location",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://angelmiclinic.com/?mir_code=6367",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://angelmiclinic.com/?mir_code=6369",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://angelmiclinic.com/?mir_code=6370",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://angelmiclinic.com/bbs/board.php?bo_table=notice&wr_id=32527",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://angelmiclinic.com/bbs/board.php?bo_table=notice&wr_id=32479",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://angelmiclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://angelmiclinic.com/"
+ },
+ {
+  "clinic_id": "8f495cb1",
+  "clinic_name": "엘레브의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.elevclinic.co.kr/HOME",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "ea330339",
+  "clinic_name": "엠레드의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://amredclinic.com/ko/reservation",
+  "pages": [
+   {
+    "url": "https://amredclinic.com/ko",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://amredclinic.com/ko/amred/about-us",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://amredclinic.com/ko",
+  "result": "verified",
+  "evidence_url": "https://amredclinic.com/ko"
+ },
+ {
+  "clinic_id": "2376a33b",
+  "clinic_name": "엠지의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.bodyline24.com",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "8599982a",
+  "clinic_name": "연세라미슈의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://lamichou.co.kr/",
+  "pages": [
+   {
+    "url": "https://lamichou.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://lamichou.co.kr/about/philosophy",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://lamichou.co.kr/about/director",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://lamichou.co.kr/about/products",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://lamichou.co.kr/about/location",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://lamichou.co.kr/about/tour",
+    "name": false,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://lamichou.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://lamichou.co.kr/"
+ },
+ {
+  "clinic_id": "36215ac2",
+  "clinic_name": "연세라헨느의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://queenclinic.com/",
+  "pages": [
+   {
+    "url": "https://queenclinic.com/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://queenclinic.com/?mir_code=5326",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://queenclinic.com/?mir_code=5327",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://queenclinic.com/bbs/board.php?bo_table=notice&wr_id=32473",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://queenclinic.com/",
+  "result": "verified",
+  "evidence_url": "https://queenclinic.com/"
+ },
+ {
+  "clinic_id": "08ccc3a8",
+  "clinic_name": "연세루다의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.rudaclinic.com/",
+  "pages": [
+   {
+    "url": "http://www.rudaclinic.com/",
+    "name": false,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "http://www.rudaclinic.com/180sub01/sub1_1.php",
+    "name": false,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "http://www.rudaclinic.com/180sub01/sub1_5.php",
+    "name": false,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "http://www.rudaclinic.com/",
+  "result": "no_evidence"
+ },
+ {
+  "clinic_id": "56f6895b",
+  "clinic_name": "연세리움의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://yonseireum.com/",
+  "pages": [
+   {
+    "url": "https://yonseireum.com/",
+    "name": false,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://yonseireum.com/",
+  "result": "no_evidence"
+ },
+ {
+  "clinic_id": "8a226770",
+  "clinic_name": "연세모나의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://monahair.co.kr/",
+  "pages": [
+   {
+    "url": "http://monahair.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://monahair.co.kr/20",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://monahair.co.kr/",
+  "result": "verified",
+  "evidence_url": "http://monahair.co.kr/"
+ },
+ {
+  "clinic_id": "c9cc108d",
+  "clinic_name": "연세모에버의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://moever.co.kr/",
+  "pages": [
+   {
+    "url": "https://moever.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://moever.co.kr/hospital/location.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://moever.co.kr/hospital/ideology.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://moever.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://moever.co.kr/"
+ },
+ {
+  "clinic_id": "8effcda7",
+  "clinic_name": "연세문상영의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.bestprolo.com/",
+  "pages": [
+   {
+    "url": "https://www.bestprolo.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.bestprolo.com/page/page1",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.bestprolo.com/page/page101",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.bestprolo.com/page/page4",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.bestprolo.com/shop_info/privacy.htm",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.bestprolo.com/shop_info/agree.htm",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.bestprolo.com/",
+  "result": "verified",
+  "evidence_url": "https://www.bestprolo.com/"
+ },
+ {
+  "clinic_id": "fa9463af",
+  "clinic_name": "연세베러의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.betterclinic.kr/",
+  "pages": [
+   {
+    "url": "https://www.betterclinic.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.betterclinic.kr/introduce",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.betterclinic.kr/cscenter/contact",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.betterclinic.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.betterclinic.kr/"
+ },
+ {
+  "clinic_id": "acdbf430",
+  "clinic_name": "연세새봄의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.yssaebom.com/sub05-01",
+  "pages": [
+   {
+    "url": "https://www.yssaebom.com/sub05-01",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.yssaebom.com/sub05-03",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.yssaebom.com/sub05-04",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.yssaebom.com/sub05-01",
+  "result": "verified",
+  "evidence_url": "https://www.yssaebom.com/sub05-01"
+ },
+ {
+  "clinic_id": "acdbf430",
+  "clinic_name": "연세새봄의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.yssaebomq.com/",
+  "pages": [
+   {
+    "url": "https://www.yssaebomq.com/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.yssaebomq.com/information1",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.yssaebomq.com/information2",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.yssaebomq.com/information3",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://www.yssaebomq.com",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.yssaebomq.com/",
+  "result": "verified",
+  "evidence_url": "https://www.yssaebomq.com/"
+ },
+ {
+  "clinic_id": "b82f7426",
+  "clinic_name": "연세아르미안의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.ysarmian.com/",
+  "pages": [
+   {
+    "url": "http://www.ysarmian.com/",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.ysarmian.com/bbs/board.php?bo_table=sub&sca=1",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.ysarmian.com/bbs/board.php?bo_table=sub&sca=3",
+    "name": true,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "http://www.ysarmian.com/bbs/board.php?bo_table=sub&sca=4",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "http://www.ysarmian.com/",
+  "result": "verified",
+  "evidence_url": "http://www.ysarmian.com/"
+ },
+ {
+  "clinic_id": "6522bb5e",
+  "clinic_name": "연세에스엘의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.laserpia.co.kr/",
+  "pages": [
+   {
+    "url": "http://www.laserpia.co.kr/new2024/",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.laserpia.co.kr/new2024/mn08/mn08_03.php",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.laserpia.co.kr/new2024/mn08/mn08_05.php",
+    "name": false,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.laserpia.co.kr/new2024/",
+  "result": "contact_only"
+ },
+ {
+  "clinic_id": "ab8da6dc",
+  "clinic_name": "연세에스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.yssh.kr/",
+  "pages": [
+   {
+    "url": "https://www.yssh.kr/",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.yssh.kr/ABOUT",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "https://www.yssh.kr/Location",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "https://www.yssh.kr/",
+  "result": "verified",
+  "evidence_url": "https://www.yssh.kr/"
+ },
+ {
+  "clinic_id": "008b1e2a",
+  "clinic_name": "연세이미지라인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.ysimageline.com/",
+  "pages": [],
+  "result": "robots"
+ },
+ {
+  "clinic_id": "b3278f33",
+  "clinic_name": "예뻐진의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.yepclinic.com/",
+  "pages": [
+   {
+    "url": "https://www.yepclinic.com/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "https://www.yepclinic.com/renew2/page.php?hid=hospital02",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.yepclinic.com/",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "e7b2da92",
+  "clinic_name": "예쁜얼굴의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://beauty-story.co.kr/new2019/mn01_en/mn01_06.php",
+  "pages": [
+   {
+    "url": "https://beauty-story.co.kr/new2019/mn01_en/mn01_06.php",
+    "name": false,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://beauty-story.co.kr/new2019/mn01_en",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://beauty-story.co.kr/new2019/mn01_en/mn01_04.php",
+    "name": true,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://beauty-story.co.kr/new2019/mn01_en/mn01_06.php",
+  "result": "verified",
+  "evidence_url": "https://beauty-story.co.kr/new2019/mn01_en/mn01_04.php"
+ },
+ {
+  "clinic_id": "e7b2da92",
+  "clinic_name": "예쁜얼굴의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://beauty-story.co.kr/sub06/sub0601.html",
+  "pages": [
+   {
+    "url": "https://beauty-story.co.kr/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://beauty-story.co.kr/new2019/mn01/mn01_04.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://beauty-story.co.kr/new2019/mn01/mn01_06.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://beauty-story.co.kr/new2019/mn01",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://beauty-story.co.kr/",
+  "result": "verified",
+  "evidence_url": "https://beauty-story.co.kr/"
+ },
+ {
+  "clinic_id": "fb81618c",
+  "clinic_name": "예쁨주의쁨의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://sinnonhyeon.ppeum.com/about",
+  "pages": [
+   {
+    "url": "https://sinnonhyeon.ppeum.com/about",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://sinnonhyeon.ppeum.com/about?type=3",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://sinnonhyeon.ppeum.com/about?type=1",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "https://sinnonhyeon.ppeum.com/about?type=2",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "https://sinnonhyeon.ppeum.com/about",
+  "result": "verified",
+  "evidence_url": "https://sinnonhyeon.ppeum.com/about"
+ }
+]

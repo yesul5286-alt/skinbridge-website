@@ -1,0 +1,33 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {fileURLToPath} from "node:url";
+import {loadContinuation} from "./research-continuation.mjs";
+import {selectSources,makeRecord,buildBatch} from "./research-source-worker.mjs";
+const root=fileURLToPath(new URL("../..",import.meta.url));
+const snapshot=loadContinuation(root);
+const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url),"utf8"));
+const cohort=read("./research-cohort-1000-20261202.json"),hira=read("./hira-seoul-hospurl-20261113.json");
+test("audit complete census, cohort, registry and source candidates, never count no-match",()=>{
+ const p=selectSources(snapshot,cohort,hira);
+ const done=new Set(snapshot.batches.flatMap(b=>b.records.map(r=>r.clinic_id)));
+ assert.equal(p.remaining,snapshot.ledger.progress.nonpartner_remaining);
+ assert.equal(p.candidates.length+p.withoutSource,p.remaining);
+ assert.equal(new Set(p.candidates.map(x=>x.clinic_id)).size,p.candidates.length);
+ assert.ok(p.candidates.every(x=>!done.has(x.clinic_id)&&x.candidates.length>0));
+ const bad=structuredClone(cohort);bad.targets[0].row_index=-1;
+ assert.throws(()=>selectSources(snapshot,bad,hira),/COHORT_ROW_MISMATCH/);
+});
+test("verified flag needs direct independent identity and failed attempt never has verified URL",()=>{
+ const m=selectSources(snapshot,cohort,hira).candidates[0];if(!m)return;
+ const r={clinic_id:m.clinic_id,candidate_url:m.candidates[0].candidate_url,status:"verified_direct",name_match:true,phone_match:false,street_match:false,evidence_url:m.candidates[0].candidate_url};
+ assert.throws(()=>makeRecord(snapshot.directory,m,r,"2026-12-02T00:00:00Z","2026-11-13"),/INSUFFICIENT_DIRECT_EVIDENCE/);
+ const record=makeRecord(snapshot.directory,m,{...r,status:"not_verified",reason:"robots_disallowed"},"2026-12-02T00:00:00Z","2026-11-13");
+ assert.equal(record.official_homepage.url,null);
+ assert.equal(record.representative_photo.rights_status,"unverified");
+ const b=buildBatch(snapshot,[record],"2026-12-02");
+ assert.equal(b.ledger.progress.nonpartner_processed,snapshot.ledger.progress.nonpartner_processed+1);
+ assert.equal(b.ledger.progress.official_homepage_verified,snapshot.ledger.progress.official_homepage_verified);
+ assert.equal(b.ledger.progress.next_row_index,snapshot.ledger.progress.next_row_index);
+ assert.throws(()=>buildBatch(snapshot,[record,record],"2026-12-02"),/DUPLICATE_BATCH_ID/);
+});

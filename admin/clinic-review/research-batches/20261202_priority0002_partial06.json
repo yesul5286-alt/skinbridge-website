@@ -1,0 +1,398 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0002_partial06",
+  "selection_mode": "weighted_priority_full_census",
+  "selection_rules": {
+    "dermatology": 18,
+    "aesthetic_candidate": 8,
+    "plastic_surgery": 4
+  },
+  "collected_at": "2026-12-02",
+  "status": "research_saved_needs_review",
+  "records": [
+    {
+      "row_index": 3348,
+      "clinic_id": "ae2a9aea",
+      "clinic_name": "나이스피부과의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "신당동",
+        "phone": "02-2232-2502",
+        "address": "서울특별시 중구 다산로 96, 4층 (신당동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.eniceskin.co.kr/",
+        "evidence_url": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTg4MSM1MSMkMiMkNCMkMDAkMzgxMzUxIzIxIyQxIyQ5IyQ5MiQzNjEwMDIjNDEjJDEjJDgjJDgz",
+        "review_required": true,
+        "branch_site_direct_access": null
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified_from_clinic_official_website",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": "HIRA/source DB may carry times, but clinic official hours not independently confirmed",
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA lists clinic domain but direct official site access failed; do not verify services or hours"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3473,
+      "clinic_id": "d344b8c0",
+      "clinic_name": "김한중피부과의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "신내동",
+        "phone": "02-3421-7563",
+        "address": "서울특별시 중랑구 신내로 82, 301호 (신내동, 금강프라자)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?pageType=npay&ykiho=JDQ4MTg4MSM1MSMkMiMkMCMkMDAkNDgxNzAyIzMxIyQxIyQ3IyQwMyQzNjE0ODEjODEjJDEjJDIjJDgz",
+        "review_required": true,
+        "branch_site_direct_access": null
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified_from_clinic_official_website",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": "HIRA/source DB may carry times, but clinic official hours not independently confirmed",
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA official institution listing matches DB identity, but no independently verified clinic homepage; no assumed IG or treatment"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1777,
+      "clinic_id": "55fa2fc5",
+      "clinic_name": "권피부과의원",
+      "db_reference": {
+        "district_zh": "九老區",
+        "dong": "구로동",
+        "phone": "02-856-0079",
+        "address": "서울특별시 구로구 구로중앙로 68, 313,314호 (구로동, 신안타워)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?pageType=EvlDtl&ykiho=JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNDgxMTkxIzIxIyQxIyQ1IyQ5OSQyNjEwMDIjODEjJDEjJDYjJDgz",
+        "review_required": true,
+        "branch_site_direct_access": null
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified_from_clinic_official_website",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": "HIRA/source DB may carry times, but clinic official hours not independently confirmed",
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA official institution listing matches DB identity, but no independently verified clinic homepage; no assumed IG or treatment"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1634,
+      "clinic_id": "c8a68974",
+      "clinic_name": "관악우태하피부과의원",
+      "db_reference": {
+        "district_zh": "冠岳區",
+        "dong": "봉천동",
+        "phone": "02-875-1675",
+        "address": "서울특별시 관악구 관악로 168, 405,406호 (봉천동, 디오슈페리움2단지)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?ykiho=JDQ4MTg4MSM1MSMkMiMkNCMkMDAkNDgxMzUxIzIxIyQxIyQxIyQ5MiQyNjEwMDIjODEjJDEjJDIjJDgz",
+        "review_required": true,
+        "branch_site_direct_access": null
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified_from_clinic_official_website",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": "HIRA/source DB may carry times, but clinic official hours not independently confirmed",
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA official institution listing matches DB identity, but no independently verified clinic homepage; no assumed IG or treatment"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2802,
+      "clinic_id": "919dfb55",
+      "clinic_name": "갤러리아피부과의원",
+      "db_reference": {
+        "district_zh": "城北區",
+        "dong": "길음동",
+        "phone": "02-941-2313",
+        "address": "서울특별시 성북구 길음로 11, 근린생활시설동 2층 206,207,212호 (길음동, 길음역롯데캐슬트윈골드아파트)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified_network_website",
+        "url": "https://www.galleriaskin-network.com/",
+        "candidate_url": "https://galleriaskinsb.com",
+        "evidence_url": "https://www.galleriaskin-network.com/",
+        "review_required": false,
+        "branch_site_direct_access": "failed_502"
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "network_level_only_branch_unverified",
+        "categories": [
+          "여드름/흉터/모공 (network-level)"
+        ],
+        "evidence_url": "https://www.galleriaskin-network.com/"
+      },
+      "hours": {
+        "status": "not_verified_from_clinic_official_website",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": "HIRA/source DB may carry times, but clinic official hours not independently confirmed",
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "Network official site explicitly lists Seongbuk branch; individual branch site returned 502; branch-specific hours and equipment not verified"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2740,
+      "clinic_id": "ab347149",
+      "clinic_name": "김동준피부과의원",
+      "db_reference": {
+        "district_zh": "城東區",
+        "dong": "행당동",
+        "phone": "02-2281-6589",
+        "address": "서울특별시 성동구 행당로 87, 405호 (행당동, 대림리빙프라자)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/ra/hosp/hospInfoAjax.do?pageType=EvlDtl&ykiho=JDQ4MTg4MSM1MSMkMiMkMCMkMDAkNTgxMzUxIzQxIyQxIyQ3IyQ2MiQ0NjE0ODEjNTEjJDEjJDYjJDgz",
+        "review_required": true,
+        "branch_site_direct_access": null
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified_from_clinic_official_website",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": "HIRA/source DB may carry times, but clinic official hours not independently confirmed",
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA official institution listing matches DB identity, but no independently verified clinic homepage; no assumed IG or treatment"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ],
+  "stats": {
+    "nonpartner_processed": 6,
+    "website_verified": 1,
+    "website_candidates": 1,
+    "hours_verified": 0,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_publication": true,
+    "photos_rights_unverified": true,
+    "unverified_values_not_published": true
+  },
+  "audit_note": "Partial batch due to evidence-verification constraints. HIRA used to corroborate identity, not to claim clinic-owned confirmation. Next selection must exclude these 6 clinic IDs."
+}

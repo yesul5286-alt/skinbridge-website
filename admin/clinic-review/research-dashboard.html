@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>skinb. | 비제휴 병원 조사 진행률</title>
+<style>
+:root{--ink:#222222;--cream:#fafaf8;--cherry:#c7193c;--blue:#d9edf8;--line:#e2e2de;--muted:#6e7071}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:14px/1.6 -apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif}
+header{background:#222;color:#fff;padding:24px max(24px,calc((100vw - 1180px)/2))}header p{font-size:12px;color:#ccc;margin:5px 0 0}h1{margin:0;font-size:21px;letter-spacing:.025em}
+main{max-width:1228px;padding:24px;margin:0 auto}h2{font-size:18px;margin:0 0 15px}p{overflow-wrap:anywhere}
+#notice{padding:12px 14px;border:1px solid #ded2b2;border-radius:8px;background:#fff9e7;margin-bottom:18px;font-size:12px}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.card{padding:16px;background:#fff;border:1px solid var(--line);border-radius:10px}.card b{display:block;font-size:27px;line-height:1.3;font-variant-numeric:tabular-nums}.card small{font-size:12px;color:var(--muted)}
+.section{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;margin-top:18px}
+.progress{height:12px;background:#edf0ef;border-radius:999px;overflow:hidden}.progress span{display:block;background:var(--cherry);height:100%;transition:width .4s}
+.graph{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}.metric{background:var(--cream);border-radius:8px;padding:12px}.metric strong{display:block;font-size:19px}.metric small{font-size:11px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.summary{font-size:12px;color:var(--muted)}
+select,input{border:1px solid var(--line);border-radius:7px;padding:7px;background:#fff;font:inherit;max-width:100%}
+ul{list-style:none;margin:0;padding:0}li{border-bottom:1px solid var(--line);padding:9px 0;font-size:13px}li:last-child{border:0}
+li strong{display:block}li small{color:var(--muted)}.links a{color:#255677;overflow-wrap:anywhere}
+.banner{color:var(--cherry);font-size:12px;font-weight:600}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+button{background:#222;color:#fff;border:0;border-radius:7px;padding:9px 14px;font:inherit;cursor:pointer}
+#status{color:var(--muted);font-size:12px;margin:10px 0}.ribbon{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:780px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.graph{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}main{padding:14px}.section{padding:14px}}
+</style>
+</head>
+<body>
+<header>
+<h1>skinb. / 비제휴 병원 조사 현황</h1>
+<p>전체 공식 홈페이지 · 진료 항목 · 운영시간 · 인스타그램 · 시설 사진 후보</p>
+</header>
+<main>
+<div id="notice">여기는 조사 진행률 확인 전용 화면이야. <strong>운영 사이트와 환자 예약 데이터는 변경하지 않아.</strong> 미확인 수치는 ‘서비스 없음’이 아니라 ‘아직 확인되지 않음’을 뜻해.</div>
+<div id="status" role="status" aria-live="polite">조사 원장을 읽고 있어…</div>
+<div class="cards" id="topCards" aria-label="조사 현황 지표"></div>
+<section class="section" aria-label="전체 조사 진행률">
+<div class="controls"><h2 style="flex:1;margin:0">전체 조사 진행률</h2><span id="percent" class="banner">—</span></div>
+<div class="progress" role="progressbar" aria-label="병원 기본조사 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressbar"><span id="bar" style="width:0%"></span></div>
+<p class="summary" id="progressDesc">병원 ID 기준으로 중복 없이 계산</p>
+<div class="graph" id="coverage"></div>
+<p class="summary" id="readiness">홈페이지 콘텐츠 준비 단계 확인 중</p>
+</section>
+<div class="grid">
+<section class="section">
+<h2>다음 조사·재확인 대상</h2>
+<div class="controls">
+<label for="queueType">목록</label>
+<select id="queueType"><option value="retry">홈페이지 재검색</option><option value="enrich">누락 정보 보강</option><option value="refresh">기존 정보 갱신</option><option value="manual_review">주소·전화·기타 충돌 검수</option></select>
+</div>
+<p id="queueDesc" class="summary"></p><ul id="queue"></ul>
+</section>
+<section class="section">
+<h2>최근 조사 배치</h2>
+<p class="summary">배치별 확인 건수는 해당 조사 시점의 값이며 홈페이지 게시 여부와 무관해.</p>
+<ul id="batches"></ul>
+<div class="ribbon"><a href="./index.html">정보 검수 화면</a> <a href="./README.md">수집·검수 정책</a></div>
+</section>
+</div>
+</main>
+<script type="module">
+import {buildResearchIndex,prioritizeFollowups} from "./research-ops.mjs";
+import {assessClinic} from "./research-scoring.mjs";
+const $=s=>document.querySelector(s);
+function el(tag,text,cls){const z=document.createElement(tag);if(text!==undefined)z.textContent=String(text);if(cls)z.className=cls;return z;}
+function metric(parent,count,label){const z=el("div",undefined,"metric");z.append(el("strong",count.toLocaleString()),el("small",label));parent.append(z);}
+const loaded=async(path)=>{const r=await fetch(path,{cache:"no-store"});if(!r.ok)throw new Error("파일 조회 실패: "+path+" ("+r.status+")");return r.json();};
+async function boot(){
+ try{
+ const ledger=await loaded("./research-ledger-v1.json");
+ const batches=await Promise.all(ledger.batches.map(b=>loaded("./research-batches/"+b.batch_id+".json")));
+ const index=buildResearchIndex(ledger,batches);
+ const queues=prioritizeFollowups(index,{limit:1000});
+ const s=index.stats;
+ const assessments=batches.flatMap(b=>b.records.map(assessClinic));
+ const ready=assessments.filter(a=>a.website_content_stage==="research_ready").length;
+ const review=assessments.filter(a=>a.needs_manual_review).length;
+ $("#topCards").replaceChildren();
+ for(const [n,v] of [[s.nonpartner_total,"전체 비제휴 표시"],[s.recorded_unique,"조사 완료"],[s.nonpartner_total-s.recorded_unique,"미조사"],[s.official_sites,"공식 홈페이지 확인"]]) {
+ const z=el("div",undefined,"card");z.append(el("b",n.toLocaleString()),el("small",v));$("#topCards").append(z);
+ }
+ $("#percent").textContent=s.progress_pct.toFixed(2)+"%";
+ $("#bar").style.width=s.progress_pct+"%";
+ $("#progressbar").setAttribute("aria-valuenow",String(s.progress_pct));
+ $("#progressDesc").textContent="원장 기준 "+s.processed_reported+"곳 처리 · 배치 "+s.batch_count+"개 · "+
+   (s.consistency_ok?"중복 및 개수 대조 정상":"원장/배치 수치 불일치: 관리자 재검토 필요");
+ $("#coverage").replaceChildren();
+ for(const [n,label] of [[s.official_sites,"공식 홈페이지"],[s.services,"진료 항목"],[s.hours,"운영시간"],[s.instagram_profiles,"공식 인스타그램"],[s.photo_candidates,"사진 후보"]])metric($("#coverage"),n,label);
+ $("#readiness").textContent="공식 출처 기반 콘텐츠 조사 준비 "+ready+"곳 · 추가 수동 검토 "+review+"곳 · 사진 공개/예약 연결은 별도 승인 필요. 점수는 의료서비스 품질 평가가 아님.";
+ function queueRender(){
+   const t=$("#queueType").value,all=queues[t],out=$("#queue");out.replaceChildren();
+   const limit=40;
+   $("#queueDesc").textContent="현재 조사된 병원 중 "+all.length+"곳 · 화면에는 최대 "+limit+"곳 표시. 미조사 병원은 정기 자동조사 대상에 포함.";
+   for(const r of all.slice(0,limit)){
+     const li=el("li");li.append(el("strong",r.clinic_name+" · "+r.clinic_id),el("small",r.reason+" | "+(r.checked_at||"확인일 미상")));out.append(li);
+   }
+   if(!all.length)out.append(el("li","해당 조건의 대상 없음"));
+ }
+ $("#queueType").addEventListener("change",queueRender);queueRender();
+ const recent=[...ledger.batches].reverse();$("#batches").replaceChildren();
+ for(const b of recent.slice(0,20)){
+ const li=el("li");li.append(el("strong",b.batch_id),
+ el("small","조사 "+(b.nonpartner_processed||"—")+"곳 / 공식홈페이지 "+(b.website_verified??"—")+"곳"));
+ const link=el("a","배치 근거 JSON 보기");link.href="./research-batches/"+encodeURIComponent(b.batch_id)+".json";link.target="_blank";link.rel="noopener noreferrer";li.append(link);$("#batches").append(li);
+ }
+ $("#status").textContent="최근 원장 확인: "+(ledger.batches.at(-1)?.at||"없음")+" · 파일 수 "+batches.length+
+   " · 대시보드는 읽기 전용";
+ }catch(e){$("#status").textContent="정보 표시 오류: "+e.message;
+ $("#status").style.color="#a01639";}
+}
+boot();
+</script>
+</body></html>
