@@ -264,11 +264,12 @@ function viewBooking(p){
         <input type="date" data-bkp="${i}.birth" value="${esc(o.birth)}" min="1900-01-01" max="${today}" aria-label="${i ? "同行者 " + i : "本人"} 生日"></div>`).join("")}
       <p class="bk-err" data-err="persons"></p></div>
 
-    ${camp ? `<div class="bk-f" id="f-nhis"><span class="bk-l">${bk.people > 1 ? "報名者（含同行者）" : "你"}目前有加入韓國全民健康保險嗎？ <i>*</i><small>依韓國醫療法規，體驗團只限未加入韓國健保的外國旅客報名</small></span>
+    ${camp || c.benefit ? `<div class="bk-f" id="f-nhis"><span class="bk-l">${bk.people > 1 ? (camp ? "報名者" : "預約者") + "（含同行者）" : "你"}目前有加入韓國全民健康保險嗎？ <i>*</i><small>${camp ? "依韓國醫療法規，體驗團只限未加入韓國健保的外國旅客報名" : "依韓國醫療法規，9折優惠只適用未加入韓國健保的外國旅客"}</small></span>
       <div class="bk-times per" role="radiogroup" aria-label="韓國健保加入與否">
         <button type="button" role="radio" data-bknhis="no" aria-pressed="${bk.nhis === "no"}">沒有（來韓旅客）</button>
         <button type="button" role="radio" data-bknhis="yes" aria-pressed="${bk.nhis === "yes"}">有（在韓居住者）</button></div>
-      ${bk.nhis === "yes" ? `<p class="bk-err">很抱歉，已加入韓國健保的人（在韓居住、留學、工作等）依法規無法報名體驗團。</p>` : ""}
+      ${bk.nhis === "yes" ? (camp ? `<p class="bk-err">很抱歉，已加入韓國健保的人（在韓居住、留學、工作等）依法規無法報名體驗團。</p>`
+        : `<p class="note">已加入韓國健保的人（在韓居住、留學、工作等）依法規無法享有 9折 優惠。仍可送出預約需求，費用以診所一般價格為準。</p>`) : ""}
       <p class="bk-err" data-err="nhis"></p></div>` : ""}
 
     ${camp ? `<label class="bk-f" id="f-ig"><span class="bk-l">Instagram 帳號 ${igReq ? "<i>*</i>" : `<span class="rq-opt">選填</span>`}<small>${igReq ? "網紅限定方案需要填寫，審核會參考帳號" : "有的話可以填，審核時參考"}</small></span>
@@ -284,7 +285,7 @@ function viewBooking(p){
       : `<p><b>這是預約需求，還不是預約確認。</b>Skinbridge 會依你的希望時間向診所確認，結果用 LINE 通知你。收到確認前，預約尚未成立。</p>
       <ol class="rq-flow"><li class="on"><b>01</b>送出需求</li><li><b>02</b>向診所確認</li><li><b>03</b>LINE 通知結果</li></ol>`}
     </div>
-    ${!camp && c.benefit ? `<div class="bk-ben"><span>SKINBRIDGE PRIVILEGE</span><p>本診所享專屬 <b>9折</b> 禮遇</p><small>${esc(c.benefitScope || "實際適用範圍以診所諮詢為準。")}</small></div>` : ""}
+    ${!camp && c.benefit && bk.nhis !== "yes" ? `<div class="bk-ben"><span>SKINBRIDGE PRIVILEGE</span><p>本診所享專屬 <b>9折</b> 禮遇</p><small>${esc(c.benefitScope || "實際適用範圍以診所諮詢為準。")}</small></div>` : ""}
 
     <label class="agree" id="f-agree"><input type="checkbox" data-bkc="agree" ${bk.agree ? "checked" : ""}><span>（必填）我同意 Skinbridge 為${camp ? "審核與安排" : "安排預約"}，使用以上資料與我的 LINE 帳號，並提供給${c.np ? "這間" : camp ? "本次報名的" : "本次預約的"}診所（<a class="link" href="/tw/#privacy" target="_blank" rel="noopener">隱私權政策</a>）。實際療程由醫師諮詢後判斷。</span></label>
     <p class="bk-err" data-err="agree"></p>
@@ -327,6 +328,7 @@ function bkCheck(){
   if (!bk.time) errs.time = "請選擇希望時間，不確定可以選「時間都可以」";
   const bad = bk.persons.findIndex(o => !BK_NAME_RE.test(String(o.name || "").trim()) || !/^\d{4}-\d{2}-\d{2}$/.test(o.birth || "") || o.birth < "1900-01-01" || o.birth > today);
   if (bad >= 0) errs.persons = `請填寫${bad ? "同行者 " + bad + " " : "本人"}的英文姓名（與護照相同）和生日`;
+  if (!bkCamp() && c.benefit && !bk.nhis) errs.nhis = "請選擇是否有加入韓國健保";
   if (!bk.agree) errs.agree = "請勾選同意事項後再送出";
   document.querySelectorAll("[data-err]").forEach(p => p.textContent = errs[p.dataset.err] || "");
   const first = Object.keys(errs)[0];
@@ -347,7 +349,7 @@ function bkBlock(){
     ...bk.persons.map((o, i) => `   ${i ? "동행 " + i : "본인"}: ${String(o.name).trim().toUpperCase()} / 생년월일 ${bkYMD(o.birth)}`),
     `④ 관심 시술·요청: ${bk.note.trim() || "없음(상담 때 결정)"}`,
     ...(c.np ? ["*비제휴(名錄) 병원 — 유치기관 등록·협력 의향 확인 필요, 고객에게 혜택·확정 약속 없음"] : []),
-    ...(c.benefit && !k ? ["*9折 적용 병원"] : [])
+    ...(c.benefit && !k ? [bk.nhis === "yes" ? "*한국 건강보험 가입자(신청자 응답) — 9折 미적용, 일반가로 안내" : `*9折 적용 병원 / 한국 건강보험: 미가입(신청자 응답${bk.people > 1 ? ", 동행 포함" : ""})`] : [])
   ].join("\n");
 }
 /* 2026-12-02 전환 추적(마케팅 세션 sbSrc·sbTrack): 함수가 없거나 ID가 비어 있으면 아무것도 안 함 */
@@ -374,7 +376,7 @@ async function bkSend(b){
   if (!bk.sid) { bk.sid = newSid(); }        // 다시 보내도 같은 키 → 서버에 한 줄만
   bk.pending = false; bkSave();
   const n = bk.people, main = bk.persons[0];
-  const data = { type: camp ? "體驗團報名" : c.benefit ? "9折預約" : "預約", clinic: c.np ? c.ko : c.name, clinicId: c.id,
+  const data = { type: camp ? "體驗團報名" : c.benefit && bk.nhis !== "yes" ? "9折預約" : "預約", clinic: c.np ? c.ko : c.name, clinicId: c.id,
     ...(c.np ? { disp: c.name + (c.zh ? " " + c.zh : "") } : {}),
     item: camp ? `${k.target}｜第一志願 ${bkTierText(k, bk.tiers[0])}｜第二志願 ${bkTierText(k, bk.tiers[1]) || "無"}`
                : (bk.note.trim() || "未填"),          /* '｜共 N 人'은 서버가 people 보고 붙임(2026-12-02 CS 서버) */
