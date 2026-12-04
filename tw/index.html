@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600;700&family=Libre+Caslon+Text&family=Montserrat:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612031200">
+<link rel="stylesheet" href="/tw/sb.css?v=202612041900">
 </head>
 <body>
 <header class="hd">
@@ -379,6 +379,8 @@ function viewBook(){
 function viewMe(){
   const line = "https://line.me/R/ti/p/" + encodeURIComponent(LINE_ID);
   const f = favs.all().map(clinicOf).filter(Boolean);
+  const fd = favs.all().filter(id => !clinicOf(id)).map(id => DIR ? dirRowOf(id) : (loadDir(), null)).filter(Boolean);
+  const dirFav = r => `<a href="#d-${esc(r[0])}"><span class="mf-img mf-dir"><span lang="ko">${esc(r[1])}</span></span><b lang="ko">${esc(r[1])}</b><small>${esc(DIR.gu[r[2]])} · 非合作診所</small></a>`;
   const rc = recent.all().slice(0, 6).map(clinicOf).filter(Boolean);
   const pic = c => (c.photos && c.photos[0]) || (c.interior && c.interior[0]) || "";
   const rows = [
@@ -389,8 +391,8 @@ function viewMe(){
   ];
   return `<div class="view pg">
     ${pgHead("我的", "MY PAGE", "Skinbridge 使用 LINE 登入，預約紀錄與通知都會在 LINE 聊天室中。", "hero-3")}
-    <section><h2 class="pg-sh">收藏的診所 <small>SAVED</small></h2>${f.length
-      ? `<div class="mf">${f.map(c => `<a href="#c-${c.id}"><span class="mf-img">${pic(c) ? `<img src="${esc(pic(c))}" alt="" loading="lazy">` : `<span>${esc(c.name)}</span>`}</span><b>${esc(c.name)}</b><small>${esc((REGION_EN[c.region] || c.region) + " · " + c.area)}</small></a>`).join("")}</div>`
+    <section><h2 class="pg-sh">收藏的診所 <small>SAVED</small></h2>${(f.length || fd.length)
+      ? `<div class="mf">${f.map(c => `<a href="#c-${c.id}"><span class="mf-img">${pic(c) ? `<img src="${esc(pic(c))}" alt="" loading="lazy">` : `<span>${esc(c.name)}</span>`}</span><b>${esc(c.name)}</b><small>${esc((REGION_EN[c.region] || c.region) + " · " + c.area)}</small></a>`).join("")}${fd.map(dirFav).join("")}</div>`
       : `<div class="mf-empty">${pgIc("heart")}<p>在診所頁面按 ♡ 即可收藏，收藏只會保存在這台裝置。<br><a href="#clinics">去找診所</a></p></div>`}
       ${f.length ? `<div class="mf-share"><a class="btn light sm" data-favshare="line" href="#" target="_blank" rel="noopener">用 LINE 分享給朋友</a><a class="btn light sm" data-favshare="copy" href="#">複製清單連結</a></div>` : ""}</section>
     ${rc.length ? `<section><h2 class="pg-sh">最近看過 <small>RECENT</small></h2><div class="mf mf-rc">${rc.map(c => `<a href="#c-${c.id}"><span class="mf-img">${pic(c) ? `<img src="${esc(pic(c))}" alt="" loading="lazy">` : `<span>${esc(c.name)}</span>`}</span><b>${esc(c.name)}</b><small>${esc((REGION_EN[c.region] || c.region) + " · " + c.area)}</small></a>`).join("")}</div></section>` : ""}
@@ -557,7 +559,7 @@ let DIR = null, dirLoading = false;
 function loadDir(){
   if (DIR || dirLoading) return;
   dirLoading = true;
-  fetch("/tw/data/dir.json?v=14").then(r => r.json()).then(j => { DIR = j; dirLoading = false; if (cur === "clinics") reroute(); })
+  fetch("/tw/data/dir.json?v=15").then(r => r.json()).then(j => { DIR = j; dirLoading = false; if (cur === "clinics" || cur === "me" || cur.startsWith("d-")) reroute(); })
     .catch(() => { dirLoading = false; });
 }
 function reroute(){
@@ -660,7 +662,7 @@ function dirRow(r){
   const nv = "https://map.naver.com/p/search/" + encodeURIComponent(name.replace(/\([^)]*\)/g, "").trim() + " " + ((addr.match(/\S+구/) || [""])[0]));   /* (의)·(주) 같은 법인 표시는 빼고 검색 */
   const on = wants.has(id);
   const en = r[11] || name, zh = r[12] || "";
-  return `<li class="dr"><div class="dr-tx"><b>${esc(en)}</b>${zh ? `<span class="dr-zh">${esc(zh)}</span>` : ""}<span class="dr-ko" lang="ko">${esc(name)}</span><span>${esc(DIR.gu[gi])} · ${esc(dongZh)}${r[15] ? ` · ${esc(r[15])}` : ""}</span>
+  return `<li class="dr"><div class="dr-tx"><a class="dr-lnk" href="${partner ? `#c-${esc(partner)}` : `#d-${id}`}"><b>${esc(en)}<span class="dr-chev" aria-hidden="true">›</span></b>${zh ? `<span class="dr-zh">${esc(zh)}</span>` : ""}<span class="dr-ko" lang="ko">${esc(name)}</span><span>${esc(DIR.gu[gi])} · ${esc(dongZh)}${r[15] ? ` · ${esc(r[15])}` : ""}</span></a>
       ${r[13] ? `<span class="dr-hr">${esc(dirHours(r[13]))}${r[14] ? ` · 午休 ${esc(r[14].replace("-", "–"))}` : ""}</span>` : ""}
       ${r[16] ? `<span class="dr-bd">皮膚科專科醫師 <span class="num">${r[16]}</span> 位</span>` : ""}
       <span class="dr-act"><a class="dr-map" href="${map}" target="_blank" rel="noopener">地圖 ↗</a><a class="dr-map" href="${nv}" target="_blank" rel="noopener">Naver 評價・照片 ↗</a><button type="button" class="dr-map dr-copy" data-copy="${esc(addr)}">複製韓文地址</button>${GP_ON ? `<button type="button" class="dr-map dr-copy" data-gp="${id}" aria-expanded="false">Google 資訊 ⌄</button>` : ""}</span></div>
@@ -683,6 +685,165 @@ function dirSection(){
       <p class="dir-done" id="dirDone" role="status" aria-live="polite" hidden></p></div>
     <p class="dir-src">其他診所資料來源：健康保險審查評價院（HIRA）醫療機構公開資料</p>
   </section>`;
+}
+
+/* ===== 2026-12-02 v05: 비제휴(名錄) 병원 공통 상세 화면 #d-{名錄 id} =====
+   병원마다 파일을 만들지 않고 dir.json 한 줄로 그린다. 없는 정보(사진·시간·역)는 지어내지 않고 '尚無資料'.
+   사진은 고객이 이 화면을 열 때만 구글 장소 사진 1장(출처 표시, 저장 안 함). 하단 버튼 = 기존 '想預約'과 같은 예약지원 흐름(/apply/?clinic=dir:id). */
+const DD_EN = { "新沙・狎鷗亭":"SINSA · APGUJEONG", "清潭":"CHEONGDAM", "江南站":"GANGNAM", "弘大":"HONGDAE", "明洞":"MYEONGDONG", "聖水":"SEONGSU", "蠶室":"JAMSIL" };
+const dirRowOf = id => DIR && DIR.rows.find(x => x[0] === id);
+const DD_LOGO = `<div class="dd-ph0"><img src="/tw/img/brand/skinb.webp" alt="skinb." width="395" height="120"></div>`;
+/* 상단 줄: 사진 위에서는 투명, 사진을 지나면 바탕색 */
+function ddBarWatch(){
+  const b = document.querySelector(".dd-bar"), hero = document.getElementById("ddPh");
+  if (!b || !hero) return;
+  const upd = () => b.classList.toggle("solid", scrollY > hero.offsetHeight - 120);
+  window.onscroll = upd; upd();
+}
+function ddFont(){
+  if (document.getElementById("ddFont")) return;
+  const l = document.createElement("link"); l.id = "ddFont"; l.rel = "stylesheet";
+  l.href = "https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@700&display=swap"; document.head.appendChild(l);
+}
+/* 가장 흔한 시간을 크게, 다른 요일은 아래 작게 */
+function ddHours(h, lunch){
+  if (!Array.isArray(h) || !h.some(x => x !== null && x !== undefined)) return null;
+  const cnt = {}; h.forEach(x => { if (x) cnt[x] = (cnt[x] || 0) + 1; });
+  const main = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a])[0];
+  if (!main) return { main:"休診", sub:"" };
+  const rest = h.map((x, i) => [x, i]).filter(([x]) => x !== main);
+  const parts = [];
+  for (let k = 0; k < rest.length;) {
+    const [x, i] = rest[k]; let j = k; while (j + 1 < rest.length && rest[j + 1][0] === x && rest[j + 1][1] === rest[j][1] + 1) j++;
+    const d = i === rest[j][1] ? DZH[i] : DZH[i] + "–" + DZH[rest[j][1]].slice(1);
+    parts.push(x === null || x === undefined ? d + " 未提供" : x ? d + " " + x.replace("-", "–⁠") : d + "休診");
+    k = j + 1;
+  }
+  if (lunch) parts.push("午休 " + lunch.replace("-", "–"));
+  return { main: main.replace("-", "–⁠"), sub: parts.join(" · ") };
+}
+const DD_IC = {
+  pin:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.3"/></svg>`,
+  clock:`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>`,
+  train:`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="3.5" width="12" height="13" rx="3"/><path d="M6 10.5h12M9 20l-2 1.5M15 20l2 1.5M9.5 13.5h.01M14.5 13.5h.01"/></svg>`
+};
+function viewDir(r){
+  ddFont();
+  const [id, ko, gi, , dongZh, , addr, , , , , en0, zh] = r;
+  const area = Object.keys(DIR.areas).find(k => dirInArea(r, k)) || "";
+  const en = en0 && en0 !== ko ? en0 : "";
+  const hl = Array.isArray(r[13]) && r[13].some(x => x !== null && x !== undefined) ? r[13].map(x => x === null || x === undefined ? "未提供" : x) : null;
+  const st = String(r[15] || "").trim(), stM = st.match(/^(\S+站)\s*(.*)$/);
+  const map = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(ko + " " + addr);
+  const near = nearPartners(Number(r[7]), Number(r[8]), 3);
+  let ps = near.filter(x => x.km <= 5); if (!ps.length) ps = near; ps = ps.slice(0, 2);
+  const cell = (ic, lb, main, sub) => `<div class="dd-c">${DD_IC[ic]}<div><span class="dd-lb">${lb}</span><b>${main}</b>${sub ? `<small>${sub}</small>` : ""}</div></div>`;
+  const top = `<div class="d2-top d2-bar dd-bar">
+      <a class="d2-ic" href="#clinics" aria-label="回到診所列表"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></a>
+      <span class="d2-logo" aria-label="Skinbridge"><img class="sbl" src="/tw/img/brand/skinb.webp" width="395" height="120" alt="skinb."></span>
+      <span class="d2-acts"><button type="button" class="d2-ic" data-dshare="${esc(id)}" aria-label="分享這間診所"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4M8 8l4-4 4 4"/><path d="M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg></button></span>
+    </div>`;
+  return `${top}<div class="dd-hero" id="ddPh">${DD_LOGO}</div><article class="dd dd-ov" data-dd="${esc(id)}">
+    <p class="dd-eb">SEOUL · ${esc(area || DIR.gu[gi])}</p>
+    <h1 class="dd-ko" lang="ko">${esc(ko)}</h1>
+    ${en ? `<p class="dd-en">${esc(en)}</p>` : ""}${zh ? `<p class="dd-zh">${esc(zh)}<small>參考譯名</small></p>` : ""}
+    <p class="dd-rate" id="ddRate" hidden></p>
+    <div class="dd-tag"><span>非合作診所</span><button type="button" class="dd-i" data-ddinfo="1" aria-expanded="false" aria-controls="ddNote" aria-label="什麼是非合作診所？">i</button></div>
+    ${Number(r[16]) > 0 ? `<p class="dd-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>皮膚科專科醫師 <b class="num">${Number(r[16])}</b> 位<small>HIRA 公開資料</small></p>` : ""}
+    <p class="dd-feat" id="ddGov" data-gov="${esc(id)}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>韓國政府登記・外國人患者醫療機構<small>KHIDI 公開資料</small></p>
+    <p class="dd-note" id="ddNote" hidden>這間診所尚未與 Skinbridge 合作，以下為公開資料（健康保險審查評價院 HIRA）。英文與中文名稱為參考譯名，到診時請以韓文名稱為準；營業時間可能變動。透過 Skinbridge 送出需求後，我們會聯繫診所確認能否安排，不保證一定能預約。</p>
+    <h3 class="sub-h dd-sh">診療時間</h3>
+    ${hl ? hrsList(hl) + (r[14] ? `<p class="note">午休 ${esc(String(r[14]).replace("-", "–"))}</p>` : "") : `<p class="note">尚無診療時間資料，請向診所確認。</p>`}
+    <h3 class="sub-h dd-sh">位置與交通</h3>
+    ${st ? `<p class="d2-st">${DD_IC.train}<span>${esc(st)}</span></p>` : ""}
+    <div class="addr dd-ad"><div class="dd-al"><b>首爾 ${esc(DIR.gu[gi])}${dongZh && dongZh !== r[3] ? " " + esc(dongZh) : ""}</b>${r[18] ? `<p class="dd-ae" lang="en">${esc(r[18])}</p>` : ""}<p class="dd-ak"><small>韓文地址・可給司機看</small><span lang="ko">${esc(addr)}</span></p></div><span class="dd-btns"><button type="button" class="copy" data-copy="${esc(addr)}">複製韓文</button><a class="copy" href="${map}" target="_blank" rel="noopener">地圖 ↗</a><a class="copy" id="ddWeb" data-web="${esc(id)}" href="#" target="_blank" rel="noopener nofollow" hidden>診所官網 ↗</a></span></div>
+    <div id="ddPr" class="dd-pr" data-pr="${esc(id)}" hidden></div>
+    <section class="dd-rsv" aria-labelledby="ddRsv">
+      <p class="dd-k">SKINB.&nbsp;&nbsp;RESERVATION SERVICE<i aria-hidden="true"></i></p>
+      <div class="dd-rsv-r"><h2 id="ddRsv">先問問看，不用先決定</h2><button type="button" class="dd-go" data-want="${esc(id)}">問問看 <span aria-hidden="true">→</span></button></div>
+      <p class="dd-rsv-s">告訴我們日期與想做的療程，我們幫您向診所確認能否安排。</p>
+      <ul class="dd-rsv-t"><li>${RSV_IC.gov}韓國政府立案</li><li>${RSV_IC.line}LINE 中文回覆</li><li>${RSV_IC.free}免費</li></ul>
+    </section>
+    ${ps.length ? `<section class="dd-rec" aria-labelledby="ddRec">
+      <div class="dd-rec-h"><div><p class="dd-k">RECOMMENDED</p><h2 id="ddRec">附近的合作診所</h2></div><a href="#clinics">查看全部 <span aria-hidden="true">→</span></a></div>
+      <div class="dd-rec-l">${ps.map(({ c }) => { const img = (c.interior && c.interior[0]) || (c.photos && c.photos[0]) || "";
+        return `<a class="dd-pc" href="#c-${esc(c.id)}"><div class="dd-pc-im">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : `<span>${esc(c.name)}</span>`}</div>
+        <div class="dd-pc-b"><div><b>${esc(c.name)}</b><small>${(c.concerns || []).length ? c.concerns.slice(0, 3).map(x => `<span class="dd-nw">${esc(x)}</span>`).join(" · ") : esc(c.area || "")}</small></div><i aria-hidden="true">→</i></div></a>`; }).join("")}</div>
+    </section>` : ""}
+    <p class="dir-src">資料來源：健康保險審查評價院（HIRA）醫療機構公開資料、韓國保健產業振興院（KHIDI）外國人患者機構名單、診所官網</p>
+  </article>`;
+}
+/* 2026-12-04 비제휴 '參考價格': 병원 홈페이지 가격만. 가격 비교표·最低價 표현 없음 */
+let PRICES = null, pricesP = null;
+const PR_ITEMS = [
+  ["ulthera100", "美國音波 Ultherapy", "100 發"], ["thermage_eye225", "鳳凰電波 眼周 Thermage", "225 發"],
+  ["shurink100", "海芙音波 Shurink", "100 發"], ["onda_face", "ONDA 超微波", "臉部 60kJ"],
+  ["botox_jaw_kr", "小臉肉毒（韓國品牌）", "咬肌"], ["botox_jaw_import", "小臉肉毒（進口品牌）", "咬肌"],
+  ["filler1cc_kr", "玻尿酸（韓國品牌）", "1cc"], ["filler1cc_import", "玻尿酸（進口品牌）", "1cc"],
+  ["rejuran2cc", "麗珠蘭 Rejuran Healer", "2cc"], ["juvelook1cc", "Juvelook 膠原水光", "1cc"],
+  ["pico1", "皮秒淨膚 Pico Toning", "全臉 1 次"], ["potenza1", "Potenza 微針電波", "全臉 1 次"]
+];
+const PR_SHOW = 5;
+function ddPrice(r){
+  const box = document.getElementById("ddPr"); if (!box) return;
+  if (!pricesP) pricesP = fetch("/tw/data/prices.json?v=1").then(x => x.json()).then(j => (PRICES = j)).catch(() => null);
+  pricesP.then(P => {
+    const b = document.getElementById("ddPr");
+    if (!P || !b || b.dataset.pr !== r[0]) return;
+    const live = new Date() <= new Date((P.eventUntil || "2000-01-01") + "T23:59:59+09:00");
+    const own = {}; (P.c[r[0]] || []).forEach(([k, krw, kind]) => { if (kind !== "e" || live) own[k] = krw; });
+    /* 2026-12-04 사용자 결정: 시세는 안 보임 — 병원 홈페이지 가격이 있는 병원만 칸이 나옴 */
+    const rows = PR_ITEMS.filter(([k]) => own[k]).map(([k, n, s]) => ({ n, s, html: `<b>${won(own[k])}</b><small>${twd(own[k])}</small>` }));
+    if (!rows.length) return;
+    const li = x => `<li class="pr-r pr-own"><div class="pr-t">${esc(x.n)}<small>${esc(x.s)}</small></div><div class="pr-p">${x.html}<span class="pr-tag">官網公告</span></div></li>`;
+    const head = rows.slice(0, PR_SHOW), rest = rows.slice(head.length);
+    b.innerHTML = `<h3 class="sub-h dd-sh">參考價格</h3>
+      <ul class="pr-l">${head.map(li).join("")}</ul>
+      ${rest.length ? `<details class="pr-more"><summary>查看其他療程<span>${rest.length}</span></summary><ul class="pr-l">${rest.map(li).join("")}</ul></details>` : ""}
+      <p class="pr-note">「官網公告」為這間診所官網公開的價格，${P.checked.replace("-", "年")}月確認。實際價格與活動期間以診所為準。</p>`;
+    b.hidden = false;
+  });
+}
+/* 2026-12-04 비제휴 공식 홈페이지 버튼: http(s) 주소만 */
+let webP = null;
+function ddWeb(r){
+  if (!webP) webP = fetch("/tw/data/web.json?v=1").then(x => x.json()).then(j => j.u || {}).catch(() => null);
+  webP.then(u => {
+    const a = document.getElementById("ddWeb"), url = u && u[r[0]];
+    if (!a || a.dataset.web !== r[0] || !url || !/^https?:\/\//i.test(url)) return;
+    a.href = url; a.hidden = false;
+  });
+}
+/* 2026-12-04 외국인환자 유치의료기관(정부 등록) 배지: 공공 명단과 이름이 정확히 한 곳만 맞는 병원만 */
+let GOV = null, govP = null;
+function ddGov(r){
+  if (!govP) govP = fetch("/tw/data/khidi.json?v=1").then(x => x.json()).then(j => (GOV = new Set(j.ids || []))).catch(() => null);
+  govP.then(g => { const b = document.getElementById("ddGov"); if (g && b && b.dataset.gov === r[0] && g.has(r[0])) b.hidden = false; });
+}
+/* 화면을 연 뒤 구글 장소 사진 1장(있으면). 다른 병원으로 넘어갔으면 그리지 않는다 */
+async function ddPhoto(r){
+  const fig = document.getElementById("ddPh"); if (!fig) return;
+  const none = () => {};
+  if (!GP_ON) return none();
+  try {
+    const d = await gpLoad(r), ph = d && d.photo;
+    const f = document.getElementById("ddPh");
+    if (!f || cur !== "d-" + r[0]) return;
+    const rt = document.getElementById("ddRate");
+    if (rt && d && d.rating && !d.none && !d.error) {
+      rt.innerHTML = `<span class="star">★</span> <b class="num">${Number(d.rating).toFixed(1)}</b> Google 評論${d.count ? ` <span class="num">${Number(d.count).toLocaleString("en-US")}</span>` : ""}`;
+      rt.hidden = false;
+    }
+    if (!ph || !ph.url) return none();
+    const im = new Image(); im.className = "dd-hero-im"; im.alt = r[11] || r[1];
+    im.onload = () => {
+      if (cur !== "d-" + r[0]) return;
+      f.innerHTML = ""; f.appendChild(im); f.classList.add("has-ph");
+      if (ph.author) { const s = document.createElement("span"); s.className = "dd-src";
+        s.innerHTML = `© ${ph.authorUri ? `<a href="${esc(ph.authorUri)}" target="_blank" rel="noopener">${esc(ph.author)}</a>` : esc(ph.author)} · Google`; f.appendChild(s); }
+    };
+    im.src = ph.url;
+  } catch (_) { none(); }
 }
 
 /* ===== 2026-12-01 名錄 '想預約'(C안): 비제휴 병원엔 예약·체험단을 약속하지 않고 '연락해 보고 열리면 먼저 알림'만.
@@ -932,6 +1093,12 @@ const favs = {
   all(){ try { return JSON.parse(localStorage.getItem("sb-fav")) || []; } catch (_) { return []; } },
   has(id){ return this.all().includes(id); },
   toggle(id){ const a = this.all(), i = a.indexOf(id); i < 0 ? a.push(id) : a.splice(i, 1); try { localStorage.setItem("sb-fav", JSON.stringify(a)); } catch (_) {} return i < 0; }
+};
+/* 2026-12-04 예약 도움 배너 아이콘(정부 등록·LINE·무료) */
+const RSV_IC = {
+  gov: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>',
+  line: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 4C6.8 4 3 7.2 3 11.2c0 3.5 3 6.4 7.1 7l-.6 2.3 3.3-2.2c4.8-.3 8.2-3.4 8.2-7.1C21 7.2 17.2 4 12 4Z"/></svg>',
+  free: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M14.6 9.2c-.5-.8-1.5-1.2-2.6-1.2-1.5 0-2.6.8-2.6 1.9 0 2.6 5.4 1.4 5.4 4.2 0 1.1-1.2 1.9-2.8 1.9-1.2 0-2.2-.5-2.7-1.3M12 6.5V8m0 8v1.5"/></svg>'
 };
 const HEART = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
 /* 9折 가격: 병원에서 9折 을 켠 경우에만 */
@@ -1414,10 +1581,17 @@ function route(){
     bar = `<a class="btn light d2-line" href="https://line.me/R/ti/p/${encodeURIComponent(LINE_ID)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 4C6.8 4 3 7.2 3 11.2c0 3.5 3 6.4 7.1 7l-.6 2.3 3.3-2.2c4.8-.3 8.2-3.4 8.2-7.1C21 7.2 17.2 4 12 4Z"/></svg> LINE 諮詢</a>` +
           `<button class="btn rose wide" data-apply="booking" data-clinic="${c.id}"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg> ${c.benefit ? "9折預約" : "預約"}</button>`;
   }
+  else if (h.startsWith("d-")) {   /* 비제휴(名錄) 병원 공통 상세 */
+    const r = dirRowOf(h.slice(2)); nav = "clinics";
+    if (!DIR) { loadDir(); html = `<p class="dir-note" style="padding:48px 20px;text-align:center">正在載入診所資料…</p>`; }
+    else if (r && r[9] && clinicOf(r[9])) { location.replace("#c-" + r[9]); return; }
+    else if (!r) html = `<div class="dd"><p class="dir-note" style="padding:48px 0">找不到這間診所的資料。</p><a class="dd-map" href="#clinics">回到診所列表 →</a></div>`;
+    else { html = viewDir(r); bar = `<button type="button" class="dd-fav" data-fav="${esc(r[0])}" aria-pressed="${favs.has(r[0])}" aria-label="${favs.has(r[0]) ? "取消收藏" : "收藏這間診所"}">${HEART}<span>收藏</span></button><button type="button" class="dd-cta" data-want="${esc(r[0])}">免費問問看 <span aria-hidden="true">→</span></button>`; }
+  }
   else { html = viewHome(); nav = "home"; }
   if (h !== "clinics") state.sheet = "";
   document.body.classList.toggle("cdpage", ["clinics", "guide", "book", "me", "camps", "privacy"].includes(h));
-  document.body.classList.toggle("dpage", h.startsWith("c-") && !!clinicOf(h.slice(2)));
+  document.body.classList.toggle("dpage", (h.startsWith("c-") && !!clinicOf(h.slice(2))) || (h.startsWith("d-") && !!DIR && !!dirRowOf(h.slice(2))));
   document.body.classList.toggle("fsheet-open", h === "clinics" && !!state.sheet);
   const bn = document.getElementById("bnav");
   if (bn) bn.hidden = !!bar || h === "apply" || h === "review";
@@ -1440,6 +1614,7 @@ function route(){
   setupHomeCarousel();
   const fab = nav === "home" && document.querySelector(".home4 .hx-fab");
   if (fab) { const fu = () => { const y = scrollY, end = y + innerHeight >= document.documentElement.scrollHeight - 140; fab.classList.toggle("sm", y > 160 && !end); }; window.onscroll = fu; fu(); }
+  if (h.startsWith("d-") && DIR) { const r = dirRowOf(h.slice(2)); if (r) { ddPhoto(r); ddPrice(r); ddGov(r); ddWeb(r); ddBarWatch(); } }
 }
 
 /* ===== 가로로 긴 줄: 스크롤바 대신 좌우 화살표 ===== */
@@ -1577,6 +1752,13 @@ document.addEventListener("click", e => {
   if (t.dataset.dirtab) { state.dirTab = t.dataset.dirtab === "1"; state.dirN = 20; if (state.dirTab) loadDir(); route(); return; }
   if (t.dataset.dirarea) { state.dirArea = state.dirArea === t.dataset.dirarea ? "" : t.dataset.dirarea; state.dirN = 20; loadDir(); route(); return; }
   if (t.dataset.gp) { gpToggle(t); return; }
+  if (t.dataset.dshare) {
+    const r = dirRowOf(t.dataset.dshare), url = "https://www.skinbridgekorea.com/tw/#d-" + encodeURIComponent(t.dataset.dshare);
+    const label = t.getAttribute("aria-label"), done = () => { t.setAttribute("aria-label", "已複製連結"); t.classList.add("on"); setTimeout(() => { t.setAttribute("aria-label", label); t.classList.remove("on"); }, 1800); };
+    if (navigator.share) { navigator.share({ title: (r ? (r[11] || r[1]) + "｜" : "") + "Skinbridge", url }).catch(() => {}); }
+    else { try { navigator.clipboard.writeText(url).then(done, done); } catch (_) { done(); } }
+    return;
+  }
   if (t.dataset.share) {   // 병원별 공유 주소 /tw/c/{id}/ (링크 미리보기용 정적 페이지 → 상세로 이동)
     const c = clinicOf(t.dataset.share), url = "https://www.skinbridgekorea.com/tw/c/" + encodeURIComponent(t.dataset.share) + "/";
     const label = t.getAttribute("aria-label"), done = () => { t.setAttribute("aria-label", "已複製連結"); t.classList.add("on"); setTimeout(() => { t.setAttribute("aria-label", label); t.classList.remove("on"); }, 1800); };
@@ -1590,6 +1772,7 @@ document.addEventListener("click", e => {
     try { navigator.clipboard.writeText(t.dataset.copy).then(() => done(true), () => done(false)); } catch (_) { done(false); }
     return;
   }
+  if (t.dataset.ddinfo) { const n = document.getElementById("ddNote"); if (n) { n.hidden = !n.hidden; t.setAttribute("aria-expanded", String(!n.hidden)); } return; }
   if (t.dataset.dirmore) { state.dirN = (state.dirN || 20) + 20; reroute(); return; }
   if (t.dataset.want) {   /* 2026-12-02 v3: 비제휴도 예약 요청 화면(/apply/)으로. 익명 관심 기록 1건은 그대로 남김 */
     const r = DIR && DIR.rows.find(x => x[0] === t.dataset.want);

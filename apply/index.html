@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600;700&family=Libre+Caslon+Text&family=Montserrat:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612022245">
+<link rel="stylesheet" href="/tw/sb.css?v=202612041900">
 </head>
 <body>
 <header class="hd">
@@ -122,7 +122,7 @@ let NPDIR = null, npDirState = "";   /* "" | "loading" | "ok" | "fail" */
 function npLoad(){
   if (npDirState) return;
   npDirState = "loading";
-  fetch("/tw/data/dir.json?v=14").then(r => r.json()).then(j => { NPDIR = j; npDirState = "ok"; route(); })
+  fetch("/tw/data/dir.json?v=15").then(r => r.json()).then(j => { NPDIR = j; npDirState = "ok"; route(); })
     .catch(() => { npDirState = "fail"; route(); });
 }
 const npCache = {};
