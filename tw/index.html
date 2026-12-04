@@ -1368,11 +1368,16 @@ function setupDetail(){
   window.onscroll = onScroll;
   if (state.jump) { const id = state.jump; state.jump = null; requestAnimationFrame(() => jump(id)); }
 }
-/* 진료 시간: 같은 시간인 요일끼리 묶은 목록, 오늘 표시(2026-11-15) */
+/* 진료 시간: 같은 시간인 요일끼리 한 줄(떨어진 요일도 묶음, 2026-12-04), 休診·未提供는 아래, 오늘 표시 */
 function hrsList(hs){
-  const g = []; hs.forEach((x, i) => { const v = x ? x.replace("-", "–") : "休診"; const l = g[g.length - 1]; if (l && l.v === v && l.e === i - 1) l.e = i; else g.push({ s: i, e: i, v }); });
+  const by = new Map();
+  hs.forEach((x, i) => { const v = x ? String(x).replace("-", "–") : "休診"; if (!by.has(v)) by.set(v, []); by.get(v).push(i); });
+  const dull = v => v === "休診" || v === "未提供";
+  const g = [...by.entries()].map(([v, d]) => ({ v, d })).sort((a, b) => (dull(a.v) - dull(b.v)) || (a.d[0] - b.d[0]));
+  const lab = d => { const runs = []; d.forEach(i => { const l = runs[runs.length - 1]; if (l && l[1] === i - 1) l[1] = i; else runs.push([i, i]); });
+    return runs.map(([a, b], k) => { const A = k ? DAYS[a].slice(1) : DAYS[a]; return a === b ? A : A + "–" + DAYS[b].slice(1); }).join("、"); };
   const today = (new Date().getDay() + 6) % 7;
-  return `<ul class="hrs">${g.map(x => `<li class="${x.v === "休診" ? "off" : ""}${today >= x.s && today <= x.e ? " now" : ""}"><span>${DAYS[x.s]}${x.e > x.s ? "–" + DAYS[x.e] : ""}</span><b>${esc(x.v)}</b></li>`).join("")}</ul>`;
+  return `<ul class="hrs">${g.map(x => `<li class="${dull(x.v) ? "off" : ""}${x.d.includes(today) ? " now" : ""}"><span>${lab(x.d)}</span><b>${esc(x.v)}</b></li>`).join("")}</ul>`;
 }
 function jump(id){
   const s = document.getElementById("s-" + id), bar = document.querySelector(".dtabs");
