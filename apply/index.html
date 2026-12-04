@@ -160,7 +160,7 @@ function bkLoad(p){
   const mode = p.type === "camp" ? "camp" : "booking";
   let s = null; try { s = JSON.parse(sessionStorage.getItem(bkKey(c.id, mode))); } catch (_) {}
   bk = Object.assign({ clinic:c.id, mode, dates:[], time:"", people:1, persons:[BK_PERSON()], note: mode === "booking" ? (p.item || "") : "",
-    tiers:[], ig:"", agree:false, optin:false, done:false, pending:false }, s || {});
+    tiers:[], ig:"", nhis:"", agree:false, optin:false, done:false, pending:false }, s || {});
   if (!Array.isArray(bk.dates)) bk.dates = [];
   if (!Array.isArray(bk.persons)) bk.persons = [];
   if (!Array.isArray(bk.tiers)) bk.tiers = [];
@@ -264,6 +264,13 @@ function viewBooking(p){
         <input type="date" data-bkp="${i}.birth" value="${esc(o.birth)}" min="1900-01-01" max="${today}" aria-label="${i ? "同行者 " + i : "本人"} 生日"></div>`).join("")}
       <p class="bk-err" data-err="persons"></p></div>
 
+    ${camp ? `<div class="bk-f" id="f-nhis"><span class="bk-l">${bk.people > 1 ? "報名者（含同行者）" : "你"}目前有加入韓國全民健康保險嗎？ <i>*</i><small>依韓國醫療法規，體驗團只限未加入韓國健保的外國旅客報名</small></span>
+      <div class="bk-times per" role="radiogroup" aria-label="韓國健保加入與否">
+        <button type="button" role="radio" data-bknhis="no" aria-pressed="${bk.nhis === "no"}">沒有（來韓旅客）</button>
+        <button type="button" role="radio" data-bknhis="yes" aria-pressed="${bk.nhis === "yes"}">有（在韓居住者）</button></div>
+      ${bk.nhis === "yes" ? `<p class="bk-err">很抱歉，已加入韓國健保的人（在韓居住、留學、工作等）依法規無法報名體驗團。</p>` : ""}
+      <p class="bk-err" data-err="nhis"></p></div>` : ""}
+
     ${camp ? `<label class="bk-f" id="f-ig"><span class="bk-l">Instagram 帳號 ${igReq ? "<i>*</i>" : `<span class="rq-opt">選填</span>`}<small>${igReq ? "網紅限定方案需要填寫，審核會參考帳號" : "有的話可以填，審核時參考"}</small></span>
       <input data-bki="ig" value="${esc(bk.ig)}" maxlength="60" placeholder="@xiaomei"><p class="bk-err" data-err="ig"></p></label>` : ""}
 
@@ -312,6 +319,7 @@ function bkCheck(){
   if (bkCamp()) {
     const k = campOf(c.id), keys = k ? k.tiers.map(tierKey) : [];
     if (!bk.tiers.length || bk.tiers.some(t => !keys.includes(t))) errs.tiers = "請選擇方案（此方案目前無法申請時請重新選擇）";
+    if (bk.nhis !== "no") errs.nhis = bk.nhis === "yes" ? "已加入韓國健保的人無法報名體驗團" : "請選擇是否有加入韓國健保";
     if (bkIgNeeded(k) && !String(bk.ig || "").trim()) errs.ig = "網紅限定方案請填寫 Instagram 帳號";
   }
   if (!bk.dates.length) errs.dates = "請至少選一天希望日期";
@@ -332,7 +340,7 @@ function bkBlock(){
   const ds = bk.dates.map(d => { const x = new Date(d + "T00:00:00"); return `${x.getMonth() + 1}/${x.getDate()}(${kday[x.getDay()]})`; });
   const c = bkClinic(bk.clinic), k = bkCamp() ? campOf(c.id) : null;
   return [
-    ...(k ? [`* 체험단: ${k.target} / 1지망 ${bkTierText(k, bk.tiers[0])} / 2지망 ${bkTierText(k, bk.tiers[1]) || "없음"}${bk.ig ? ` / IG ${bk.ig.trim()}` : ""}`] : []),
+    ...(k ? [`* 체험단: ${k.target} / 1지망 ${bkTierText(k, bk.tiers[0])} / 2지망 ${bkTierText(k, bk.tiers[1]) || "없음"}${bk.ig ? ` / IG ${bk.ig.trim()}` : ""}`, `* 한국 건강보험: 미가입(신청자 응답${bk.people > 1 ? ", 동행 포함" : ""})`] : []),
     `① 희망 날짜(미확정): ${ds.join(" / ")}`,
     `② 희망 시각(미확정): ${bk.time === BK_ANY ? "아무 때나(時間都可以)" : bk.time}${ds.length > 1 && bk.time !== BK_ANY ? " — 위 날짜 공통" : ""}`,
     `③ 인원: ${bk.people}명`,
@@ -399,6 +407,7 @@ function setupBooking(){
     if (!b.dataset.bksend) bkStart();
     if (b.dataset.bktime) { bk.time = b.dataset.bktime; bkSave();
       box.querySelectorAll("[data-bktime]").forEach(x => x.setAttribute("aria-pressed", x === b)); return; }
+    if (b.dataset.bknhis) { bk.nhis = b.dataset.bknhis; bkSave(); rerender(); return; }
     if (b.dataset.bkdel) { bk.dates = bk.dates.filter(d => d !== b.dataset.bkdel); bkSave(); rerender(); return; }
     if (b.dataset.bkpp) { bk.people = Math.max(1, bk.people + +b.dataset.bkpp); bkFitPersons(); bkSave(); rerender(); return; }   /* 인원 상한 없음 */
     if (b.dataset.bktier) { const key = b.dataset.bktier, i = bk.tiers.indexOf(key);
