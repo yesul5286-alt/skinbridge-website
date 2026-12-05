@@ -230,31 +230,21 @@ reviewDialogVideo.addEventListener('loadedmetadata',()=>{
  reviewDialogVideo.style.aspectRatio=`${reviewDialogVideo.videoWidth} / ${reviewDialogVideo.videoHeight}`;
 });
 
-// 11월 포스터: 자동으로 천천히 흐르고, 누르거나 만지는 동안에는 멈춘다.
+// 이달 포스터: 자동으로 천천히 흐르고, 누르거나 만지는 동안에는 멈춘다.
+// 복사본을 붙이지 않는다(같은 포스터가 두 번 보이지 않게, 2026-12-05). 끝에 닿으면 잠깐 쉬고 처음으로 돌아간다.
 (function(){
  const rail=document.querySelector('.treatments .poster-rail');
  if(!rail || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
- const originals=[...rail.querySelectorAll('.poster-card')];
- originals.forEach(card=>{
-  const copy=card.cloneNode(true);
-  copy.classList.add('is-copy');
-  copy.setAttribute('aria-hidden','true');
-  copy.tabIndex=-1;
-  copy.addEventListener('click',()=>card.click());
-  rail.append(copy);
- });
- const firstCopy=rail.querySelector('.is-copy');
  let pos=0, resumeAt=0, last=0;
  const hold=ms=>{resumeAt=performance.now()+ms};
  ['pointerenter','pointerdown','touchstart','focusin','wheel'].forEach(type=>rail.addEventListener(type,()=>hold(2500),{passive:true}));
  rail.addEventListener('scroll',()=>{ if(performance.now()<resumeAt) pos=rail.scrollLeft; },{passive:true});
  function tick(now){
   const dt=Math.min(now-last,50); last=now;
-  const loop=firstCopy.offsetLeft-originals[0].offsetLeft;
-  if(now>=resumeAt && !rail.matches(':hover') && !posterDialog?.open && loop>0){
-   pos+=dt*.03;
-   if(pos>=loop) pos-=loop;
-   rail.scrollLeft=pos;
+  const max=rail.scrollWidth-rail.clientWidth;
+  if(now>=resumeAt && !rail.matches(':hover') && !posterDialog?.open && max>2){
+   if(pos>=max){ pos=0; rail.scrollTo({left:0,behavior:'smooth'}); hold(1800); }
+   else { pos=Math.min(pos+dt*.03,max); rail.scrollLeft=pos; if(pos>=max) hold(1800); }
   }
   requestAnimationFrame(tick);
  }
