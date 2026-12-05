@@ -62,7 +62,14 @@
   } catch (_) { /* 저장소를 못 쓰면 현재 주소만으로 판단 */ }
   if (!tag) tag = '#W';
 
-  const href = text => 'https://line.me/R/oaMessage/' + encodeURIComponent(LINE_ID) + '/?' + encodeURIComponent(text);
+  // 2026-12-05: PC 브라우저는 대화창 주소(oaMessage)를 열면 LINE 홈페이지로 넘어가 버린다(웹 채팅 없음).
+  // PC 에서는 친구 추가 링크(QR 코드 화면)로 보내고, 휴대폰·태블릿만 대화창+꼬리표로 연다.
+  const ua = navigator.userAgent || '';
+  const isMobile = /Android|iPhone|iPad|iPod|Mobile|Line\//i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const FRIEND_URL = 'https://lin.ee/pjUu4a4';
+  const href = text => isMobile
+    ? 'https://line.me/R/oaMessage/' + encodeURIComponent(LINE_ID) + '/?' + encodeURIComponent(text)
+    : FRIEND_URL;
 
   // 다른 스크립트(nov-ad 의 시술 선택 등)에서 문구를 바꿔 쓸 수 있게 공개
   window.selenaLine = { tag, href, withTag: text => href(text + '\n' + tag) };
