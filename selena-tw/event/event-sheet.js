@@ -65,10 +65,28 @@
   var tc = rail.querySelector('.es-trust');
   if (tc) tc.addEventListener('click', hide);
 
-  // 첫 화면(.hero)을 지나면 올라오고, 안 내려도 8초 뒤에는 올라온다
+  // 포스터 칸(#posters)을 보고 있을 때는 창이 포스터를 덮어 눌리지 않으므로 올라오지 않는다.
+  // 포스터를 누르면(크게 보기) 창은 닫고 작은 다시 열기 버튼만 남긴다.
+  var posters = document.getElementById('posters');
+  function onPosters() {
+    if (!posters) return false;
+    var r = posters.getBoundingClientRect(), vh = window.innerHeight;
+    return r.top < vh * 0.85 && r.bottom > vh * 0.15;
+  }
+  document.querySelectorAll('[data-poster-group]').forEach(function (b) {
+    b.addEventListener('click', function () { if (shown) hide(); });
+  });
+
+  // 첫 화면(.hero)을 지나면 올라오고, 안 내려도 8초 뒤에는 올라온다 (포스터를 보는 중이면 지나갈 때까지 기다림)
   var hero = document.querySelector('.hero');
   var limit = hero ? hero.offsetTop + hero.offsetHeight * 0.8 : 400;
-  var onScroll = function () { if (window.scrollY > limit) { show(); window.removeEventListener('scroll', onScroll); } };
+  var waiting = false;
+  var tryShow = function () {
+    if (shown || !pill.hidden) { window.removeEventListener('scroll', onScroll); return; }
+    if (onPosters()) { waiting = true; return; }
+    show(); window.removeEventListener('scroll', onScroll);
+  };
+  var onScroll = function () { if (window.scrollY > limit || waiting) tryShow(); };
   window.addEventListener('scroll', onScroll, { passive: true });
-  setTimeout(function () { if (!shown && pill.hidden) show(); }, 8000);
+  setTimeout(tryShow, 8000);
 })();
