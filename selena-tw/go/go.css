@@ -40,3 +40,8 @@ body{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;-w
 .lift-poster{position:relative}
 .lift-poster .note{position:absolute;right:8px;top:8px;font-size:11px;line-height:1;padding:5px 7px;border-radius:4px;background:rgba(0,0,0,.38);color:rgba(255,255,255,.9)}
 .lift-cover{margin-bottom:8px}
+/* 리프팅 포스터: 카드 여백·테두리 없이 화면 끝까지 */
+.rel a.lift-poster{display:block;padding:0;margin:0 -16px;border:0;border-radius:0;background:none}
+.rel a.lift-poster:active{background:none;filter:brightness(.97)}
+.rel a.lift-poster img{width:100%}
+.lift-cover{margin-bottom:0}
