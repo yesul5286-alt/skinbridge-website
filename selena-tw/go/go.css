@@ -22,3 +22,14 @@ body{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;-w
 .cta .hint{margin-top:8px;font-size:12.5px;line-height:1.5;text-align:center;color:rgba(255,255,255,.82)}
 .foot{margin-top:auto;padding:4px 16px 16px;text-align:center;font-size:12px;color:rgba(255,255,255,.6)}
 .foot a{color:rgba(255,255,255,.85)}
+
+.rel{padding:18px 16px 4px}
+.rel h2{font-size:14px;font-weight:700;letter-spacing:.04em;color:rgba(255,255,255,.9);margin-bottom:10px}
+.rel ul{list-style:none;display:grid;gap:8px}
+.rel a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 14px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.rel a:active{background:rgba(255,255,255,.14)}
+.rel .rn{font-size:14px;line-height:1.45;color:rgba(255,255,255,.9)}
+.rel .rp{flex:none;font-size:17px;font-weight:700;white-space:nowrap}
+.rel .rp small{font-size:12px;font-weight:500;margin-left:2px}
+.rel-note{margin-top:8px;font-size:11.5px;line-height:1.5;color:rgba(255,255,255,.62)}
+.foot{margin-top:0;padding:14px 16px 8px}
