@@ -75,7 +75,8 @@
   window.selenaLine = { tag, href, withTag: text => href(text + '\n' + tag) };
 
   document.querySelectorAll('a.js-line').forEach(link => {
-    link.href = href('您好，我想諮詢療程 ' + tag);
+    // 2026-12-05: data-line="friend" 버튼(go/ 한 화면 페이지)은 대화창 대신 친구 추가 링크로 연다
+    link.href = link.dataset.line === 'friend' ? FRIEND_URL : href('您好，我想諮詢療程 ' + tag);
     link.dataset.lineSource = tag;
   });
 
