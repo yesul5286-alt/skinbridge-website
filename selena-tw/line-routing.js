@@ -75,7 +75,7 @@
   // 2026-12-05 출처 기록: LINE 버튼을 누른 순간 꼬리표·utm 을 시트에 남긴다 (손님 화면 변화 없음).
   // LINE 웹훅의 친구 추가·첫 메시지와 시간으로 짝지어 출처를 붙인다. 서버: 셀레나 LINE 출처 Apps Script.
   // 개인 정보는 보내지 않는다 (무작위 클릭 ID, 꼬리표, utm, 페이지 경로, 앱 안 브라우저 종류만).
-  const TRACK_URL = '';
+  const TRACK_URL = 'https://script.google.com/macros/s/AKfycbxE9jqCrYzUS7z_QhO7jRHO6ZtB2lPun_JeKiLP-9IEDHVTIqGv_oK9t-FyX-JyLfZJhw/exec';
   if (TRACK_URL) {
     const ua = navigator.userAgent || '';
     const app = /FBAN|FBAV|FB_IAB/.test(ua) ? 'FB' : /Instagram/.test(ua) ? 'IG' : /Line\//.test(ua) ? 'LINE' : /Barcelona|Threads/.test(ua) ? 'TH' : '';
