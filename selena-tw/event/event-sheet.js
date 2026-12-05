@@ -71,7 +71,7 @@
   function onPosters() {
     if (!posters) return false;
     var r = posters.getBoundingClientRect(), vh = window.innerHeight;
-    return r.top < vh * 0.85 && r.bottom > vh * 0.15;
+    return r.top < vh * 0.5 && r.bottom > vh * 0.3;
   }
   document.querySelectorAll('[data-poster-group]').forEach(function (b) {
     b.addEventListener('click', function () { if (shown) hide(); });
