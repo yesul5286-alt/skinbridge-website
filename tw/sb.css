@@ -1890,3 +1890,29 @@ body.h4page .hd{display:none}
 .dd-feat[hidden]{display:none}
 /* 비제휴 상세 12차: 診所官網 버튼 */
 .dd-btns [hidden]{display:none}
+/* 시안: 位置與交通 카카오맵형 */
+.lc{margin:10px 0 0;background:var(--white);border:1px solid var(--rule)}
+.lc-acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));padding:14px 6px 12px;border-bottom:1px solid var(--rule)}
+.lc-a{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;padding:0;font:inherit;font-size:.74rem;color:var(--ink);text-decoration:none;cursor:pointer}
+.lc-a[hidden]{display:none}
+.lc-o{width:44px;height:44px;border-radius:50%;background:#F3EEEA;display:flex;align-items:center;justify-content:center}
+.lc-o svg,.lc-r>svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.lc-r{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;font-size:.86rem;line-height:1.5}
+.lc-r + .lc-r{border-top:1px solid var(--rule)}
+.lc-r[hidden]{display:none}
+.lc-r>svg{flex:0 0 auto;margin-top:1px;color:var(--muted)}
+.lc-r>div{flex:1;min-width:0}
+.lc-r b{display:block;font-size:.92rem;font-weight:700;color:var(--ink)}
+.lc-r p{margin:2px 0 0}
+.lc-r b[lang=en]{font:600 .95rem/1.4 var(--latin);color:var(--ink)}
+.lc-zh{font-size:.8rem;color:var(--muted)}
+.lc-r small{display:block;margin-top:2px;font-size:.72rem;color:var(--muted)}
+.lc-ko{color:var(--ink)}
+.lc-cp{background:none;border:0;padding:0 0 0 4px;font:inherit;font-size:.76rem;color:var(--muted);text-decoration:underline;text-underline-offset:2px;cursor:pointer;white-space:nowrap}
+.lc-st{display:flex;flex-wrap:wrap;align-items:center;gap:4px;margin-top:6px!important;font-size:.8rem;color:var(--ink)}
+.lc-st[hidden]{display:none}
+.lc-st span{margin-left:2px}
+.lc-ln{font-style:normal;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--lc);color:#fff;font-size:.68rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;line-height:1}
+.lc-ln.lt{color:#2B2100}
+.lc-u{color:#1F5FBF;text-decoration:none;word-break:break-all}
+.lc + .dd-pr,.lc + .dd-rsv{margin-top:24px}
