@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@300;400;500&family=Noto+Serif+TC:wght@500;600;700&family=Libre+Caslon+Text&family=Montserrat:wght@400;500;700&family=Playfair+Display:ital,wght@1,500&display=swap">
-<link rel="stylesheet" href="/tw/sb.css?v=202612041900">
+<link rel="stylesheet" href="/tw/sb.css?v=202612051200">
 </head>
 <body>
 <header class="hd">
@@ -722,6 +722,28 @@ function ddHours(h, lunch){
   if (lunch) parts.push("午休 " + lunch.replace("-", "–"));
   return { main: main.replace("-", "–⁠"), sub: parts.join(" · ") };
 }
+const LC_IC = {
+  route:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.3"/></svg>`,
+  copy:`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></svg>`,
+  web:`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.5 5.2 3.5 8.5s-1.1 6.1-3.5 8.5c-2.4-2.4-3.5-5.2-3.5-8.5s1.1-6.1 3.5-8.5Z"/></svg>`,
+  share:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V4M8 8l4-4 4 4"/><path d="M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7"/></svg>`,
+  ko:`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7.5 9.5h4M9.5 9.5v4M14.5 9v5.5M14.5 11.5h2"/></svg>`
+};
+const LC_LINE = {"1":"#0052A4","2":"#00A84D","3":"#EF7C1C","4":"#00A5DE","5":"#996CAC","6":"#CD7C2F","7":"#747F00","8":"#E6186C","9":"#BDB092","水仁盆唐":"#F5A200","新盆唐":"#D4003B","京義中央":"#77C4A3","機場鐵路":"#0090D2"};
+const LC_LIGHT = new Set(["9", "水仁盆唐", "京義中央"]);
+let nearP = null;
+function ddSt(r){
+  const el = document.getElementById("ddSt");
+  if (!el || el.dataset.st !== r[0] || !el.hidden) return;
+  if (!nearP) nearP = fetch("/tw/data/near.json?v=1").then(x => x.json()).catch(() => null);
+  nearP.then(n => {
+    const v = n && n[r[0]], e = document.getElementById("ddSt");
+    if (!v || !e || e.dataset.st !== r[0]) return;
+    const [name, lines, m] = v;
+    e.innerHTML = lines.map(l => `<i class="lc-ln${LC_LIGHT.has(l) ? " lt" : ""}" style="--lc:${LC_LINE[l] || "#888"}">${/^\d$/.test(l) ? l : esc(l)}</i>`).join("") + `<span>${esc(name)}・步行約 ${Math.max(1, Math.round(m / 75))} 分鐘</span>`;
+    e.hidden = false;
+  });
+}
 const DD_IC = {
   pin:`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21Z"/><circle cx="12" cy="9.8" r="2.3"/></svg>`,
   clock:`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>`,
@@ -755,8 +777,16 @@ function viewDir(r){
     <h3 class="sub-h dd-sh">診療時間</h3>
     ${hl ? hrsList(hl) + (r[14] ? `<p class="note">午休 ${esc(String(r[14]).replace("-", "–"))}</p>` : "") : `<p class="note">尚無診療時間資料，請向診所確認。</p>`}
     <h3 class="sub-h dd-sh">位置與交通</h3>
-    ${st ? `<p class="d2-st">${DD_IC.train}<span>${esc(st)}</span></p>` : ""}
-    <div class="addr dd-ad"><div class="dd-al"><b>首爾 ${esc(DIR.gu[gi])}${dongZh && dongZh !== r[3] ? " " + esc(dongZh) : ""}</b>${r[18] ? `<p class="dd-ae" lang="en">${esc(r[18])}</p>` : ""}<p class="dd-ak"><small>韓文地址・可給司機看</small><span lang="ko">${esc(addr)}</span></p></div><span class="dd-btns"><button type="button" class="copy" data-copy="${esc(addr)}">複製韓文</button><a class="copy" href="${map}" target="_blank" rel="noopener">地圖 ↗</a><a class="copy" id="ddWeb" data-web="${esc(id)}" href="#" target="_blank" rel="noopener nofollow" hidden>診所官網 ↗</a></span></div>
+    <div class="lc">
+      <div class="lc-acts">
+        <a class="lc-a" href="${map}" target="_blank" rel="noopener"><span class="lc-o">${LC_IC.route}</span><span class="lc-t">地圖</span></a>
+        <button type="button" class="lc-a" data-copy="${esc(addr)}"><span class="lc-o">${LC_IC.copy}</span><span class="lc-t">複製韓文</span></button>
+        <button type="button" class="lc-a" data-dshare="${esc(id)}" aria-label="分享這間診所"><span class="lc-o">${LC_IC.share}</span><span class="lc-t">分享</span></button>
+      </div>
+      <div class="lc-r">${DD_IC.pin}<div>${r[18] ? `<b lang="en">${esc(r[18])}</b><p class="lc-zh">` : `<b>`}首爾 ${esc(DIR.gu[gi])}${dongZh && dongZh !== r[3] ? " " + esc(dongZh) : ""}${r[18] ? `</p>` : `</b>`}<p class="lc-st" id="ddSt" data-st="${esc(id)}"${st ? "" : " hidden"}>${st ? esc(st) : ""}</p></div></div>
+      <div class="lc-r">${LC_IC.ko}<div><p lang="ko" class="lc-ko">${esc(addr)} <button type="button" class="lc-cp" data-copy="${esc(addr)}">複製</button></p><small>韓文地址・可給司機看</small></div></div>
+      <div class="lc-r" id="ddWebRow" hidden>${LC_IC.web}<div><a class="lc-u" id="ddWeb" data-web="${esc(id)}" href="#" target="_blank" rel="noopener nofollow">診所官網</a></div></div>
+    </div>
     <div id="ddPr" class="dd-pr" data-pr="${esc(id)}" hidden></div>
     <section class="dd-rsv" aria-labelledby="ddRsv">
       <p class="dd-k">SKINB.&nbsp;&nbsp;RESERVATION SERVICE<i aria-hidden="true"></i></p>
@@ -770,7 +800,7 @@ function viewDir(r){
         return `<a class="dd-pc" href="#c-${esc(c.id)}"><div class="dd-pc-im">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : `<span>${esc(c.name)}</span>`}</div>
         <div class="dd-pc-b"><div><b>${esc(c.name)}</b><small>${(c.concerns || []).length ? c.concerns.slice(0, 3).map(x => `<span class="dd-nw">${esc(x)}</span>`).join(" · ") : esc(c.area || "")}</small></div><i aria-hidden="true">→</i></div></a>`; }).join("")}</div>
     </section>` : ""}
-    <p class="dir-src">資料來源：健康保險審查評價院（HIRA）醫療機構公開資料、韓國保健產業振興院（KHIDI）外國人患者機構名單、診所官網</p>
+    <p class="dir-src">資料來源：健康保險審查評價院（HIRA）醫療機構公開資料、韓國保健產業振興院（KHIDI）外國人患者機構名單、診所官網、首爾市地鐵車站公開資料</p>
   </article>`;
 }
 /* 2026-12-04 비제휴 '參考價格': 병원 홈페이지 가격만. 가격 비교표·最低價 표현 없음 */
@@ -812,6 +842,8 @@ function ddWeb(r){
     const a = document.getElementById("ddWeb"), url = u && u[r[0]];
     if (!a || a.dataset.web !== r[0] || !url || !/^https?:\/\//i.test(url)) return;
     a.href = url; a.hidden = false;
+    a.textContent = url.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/$/, "");
+    const w = document.getElementById("ddWebRow"); if (w) w.hidden = false;
   });
 }
 /* 2026-12-04 외국인환자 유치의료기관(정부 등록) 배지: 공공 명단과 이름이 정확히 한 곳만 맞는 병원만 */
@@ -1614,7 +1646,7 @@ function route(){
   setupHomeCarousel();
   const fab = nav === "home" && document.querySelector(".home4 .hx-fab");
   if (fab) { const fu = () => { const y = scrollY, end = y + innerHeight >= document.documentElement.scrollHeight - 140; fab.classList.toggle("sm", y > 160 && !end); }; window.onscroll = fu; fu(); }
-  if (h.startsWith("d-") && DIR) { const r = dirRowOf(h.slice(2)); if (r) { ddPhoto(r); ddPrice(r); ddGov(r); ddWeb(r); ddBarWatch(); } }
+  if (h.startsWith("d-") && DIR) { const r = dirRowOf(h.slice(2)); if (r) { ddPhoto(r); ddPrice(r); ddGov(r); ddWeb(r); ddSt(r); ddBarWatch(); } }
 }
 
 /* ===== 가로로 긴 줄: 스크롤바 대신 좌우 화살표 ===== */
@@ -1767,8 +1799,8 @@ document.addEventListener("click", e => {
     return;
   }
   if (t.dataset.copy) {   /* 2026-12-02: 원래 글자로 되돌리고, 복사 실패는 실패로 표시 */
-    const label = t.dataset.copyLabel || (t.dataset.copyLabel = t.textContent);
-    const done = ok => { clearTimeout(t._copyTimer); t.textContent = ok ? "已複製" : "複製失敗，請手動複製"; t._copyTimer = setTimeout(() => { t.textContent = label; }, 1800); };
+    const tl = t.querySelector(".lc-t") || t, label = t.dataset.copyLabel || (t.dataset.copyLabel = tl.textContent);
+    const done = ok => { clearTimeout(t._copyTimer); tl.textContent = ok ? "已複製" : (tl === t ? "複製失敗，請手動複製" : "請手動複製"); t._copyTimer = setTimeout(() => { tl.textContent = label; }, 1800); };
     try { navigator.clipboard.writeText(t.dataset.copy).then(() => done(true), () => done(false)); } catch (_) { done(false); }
     return;
   }
