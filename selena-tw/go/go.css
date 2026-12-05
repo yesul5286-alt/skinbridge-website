@@ -97,3 +97,15 @@ body{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;-w
 .framed{display:block;margin:26px 2px 22px;padding:10px;background:#0b0d10;border:1px solid var(--gold);box-shadow:0 0 0 4px var(--ink),0 0 0 5px var(--line),0 14px 30px rgba(0,0,0,.45)}
 .framed img{display:block;width:100%;height:auto}
 .framed:active{filter:brightness(.97)}
+/* 원장 카드 (2026-12-05) */
+.doc{display:flex;gap:14px;align-items:center;margin-top:18px;background:var(--ink2);border:1px solid var(--line)}
+.doc img{flex:none;width:40%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.doc>div{padding:12px 12px 12px 0}
+.doc-tag{display:inline-block;font-size:11px;letter-spacing:.08em;color:var(--gold2);border:1px solid var(--gold);padding:3px 7px;margin-bottom:9px}
+.doc b{display:block;font-family:'Noto Serif TC',serif;font-size:17px;line-height:1.5}
+.doc-sub{display:block;margin-top:7px;font-size:12.5px;line-height:1.5;color:var(--sub)}
+/* 주사탑 */
+.tower{margin:0 0 16px;border:1px solid var(--line);background:var(--ink2)}
+.tower img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.tower figcaption{padding:12px 14px;font-size:12.5px;color:var(--sub);line-height:1.5}
+.tower b{display:block;font-family:'Noto Serif TC',serif;font-size:16px;color:var(--txt);margin-bottom:2px}
