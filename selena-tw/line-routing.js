@@ -71,4 +71,31 @@
     link.href = href('您好，我想諮詢療程 ' + tag);
     link.dataset.lineSource = tag;
   });
+
+  // 2026-12-05 출처 기록: LINE 버튼을 누른 순간 꼬리표·utm 을 시트에 남긴다 (손님 화면 변화 없음).
+  // LINE 웹훅의 친구 추가·첫 메시지와 시간으로 짝지어 출처를 붙인다. 서버: 셀레나 LINE 출처 Apps Script.
+  // 개인 정보는 보내지 않는다 (무작위 클릭 ID, 꼬리표, utm, 페이지 경로, 앱 안 브라우저 종류만).
+  const TRACK_URL = '';
+  if (TRACK_URL) {
+    const ua = navigator.userAgent || '';
+    const app = /FBAN|FBAV|FB_IAB/.test(ua) ? 'FB' : /Instagram/.test(ua) ? 'IG' : /Line\//.test(ua) ? 'LINE' : /Barcelona|Threads/.test(ua) ? 'TH' : '';
+    const send = () => {
+      const data = JSON.stringify({
+        id: (Math.random().toString(36).slice(2, 10) + '00000000').slice(0, 8),
+        tag,
+        us: params.get('utm_source') || '', um: params.get('utm_medium') || '',
+        uc: params.get('utm_campaign') || '', ut: content,
+        pg: location.pathname + (params.has('preview') ? ' (preview)' : ''),
+        app
+      });
+      const url = TRACK_URL + '?t=c';
+      try {
+        if (navigator.sendBeacon && navigator.sendBeacon(url, new Blob([data], { type: 'text/plain' }))) return;
+      } catch (_) { /* 아래 방법으로 */ }
+      try { fetch(url, { method: 'POST', body: data, mode: 'no-cors', keepalive: true }); } catch (_) { /* 기록 실패는 무시 */ }
+    };
+    document.addEventListener('click', e => {
+      if (e.target.closest && e.target.closest('a.js-line')) send();
+    }, true);
+  }
 })();
