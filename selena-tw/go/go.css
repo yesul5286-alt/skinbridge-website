@@ -92,3 +92,4 @@ body{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;-w
 .cta a.js-line:active{transform:translateY(1px);filter:brightness(.95)}
 .cta a.js-line svg{width:26px;height:26px;flex:none}
 .cta .hint{margin-top:7px;font-size:12.5px;line-height:1.5;text-align:center;color:var(--sub)}
+.why-poster{margin-top:16px;margin-bottom:0}
