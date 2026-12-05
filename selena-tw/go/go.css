@@ -34,3 +34,6 @@ body{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;-w
 .rel-note{margin-top:8px;font-size:11.5px;line-height:1.5;color:rgba(255,255,255,.62)}
 .foot{margin-top:0;padding:14px 16px 8px}
 .rel-h2b{margin-top:18px}
+.lift-poster{display:block;border-radius:10px;overflow:hidden;border:1px solid rgba(255,255,255,.14)}
+.lift-poster img{display:block;width:100%;height:auto}
+.rel-lift+.rel{padding-top:10px}
