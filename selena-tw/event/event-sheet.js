@@ -17,8 +17,9 @@
   pill.type = 'button';
   pill.className = 'es-reopen';
   pill.hidden = true;
-  pill.setAttribute('aria-label', '再次查看 11 月活動');
-  pill.innerHTML = '<span class="es-dot" aria-hidden="true"></span>11 月活動 <span class="es-n">' + rail.children.length + '</span><span class="es-up" aria-hidden="true">↑</span>';
+  var label = sheet.getAttribute('aria-label') || '本月活動'; // 「12 月活動」 — build.py 가 달마다 넣는다
+  pill.setAttribute('aria-label', '再次查看 ' + label);
+  pill.innerHTML = '<span class="es-dot" aria-hidden="true"></span>' + label + ' <span class="es-n">' + rail.querySelectorAll('.es-card:not(.es-trust)').length + '</span><span class="es-up" aria-hidden="true">↑</span>';
   sheet.parentNode.insertBefore(pill, sheet.nextSibling);
   function pillOn(on) {
     if (on) { pill.hidden = false; requestAnimationFrame(function () { pill.classList.add('is-on'); }); }
@@ -60,6 +61,9 @@
   });
   sheet.querySelector('[data-es-close]').addEventListener('click', hide);
   pill.addEventListener('click', show);
+  // 마지막 「我們的承諾」 카드는 같은 페이지의 신뢰 블록(#trust)으로 가므로 창을 닫아 가리지 않게 한다
+  var tc = rail.querySelector('.es-trust');
+  if (tc) tc.addEventListener('click', hide);
 
   // 첫 화면(.hero)을 지나면 올라오고, 안 내려도 8초 뒤에는 올라온다
   var hero = document.querySelector('.hero');

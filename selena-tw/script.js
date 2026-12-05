@@ -38,38 +38,10 @@ document.querySelectorAll('[data-copy]').forEach(btn=>{
 });
 
 const posterGroups = [
-  {
-    title:'肌膚精選',
-    slides:[
-      {src:'assets/nov-skin-01.webp', title:'喬雅露 JUVELOOK'},
-      {src:'assets/nov-skin-03.webp', title:'Meister of JUVELOOK'},
-      {src:'assets/nov-skin-02.webp', title:'11 月肌膚精選'}
-    ]
-  },
-  {
-    title:'拉提精選',
-    slides:[
-      {src:'assets/nov-lifting-01.webp', title:'海芙電波 VOLNEWMER'},
-      {src:'assets/nov-lifting-03.webp', title:'音波？電波？怎麼選？'},
-      {src:'assets/nov-lifting-02.webp', title:'11 月拉提精選'}
-    ]
-  },
-  {
-    title:'秋季肌膚管理',
-    slides:[
-      {src:'assets/nov-autumn-01.jpg', title:'秋季肌膚管理計劃'},
-      {src:'assets/nov-autumn-02.jpg', title:'秋季熱門組合'},
-      {src:'assets/nov-autumn-03.jpg', title:'來院資訊與預約方式'}
-    ]
-  },
-  {
-    title:'秋季皮膚改善計劃',
-    slides:[
-      {src:'assets/nov-care-01.jpg', title:'11 月秋季皮膚改善計劃'},
-      {src:'assets/nov-care-02.jpg', title:'全臉黃金微針・喬雅露'},
-      {src:'assets/nov-care-03.jpg', title:'組合方案與麗珠蘭'}
-    ]
-  }
+  { title:'聖誕 GIFT 優惠', slides:[ {src:'assets/dec-xmas.webp', title:'12 月 Selena 聖誕 GIFT 優惠活動'} ] },
+  { title:'POTENZA 黃金微針', slides:[ {src:'assets/dec-potenza.webp', title:'POTENZA 黃金微針'} ] },
+  { title:'蜜光肌活動', slides:[ {src:'assets/dec-honey.webp', title:'女神歸還 蜜光肌膚優惠（含稅）'} ] },
+  { title:'雷射除毛', slides:[ {src:'assets/dec-hair.webp', title:'Apogee Plus 雷射除毛'} ] }
 ];
 
 const posterDialog = document.querySelector('#posterDialog');
