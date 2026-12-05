@@ -93,3 +93,7 @@ body{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;-w
 .cta a.js-line svg{width:26px;height:26px;flex:none}
 .cta .hint{margin-top:7px;font-size:12.5px;line-height:1.5;text-align:center;color:var(--sub)}
 .why-poster{margin-top:16px;margin-bottom:0}
+/* 밝은 포스터 액자 (A안): 먹색 여백 + 금색 가는 테두리 + 위아래 숨 쉴 공간 */
+.framed{display:block;margin:26px 2px 22px;padding:10px;background:#0b0d10;border:1px solid var(--gold);box-shadow:0 0 0 4px var(--ink),0 0 0 5px var(--line),0 14px 30px rgba(0,0,0,.45)}
+.framed img{display:block;width:100%;height:auto}
+.framed:active{filter:brightness(.97)}
