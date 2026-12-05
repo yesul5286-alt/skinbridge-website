@@ -43,7 +43,8 @@ const posterGroups = [
   { title:'蜜光肌活動', slides:[ {src:'assets/dec-honey.webp', title:'女神歸還 蜜光肌膚優惠（含稅）'} ] },
   { title:'雷射除毛', slides:[ {src:'assets/dec-hair.webp', title:'Apogee Plus 雷射除毛'} ] },
   { title:'ONDA 拉提', slides:[ {src:'assets/dec-onda-01.webp', title:'ONDA LIFTING 韓式精緻輪廓管理'}, {src:'assets/dec-onda-02.webp', title:'精準分析・客製化拉提'}, {src:'assets/dec-onda-03.webp', title:'ONDA COLLECTION 12 月限定'} ] },
-  { title:'麗珠蘭・喬雅露', slides:[ {src:'assets/dec-rejuran.webp', title:'麗珠蘭黑盒 2cc + LDM 5 分鐘'}, {src:'assets/dec-juvelook.webp', title:'Juvelook Skin 2cc + LDM 5 分鐘'} ] }
+  { title:'麗珠蘭黑盒', slides:[ {src:'assets/dec-rejuran.webp', title:'麗珠蘭黑盒 2cc + LDM 5 分鐘'} ] },
+  { title:'喬雅露 Juvelook', slides:[ {src:'assets/dec-juvelook.webp', title:'Juvelook Skin 2cc + LDM 5 分鐘'} ] }
 ];
 
 const posterDialog = document.querySelector('#posterDialog');
