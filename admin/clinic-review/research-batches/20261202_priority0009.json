@@ -1,0 +1,1989 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0009",
+  "selection_mode": "hira_homepage_direct_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 30,
+    "website_verified": 30,
+    "website_candidates": 0,
+    "hours_verified": 21,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "HIRA-registered homepage URL fetched directly (robots.txt and DNS checked); clinic name plus phone or road address found on the clinic's own page. Only verified_direct results from homepage-scout-results/hira-verify-20261202.json and hira-verify-rest-20261202.json. Hours, services, Instagram and photo not yet researched. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 411,
+      "clinic_id": "984fba58",
+      "clinic_name": "릴리브의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-2138-2775",
+        "address": "서울특별시 강남구 논현로 842, 압구정빌딩 6층 (신사동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.relieveclinic.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.relieveclinic.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:30-20:30",
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://www.relieveclinic.co.kr/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 438,
+      "clinic_id": "26f65c6d",
+      "clinic_name": "메이드유의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-547-4711",
+        "address": "서울특별시 강남구 강남대로 516, 제아메디컬빌딩 2, 3, 4층 (논현동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.madeu.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.madeu.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "http://www.madeu.co.kr/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 442,
+      "clinic_id": "e93be977",
+      "clinic_name": "메종피브의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-515-9590",
+        "address": "서울특별시 강남구 도산대로 428, 5층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.maisonpiv.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.maisonpiv.com/ko",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 453,
+      "clinic_id": "ec8ec5b5",
+      "clinic_name": "모델로피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-591-5851",
+        "address": "서울특별시 강남구 압구정로60길 21, 분더샵 청담A N관 5층 (청담동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.modelo.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "http://www.modelo.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-19:00",
+          "",
+          "09:30-20:00",
+          "09:30-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "http://www.modelo.co.kr/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 454,
+      "clinic_id": "8a95c7c1",
+      "clinic_name": "모두모의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-591-9559",
+        "address": "서울특별시 강남구 강남대로 584, 성일빌딩 5층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://mdmclinic.com/",
+        "candidate_url": null,
+        "evidence_url": "https://mdmclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 456,
+      "clinic_id": "47e5a554",
+      "clinic_name": "모리브의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-6083-6318",
+        "address": "서울특별시 강남구 도산대로 106, BK성형외과 9,10층 (논현동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.moliv.clinic/ko",
+        "candidate_url": null,
+        "evidence_url": "https://www.moliv.clinic/ko",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:00-18:00",
+          "09:00-18:00",
+          "",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-18:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "접수 마감 17:30",
+        "evidence_url": "https://www.moliv.clinic/ko/location",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 459,
+      "clinic_id": "e7ca94d2",
+      "clinic_name": "모리치피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-518-6888",
+        "address": "서울특별시 강남구 논현로175길 6, 2층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://richhair.com/",
+        "candidate_url": null,
+        "evidence_url": "http://richhair.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 461,
+      "clinic_id": "4607b79c",
+      "clinic_name": "모모성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "1566-4766",
+        "address": "서울특별시 강남구 압구정로 124, 지하1층~4층 (신사동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://momoprs.com/",
+        "candidate_url": null,
+        "evidence_url": "https://momoprs.com/ko/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://momoprs.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 484,
+      "clinic_id": "64b9b926",
+      "clinic_name": "무이성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-6205-9991",
+        "address": "서울특별시 강남구 강남대로 406, GLASS TOWER 9층 901호 (역삼동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.mooips.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.mooips.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://www.mooips.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 509,
+      "clinic_id": "061f9a72",
+      "clinic_name": "미인피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-594-3375",
+        "address": "서울특별시 강남구 압구정로 461, 210호 (청담동, 네이처 포엠)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.meinclinic.com/",
+        "candidate_url": null,
+        "evidence_url": "http://www.meinclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 524,
+      "clinic_id": "d1ac1483",
+      "clinic_name": "바바성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-6207-8570",
+        "address": "서울특별시 강남구 강남대로 498, 명성빌딩 4~6층 (논현동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://vavaps.com/",
+        "candidate_url": null,
+        "evidence_url": "https://vavaps.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://vavaps.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 531,
+      "clinic_id": "57386a16",
+      "clinic_name": "바탕성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-517-5953",
+        "address": "서울특별시 강남구 강남대로 476, (논현동, 7층)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.batangps.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.batangps.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 541,
+      "clinic_id": "89df55f3",
+      "clinic_name": "밸런스랩의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "1661-8581",
+        "address": "서울특별시 강남구 도산대로 109, 동원빌딩 3,4층 (신사동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://balancelab.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://balancelab.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:30",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "http://balancelab.kr/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 555,
+      "clinic_id": "18fdfe44",
+      "clinic_name": "벧엘피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-532-3110",
+        "address": "서울특별시 강남구 봉은사로 310, 5층 (역삼동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://bethelskin.com/",
+        "candidate_url": null,
+        "evidence_url": "http://bethelskin.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          null,
+          "10:00-19:30",
+          null,
+          null,
+          "10:00-19:30",
+          "10:00-14:30",
+          ""
+        ],
+        "lunch": "12:30-14:00",
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "http://bethelskin.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 561,
+      "clinic_id": "ae6bd551",
+      "clinic_name": "보나성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-593-0133",
+        "address": "서울특별시 강남구 논현로 831, 5층 502호 (신사동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.bonaclinic.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.bonaclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          null
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "http://www.bonaclinic.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 589,
+      "clinic_id": "ea1d0057",
+      "clinic_name": "비러브드청담의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-511-7588",
+        "address": "서울특별시 강남구 도산대로 428, 6층 (청담동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://belovedclinic.com/",
+        "candidate_url": null,
+        "evidence_url": "https://belovedclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": "14:00-15:00",
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://belovedclinic.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 595,
+      "clinic_id": "aa664f0a",
+      "clinic_name": "비앤영의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "02-593-1003",
+        "address": "서울특별시 강남구 강남대로 406, GLASS TOWER 6층 (역삼동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://beandyoung.com/",
+        "candidate_url": null,
+        "evidence_url": "http://beandyoung.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "http://beandyoung.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 606,
+      "clinic_id": "c5fd2449",
+      "clinic_name": "비포성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "02-3446-7200",
+        "address": "서울특별시 강남구 도산대로 406, 청담퍼스트타워 3층 (청담동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.befor.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "http://www.befor.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-15:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": "http://www.befor.co.kr/info/info2.php",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 607,
+      "clinic_id": "856de620",
+      "clinic_name": "뽀드베베의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-544-6761",
+        "address": "서울특별시 강남구 강남대로 598, 7층 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.podbebe.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "http://www.podbebe.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 611,
+      "clinic_id": "d9f91730",
+      "clinic_name": "사이성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-512-4647",
+        "address": "서울특별시 강남구 논현로 841, 제이비 미소 빌딩 3층 308호,309호 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.saips.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.saips.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": "https://www.saips.co.kr/about",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 617,
+      "clinic_id": "3f796620",
+      "clinic_name": "삼성비앤에스의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "대치동",
+        "phone": "02-501-4341",
+        "address": "서울특별시 강남구 테헤란로 514, 삼흥2빌딩 9층 (대치동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://bnsclinic.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://bnsclinic.co.kr/ko/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 618,
+      "clinic_id": "9c3a2851",
+      "clinic_name": "삼성웰니스앤더마의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "삼성동",
+        "phone": "02-565-6944",
+        "address": "서울특별시 강남구 삼성로92길 29, 도일빌딩 6층 (삼성동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://wndclinic.com/",
+        "candidate_url": null,
+        "evidence_url": "https://wndclinic.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          null,
+          null,
+          null,
+          "10:30-19:30",
+          null,
+          "10:30-16:30",
+          "10:30-14:30"
+        ],
+        "lunch": "13:30-14:30",
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://wndclinic.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 644,
+      "clinic_id": "a93de9d8",
+      "clinic_name": "설레임의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "511-7674",
+        "address": "서울특별시 강남구 강남대로 376, 11층 (역삼동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.gangnamskin.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.gangnamskin.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 656,
+      "clinic_id": "3f417d77",
+      "clinic_name": "세진성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-514-2741",
+        "address": "서울특별시 강남구 언주로172길 30, 5층 (신사동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.sejinps.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.sejinps.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 657,
+      "clinic_id": "0976397f",
+      "clinic_name": "세진피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "02-515-2741",
+        "address": "서울특별시 강남구 언주로172길 30, 3,4 층 (신사동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.sejinskin.com/",
+        "candidate_url": null,
+        "evidence_url": "http://www.sejinskin.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-20:00",
+          null,
+          "10:00-20:00",
+          "10:00-19:00",
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "http://www.sejinskin.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 658,
+      "clinic_id": "0f0801d4",
+      "clinic_name": "세현성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "신사동",
+        "phone": "540-4077",
+        "address": "서울특별시 강남구 압구정로36길 12, 메디컬뱅크 401,402호 (신사동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.sh-clinic.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.sh-clinic.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-18:00",
+          "",
+          "10:00-18:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://www.sh-clinic.co.kr/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 688,
+      "clinic_id": "7cd9c3cc",
+      "clinic_name": "슈리링의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "역삼동",
+        "phone": "070-8648-0844",
+        "address": "서울특별시 강남구 강남대로 438, 스타플렉스 301호 (역삼동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://shuriring.com/",
+        "candidate_url": null,
+        "evidence_url": "https://shuriring.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-21:00",
+          null,
+          "10:00-21:00",
+          null,
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-19:00"
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://shuriring.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 692,
+      "clinic_id": "f20ad536",
+      "clinic_name": "스마트맨의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "청담동",
+        "phone": "586-5861",
+        "address": "서울특별시 강남구 도산대로 419, 305호 (청담동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.smartmc.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.smartmc.co.kr/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-14:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "http://www.smartmc.co.kr/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 693,
+      "clinic_id": "d53810ac",
+      "clinic_name": "스웨이성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-547-1244",
+        "address": "서울특별시 강남구 강남대로 518, 6층 (논현동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.swayps.com/",
+        "candidate_url": null,
+        "evidence_url": "https://www.swayps.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:30",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "http://www.swayps.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 703,
+      "clinic_id": "0937e92c",
+      "clinic_name": "스테디성형외과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-547-7880",
+        "address": "서울특별시 강남구 봉은사로 111, (대장상9층)표기8층 (논현동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://steadyps.com/",
+        "candidate_url": null,
+        "evidence_url": "https://steadyps.com/",
+        "discovery_source": "HIRA registered hospUrl (data.go.kr 15001698)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "2026-11-13 공식 홈페이지에서 확인한 시간(Skinbridge 名錄 기록)",
+        "evidence_url": "https://steadyps.com/",
+        "checked": "2026-11-13"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}

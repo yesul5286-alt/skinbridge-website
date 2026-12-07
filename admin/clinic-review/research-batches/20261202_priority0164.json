@@ -1,0 +1,551 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0164",
+  "selection_mode": "web_search_homepage_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 8,
+    "website_verified": 8,
+    "website_candidates": 0,
+    "hours_verified": 7,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Clinics with no usable HIRA homepage: candidate URLs found by web search (search results used only for discovery), then each candidate fetched directly: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/websearch-verify-other8-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 2713,
+      "clinic_id": "e23a42bb",
+      "clinic_name": "플래티넘의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "잠원동",
+        "phone": "02-516-3570",
+        "address": "서울특별시 서초구 강남대로 589, 멀버리힐스 1동 5층 501, 502호 (잠원동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://derma.platinumclinic.co.kr/about",
+        "candidate_url": "https://derma.platinumclinic.co.kr/about",
+        "evidence_url": "https://derma.platinumclinic.co.kr/about",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "공휴일 휴무",
+        "evidence_url": "https://derma.platinumclinic.co.kr/about",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2715,
+      "clinic_id": "6c7162f5",
+      "clinic_name": "피네의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "잠원동",
+        "phone": "02-514-8484",
+        "address": "서울특별시 서초구 강남대로 621, 잠원동 K-TOWER 1(일부), 10층 (잠원동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://thefineclinic.com/en",
+        "candidate_url": "https://thefineclinic.com/en",
+        "evidence_url": "https://thefineclinic.com/en",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "공휴일 10:30-17:00 진료; 마지막 예약 평일 18:00, 토 15:30",
+        "evidence_url": "https://thefineclinic.com/en",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2716,
+      "clinic_id": "63108682",
+      "clinic_name": "피어봄의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "방배동",
+        "phone": "1577-8346",
+        "address": "서울특별시 서초구 동작대로 132, 6층 (방배동, 안석빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://sc.pieobom.com/",
+        "candidate_url": "http://sc.pieobom.com/",
+        "evidence_url": "http://sc.pieobom.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-15:00",
+          ""
+        ],
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "공휴일 휴진",
+        "evidence_url": "http://sc.pieobom.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2719,
+      "clinic_id": "c1b6c84e",
+      "clinic_name": "핑슬림의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "양재동",
+        "phone": "554-1969",
+        "address": "서울특별시 서초구 강남대로 212, 8층 (양재동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.pingclinic.kr/",
+        "candidate_url": "https://www.pingclinic.kr/",
+        "evidence_url": "https://www.pingclinic.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "",
+          "10:00-21:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": "13:00-14:00; 금 브레이크타임 17:00-17:30",
+        "notes": "금 야간진료, 예약제",
+        "evidence_url": "https://www.pingclinic.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2723,
+      "clinic_id": "3bd6ff26",
+      "clinic_name": "하이맵의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "02-6232-7582",
+        "address": "서울특별시 서초구 서초대로 320, 하림인터내셔날빌딩 201호 (서초동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://himapclinic.com/",
+        "candidate_url": "https://himapclinic.com/",
+        "evidence_url": "https://himapclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:00-18:00",
+          "09:00-18:00",
+          "",
+          "09:00-18:00",
+          "09:00-18:00",
+          "09:00-16:00",
+          ""
+        ],
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "공휴일 휴진",
+        "evidence_url": "https://himapclinic.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2726,
+      "clinic_id": "1c333aa1",
+      "clinic_name": "한미인(韓美人)의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "02-532-6485",
+        "address": "서울특별시 서초구 서초대로73길 7, 우송빌딩 4층, 5층 (서초동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.hanmiin.kr/",
+        "candidate_url": "https://www.hanmiin.kr/",
+        "evidence_url": "https://www.hanmiin.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "수·일 휴진, 수·일이 아닌 공휴일은 정상진료(설·추석 연휴 제외)",
+        "evidence_url": "https://www.hanmiin.kr/?idx=c5dc37616ee031/c5dc37639ee040/c5e436cff51569",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2728,
+      "clinic_id": "4ea5f2a1",
+      "clinic_name": "해피스타의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "방배동",
+        "phone": "02-511-1266",
+        "address": "서울특별시 서초구 서초대로 3-4, 3층 (방배동, 방배디오슈페리움1)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.dryi.co.kr/",
+        "candidate_url": "http://www.dryi.co.kr/",
+        "evidence_url": "http://www.dryi.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2731,
+      "clinic_id": "2f96e303",
+      "clinic_name": "헤어온의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "02-6956-1010",
+        "address": "서울특별시 서초구 강남대로 373, 홍우빌딩 3층 일부호 (서초동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://haironclinic.com/",
+        "candidate_url": "https://www.haironclinic.com/",
+        "evidence_url": "https://haironclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-15:00",
+          null
+        ],
+        "lunch": "14:00-15:00",
+        "notes": null,
+        "evidence_url": "https://haironclinic.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}

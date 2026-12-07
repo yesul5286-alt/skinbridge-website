@@ -1,0 +1,815 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0132",
+  "selection_mode": "web_search_homepage_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 12,
+    "website_verified": 12,
+    "website_candidates": 0,
+    "hours_verified": 7,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Clinics with no usable HIRA homepage: candidate URLs found by web search (search results used only for discovery), then each candidate fetched directly: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/websearch-verify-other5-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 3219,
+      "clinic_id": "e6e2945d",
+      "clinic_name": "코코의원",
+      "db_reference": {
+        "district_zh": "龍山區",
+        "dong": "한남동",
+        "phone": "02-476-7004",
+        "address": "서울특별시 용산구 이태원로36길 3, 4층 (한남동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://cococlinic.kr/",
+        "candidate_url": "https://cococlinic.kr/",
+        "evidence_url": "https://cococlinic.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "13:00-21:00",
+          "",
+          "10:00-19:00",
+          "13:00-21:00",
+          "10:00-16:00",
+          "10:00-16:00"
+        ],
+        "lunch": null,
+        "notes": "화·금 야간진료; 수요일 휴진; 공휴일도 진료; 마지막 접수 종료 1시간 30분 전",
+        "evidence_url": "https://cococlinic.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3222,
+      "clinic_id": "7962f34d",
+      "clinic_name": "피엘의원",
+      "db_reference": {
+        "district_zh": "龍山區",
+        "dong": "한강로3가",
+        "phone": "",
+        "address": "서울특별시 용산구 서빙고로 17, 용산센트럴파크해링턴스퀘어 2층 53,54,55,56호 (한강로3가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://pielclinic.co.kr/",
+        "candidate_url": "https://pielclinic.co.kr/",
+        "evidence_url": "https://pielclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3223,
+      "clinic_id": "1f07d230",
+      "clinic_name": "하예의원",
+      "db_reference": {
+        "district_zh": "龍山區",
+        "dong": "한남동",
+        "phone": "02-797-0727",
+        "address": "서울특별시 용산구 독서당로 80, 대정빌딩 1, 2층 (한남동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://hayeclinic.com/",
+        "candidate_url": "https://hayeclinic.com/",
+        "evidence_url": "https://hayeclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "금요일 야간 21시; 공휴일 휴진",
+        "evidence_url": "https://hayeclinic.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3227,
+      "clinic_id": "ba0303e9",
+      "clinic_name": "호수의원",
+      "db_reference": {
+        "district_zh": "龍山區",
+        "dong": "한남동",
+        "phone": "02-792-0506",
+        "address": "서울특별시 용산구 독서당로 85, 3층 (한남동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.hosooclinic.com/home/index.php",
+        "candidate_url": "https://www.hosooclinic.com/",
+        "evidence_url": "https://www.hosooclinic.com/home/index.php",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3332,
+      "clinic_id": "0c87cf27",
+      "clinic_name": "종로연세의원",
+      "db_reference": {
+        "district_zh": "鍾路區",
+        "dong": "종로6가",
+        "phone": "02-745-3388",
+        "address": "서울특별시 종로구 종로 272, 동대문종합시장 신관 7층 (종로6가)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://jongroyonsei.com/ko/",
+        "candidate_url": "https://jongroyonsei.com/ko/",
+        "evidence_url": "https://jongroyonsei.com/ko/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:00-18:00",
+          "09:00-18:30",
+          "09:00-18:00",
+          "09:00-18:30",
+          "09:00-18:00",
+          "09:00-13:30",
+          ""
+        ],
+        "lunch": null,
+        "notes": "화·목 연장진료; 접수는 마감 1시간 전까지",
+        "evidence_url": "https://jongroyonsei.com/ko/map/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3336,
+      "clinic_id": "74aedf6a",
+      "clinic_name": "테라스의원",
+      "db_reference": {
+        "district_zh": "鍾路區",
+        "dong": "홍파동",
+        "phone": "02-6105-0010",
+        "address": "서울특별시 종로구 송월길 99, 상가동 2203~2205호 (홍파동, 경희궁자이 2단지)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://terraceclinic.com/",
+        "candidate_url": "https://terraceclinic.com/",
+        "evidence_url": "https://terraceclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          null,
+          "10:00-19:00",
+          "",
+          "10:00-20:00",
+          null,
+          "10:00-15:00",
+          ""
+        ],
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "월요일(10-20 vs 10-19)·금요일(10-19 vs 10-20) 표기 충돌로 비움; 수요일 정기휴진; 공휴일 휴진, 대체공휴일 정상진료",
+        "evidence_url": "https://terraceclinic.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3339,
+      "clinic_id": "485e9f3c",
+      "clinic_name": "프리미엘의원",
+      "db_reference": {
+        "district_zh": "鍾路區",
+        "dong": "당주동",
+        "phone": "02-6952-0277",
+        "address": "서울특별시 종로구 새문안로3길 15, 동원빌딩 2층 (당주동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://primielclinic.co.kr/",
+        "candidate_url": "https://primielclinic.co.kr/",
+        "evidence_url": "https://primielclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-19:30",
+          "10:30-19:30",
+          "",
+          "10:30-19:30",
+          "10:30-20:30",
+          "10:30-15:00",
+          ""
+        ],
+        "lunch": "14:00-15:00",
+        "notes": "종로(새문안로) 지점; 수요일 휴진; 금요일 20:30까지",
+        "evidence_url": "https://primielclinic.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3404,
+      "clinic_id": "9a67ef6e",
+      "clinic_name": "블리비의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "남대문로2가",
+        "phone": "1833-9941",
+        "address": "서울특별시 중구 남대문로 84, 6층 (남대문로2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://m.velyb.kr/community/community02.php?etc5=%EB%AA%85%EB%8F%99%EC%A0%90",
+        "candidate_url": "https://m.velyb.kr/community/community02.php?etc5=%EB%AA%85%EB%8F%99%EC%A0%90",
+        "evidence_url": "https://m.velyb.kr/community/community02.php?etc5=%EB%AA%85%EB%8F%99%EC%A0%90",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3408,
+      "clinic_id": "9d70425c",
+      "clinic_name": "빛이난다의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동2가",
+        "phone": "02-318-1102",
+        "address": "서울특별시 중구 명동8길 8-9, 2~4층 (명동2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.btnanda.com/en",
+        "candidate_url": "https://www.btnanda.com/en",
+        "evidence_url": "https://www.btnanda.com/en",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-19:30",
+          "10:30-19:30",
+          "",
+          "10:30-19:30",
+          "10:30-19:30",
+          "10:00-14:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "수요일 휴진; 마지막 접수 평일 18:30·토 13:00",
+        "evidence_url": "https://www.btnanda.com/en",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3409,
+      "clinic_id": "77f90b39",
+      "clinic_name": "쁨글로벌의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "남대문로2가",
+        "phone": "02-752-8887",
+        "address": "서울특별시 중구 남대문로 84, 3~5층 (남대문로2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.ppeum16.com/new/main/main.php",
+        "candidate_url": "https://www.ppeum16.com/new/main/main.php",
+        "evidence_url": "https://www.ppeum16.com/new/main/main.php",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3414,
+      "clinic_id": "a0c79b3f",
+      "clinic_name": "세가지소원의원 명동점",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로2가",
+        "phone": "02-778-2500",
+        "address": "서울특별시 중구 명동8가길 33, 3층 (충무로2가)",
+        "partner": "",
+        "hours_source": "visuvisu"
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://twmyeongdong.com/",
+        "candidate_url": "https://twmyeongdong.com/",
+        "evidence_url": "https://twmyeongdong.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-17:00",
+          ""
+        ],
+        "lunch": null,
+        "notes": "화·목 야간 21시; 일요일 정기휴무; 예약 권장",
+        "evidence_url": "https://twmyeongdong.com/layout/basic/sub1_3.html",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3418,
+      "clinic_id": "f594fd14",
+      "clinic_name": "슬림영의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로1가",
+        "phone": "02-318-2350",
+        "address": "서울특별시 중구 명동8나길 9, 명동근린생활시설 4층 (충무로1가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "other",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://slimyoung.co.kr/new2023/",
+        "candidate_url": "https://www.slimyoung.co.kr/",
+        "evidence_url": "https://slimyoung.co.kr/new2023/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}

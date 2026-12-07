@@ -1,0 +1,1865 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0001",
+  "selection_mode": "weighted_priority_full_census",
+  "selection_rules": {
+    "dermatology": 18,
+    "aesthetic_candidate": 8,
+    "plastic_surgery": 4
+  },
+  "collected_at": "2026-12-02",
+  "status": "research_saved_needs_review",
+  "records": [
+    {
+      "row_index": 3347,
+      "clinic_id": "4fc1cac7",
+      "clinic_name": "나음피부과의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "남대문로5가",
+        "phone": "02-6959-7533",
+        "address": "서울특별시 중구 세종대로 13, 화남빌딩 5,6층 (남대문로5가)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA 병원명·주소 확인, 공식 홈페이지 미발견"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3472,
+      "clinic_id": "0b9a1eff",
+      "clinic_name": "권피부과의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "면목동",
+        "phone": "02-493-7653",
+        "address": "서울특별시 중랑구 겸재로 178, 2층 (면목동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA에 병원명·주소·전화만 확인, 공식 홈페이지 링크 미확인"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1771,
+      "clinic_id": "790adcf5",
+      "clinic_name": "구로우태하피부과의원",
+      "db_reference": {
+        "district_zh": "九老區",
+        "dong": "개봉동",
+        "phone": "02-2616-1675",
+        "address": "서울특별시 구로구 남부순환로97길 3, KS프리미어빌딩 401호 (개봉동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA/공공자료에서 위치 확인, 공식 홈페이지 미확인"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1633,
+      "clinic_id": "24c5bf47",
+      "clinic_name": "관악오라클피부과의원",
+      "db_reference": {
+        "district_zh": "冠岳區",
+        "dong": "봉천동",
+        "phone": "02-871-8301",
+        "address": "서울특별시 관악구 관악로 217, 5층 (봉천동, 동진빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA에 병원명·주소·전화만 확인, 공식 홈페이지 링크 미확인"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2801,
+      "clinic_id": "5f437651",
+      "clinic_name": "강피부과의원",
+      "db_reference": {
+        "district_zh": "城北區",
+        "dong": "동선동1가",
+        "phone": "02-3443-1010",
+        "address": "서울특별시 성북구 동소문로20가길 56, 2층 (동선동1가, 명기빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "성북구 강피부과 공식 홈페이지 미확인(다른 병원 URL과 연결 금지)"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2738,
+      "clinic_id": "cf005d3e",
+      "clinic_name": "강태욱피부과의원",
+      "db_reference": {
+        "district_zh": "城東區",
+        "dong": "행당동",
+        "phone": "02-2291-9500",
+        "address": "서울특별시 성동구 행당로 84, 302호 (행당동, 한진종합상가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.ktwskin.com/",
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA에서 강태욱피부과 공식 URL 표기 발견, 직접 홈페이지 접속 실패; 지점/주소 검증 전 확정 금지"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1706,
+      "clinic_id": "b50e59b8",
+      "clinic_name": "그랜트피부과의원",
+      "db_reference": {
+        "district_zh": "廣津區",
+        "dong": "중곡동",
+        "phone": "02-2039-1477",
+        "address": "서울특별시 광진구 천호대로 549, 지타워 3층 (중곡동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "https://www.grantskin.com/",
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA에 병원 홈페이지 URL 기재. 실제 사이트 접속 제한"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3232,
+      "clinic_id": "13ec52fe",
+      "clinic_name": "나인피부과의원",
+      "db_reference": {
+        "district_zh": "恩平區",
+        "dong": "갈현동",
+        "phone": "02-353-9990",
+        "address": "서울특별시 은평구 통일로 855-8, 연신내진원와이타운 9,10층 901,902,1002호 (갈현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": "https://pf.kakao.com/_vKxhhV/posts",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA 공식 홈페이지 없음. 병원 공식 카카오 채널은 발견했으나 독립 홈페이지 여부 미확인",
+        "공식 카카오 채널은 확인했으나 홈페이지·인스타그램 프로필 확인과 별개"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1969,
+      "clinic_id": "53cd43da",
+      "clinic_name": "더힐피부과의원",
+      "db_reference": {
+        "district_zh": "東大門區",
+        "dong": "전농동",
+        "phone": "02-960-3469",
+        "address": "서울특별시 동대문구 왕산로36길 6, 힐스테이트 청량리 더퍼스트 201~207호, 209~211호 (전농동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "https://thehealddm.com/",
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA에 병원 공식 URL 기재. 접속 차단으로 직접 검증 실패"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2856,
+      "clinic_id": "aacb8d3c",
+      "clinic_name": "고피부과의원",
+      "db_reference": {
+        "district_zh": "松坡區",
+        "dong": "가락동",
+        "phone": "02-406-8521",
+        "address": "서울특별시 송파구 동남로 211, 3층 (가락동, 영남빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": null,
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지를 찾지 못함; 제3자 운영시간은 사용하지 않음"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3066,
+      "clinic_id": "a0ad6e9a",
+      "clinic_name": "CNP차앤박피부과의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "여의도동",
+        "phone": "02-786-5123",
+        "address": "서울특별시 영등포구 여의나루로 53-1, 4층 (여의도동, 대오빌딩)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://cnpskin.co.kr/pc/branch/main/main.html?jijummid=cnpskin03",
+        "candidate_url": null,
+        "evidence_url": "https://cnpskin.co.kr/pc/branch/main/main.html?jijummid=cnpskin03",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "official_site_listed",
+        "categories": [
+          "피부과 진료",
+          "에스테틱 치료"
+        ],
+        "evidence_url": "https://cnpskin.co.kr/pc/branch/main/main.html?jijummid=cnpskin03"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-19:40",
+          "10:30-19:40",
+          "10:30-19:40",
+          "10:30-19:40",
+          "10:30-19:40",
+          "10:00-14:40",
+          null
+        ],
+        "lunch": "평일13:00-14:00; 토 점심시간 없음",
+        "notes": "평일 접수 마감18:40; 토 접수 마감13:40. 의료진별 휴진 별도",
+        "evidence_url": "https://cnpskin.co.kr/pc/branch/main/main.html?jijummid=cnpskin03"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1472,
+      "clinic_id": "fffc1651",
+      "clinic_name": "김피부과의원",
+      "db_reference": {
+        "district_zh": "江北區",
+        "dong": "미아동",
+        "phone": "02-980-5687",
+        "address": "서울특별시 강북구 도봉로 53, (미아동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": null,
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지를 찾지 못함"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 75,
+      "clinic_id": "0a3c754c",
+      "clinic_name": "광피부과의원",
+      "db_reference": {
+        "district_zh": "江南區",
+        "dong": "논현동",
+        "phone": "02-566-2701",
+        "address": "서울특별시 강남구 도산대로 318, SB타워 14층 3,4호 (논현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://glowderm.kr/access/",
+        "candidate_url": null,
+        "evidence_url": "https://glowderm.kr/access/",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "public_authority_listed_not_clinic_site_verified",
+        "categories": [
+          "피부레이저·색소",
+          "피부미용",
+          "보톡스·필러"
+        ],
+        "evidence_url": "https://medicaltour.gangnam.go.kr/medical/clinic/view.do?cid=20&lang=ko&medical_seq=832&mid=3-20&pgno=2"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "휴진",
+          "10:00-20:00",
+          "10:00-16:00",
+          null
+        ],
+        "lunch": "평일13:00-14:00; 토 점심시간 없음",
+        "notes": "목요일 휴진, 공휴일 있는 주 목요일 진료 변동",
+        "evidence_url": "https://glowderm.kr/access/"
+      },
+      "representative_photo": {
+        "status": "url_candidate_needs_visual_and_rights_review",
+        "candidate_url": "https://glowderm.kr/access/public/images/company_1.jpg",
+        "source_page_url": "https://glowderm.kr/access/",
+        "photo_type": "병원 내부·시설(공식 페이지 제공 사진 후보)",
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "진료항목은 강남구 의료관광 공식 등재정보로 확인했으며 병원 홈페이지의 메뉴에서 직접 재검증 필요"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1383,
+      "clinic_id": "11f02940",
+      "clinic_name": "강동오아로피부과의원",
+      "db_reference": {
+        "district_zh": "江東區",
+        "dong": "명일동",
+        "phone": "02-427-6556",
+        "address": "서울특별시 강동구 고덕로 262, 고덕역 효성해링턴 타워 더퍼스트 404~406호 (명일동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://oarogd.com/",
+        "candidate_url": null,
+        "evidence_url": "https://oarogd.com/",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-20:30",
+          "10:00-16:00",
+          "휴진"
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "일요일 휴진",
+        "evidence_url": "https://oarogd.com/"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1527,
+      "clinic_id": "fbb15162",
+      "clinic_name": "계피부과의원",
+      "db_reference": {
+        "district_zh": "江西區",
+        "dong": "마곡동",
+        "phone": "02-6956-2713",
+        "address": "서울특별시 강서구 공항대로 271, 이천이프라자 3층 301,302호 (마곡동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": null,
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지를 찾지 못함"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2278,
+      "clinic_id": "005eba72",
+      "clinic_name": "강한피부과의원",
+      "db_reference": {
+        "district_zh": "瑞草區",
+        "dong": "서초동",
+        "phone": "02-567-4962",
+        "address": "서울특별시 서초구 서초대로 304, 8~11층 (서초동, 강한미크리닉빌딩)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified_with_contact_or_location_conflict",
+        "url": "https://kangskin.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://kangskin.co.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "verified_official_site_link",
+        "account_url": "https://www.instagram.com/sr_kangskin111",
+        "handle": "sr_kangskin111",
+        "evidence_url": "https://kangskin.co.kr/"
+      },
+      "services": {
+        "status": "official_site_listed",
+        "categories": [
+          "여드름",
+          "탈모",
+          "피부질환",
+          "케미컬 필링"
+        ],
+        "evidence_url": "https://kangskin.co.kr/"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-14:00",
+          "휴진"
+        ],
+        "lunch": "평일13:00-14:00, 토 점심시간 없음",
+        "notes": "일요일·공휴일 휴진",
+        "evidence_url": "https://kangskin.co.kr/"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "DB 전화02-567-4962 / 병원 공식 홈페이지 전화02-584-9007 불일치; 현행 연락처 검수 필요",
+        "강한피부과 교대점 공식 사이트 링크를 통해 인스타그램 계정 확인, 프로필 접속 상태 별도"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1856,
+      "clinic_id": "5149473c",
+      "clinic_name": "강북이지함피부과의원",
+      "db_reference": {
+        "district_zh": "蘆原區",
+        "dong": "상계동",
+        "phone": "939-4700",
+        "address": "서울특별시 노원구 노해로 457, 은성빌딩 2층 (상계동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.ljh.co.kr/index.php",
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA에 URL 기재, 현재 강북이지함 지점과 연결되는지 확인 실패"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1831,
+      "clinic_id": "8713565c",
+      "clinic_name": "강피부과의원",
+      "db_reference": {
+        "district_zh": "衿川區",
+        "dong": "시흥동",
+        "phone": "02-893-8546",
+        "address": "서울특별시 금천구 시흥대로 228, 2층 (시흥동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": null,
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지를 찾지 못함"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3353,
+      "clinic_id": "abd14754",
+      "clinic_name": "닥터쁘띠의원명동점",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로2가",
+        "phone": "02-6953-8433",
+        "address": "서울특별시 중구 퇴계로 145, 세종호텔 3층 (충무로2가)",
+        "partner": "",
+        "hours_source": "creatrip"
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified_with_contact_or_location_conflict",
+        "url": "https://myeongdong.doctorpetit.com/",
+        "candidate_url": null,
+        "evidence_url": "https://myeongdong.doctorpetit.com/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "verified_official_site_link",
+        "account_url": "https://www.instagram.com/dr.petit_clinic_myeongdong",
+        "handle": "dr.petit_clinic_myeongdong",
+        "evidence_url": "https://myeongdong.doctorpetit.com/look"
+      },
+      "services": {
+        "status": "official_site_listed",
+        "categories": [
+          "리프팅",
+          "보톡스·필러",
+          "레이저",
+          "스킨부스터"
+        ],
+        "evidence_url": "https://myeongdong.doctorpetit.com/"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-18:00",
+          "10:00-18:00"
+        ],
+        "lunch": "13:00-14:00",
+        "notes": null,
+        "evidence_url": "https://myeongdong.doctorpetit.com/"
+      },
+      "representative_photo": {
+        "status": "url_candidate_needs_visual_and_rights_review",
+        "candidate_url": "https://myeongdong.doctorpetit.com/data/file/look/3695734282_lMTRn9yF_0e026ed741d97728345e5db335b9830695d4b4ad.jpg",
+        "source_page_url": "https://myeongdong.doctorpetit.com/look",
+        "photo_type": "병원 내부(공식 병원둘러보기 사진 후보)",
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "DB 세종호텔 3층 / 공식 홈페이지 2층으로 표기; 위치 직접 확인 필요"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3485,
+      "clinic_id": "4e5bcab5",
+      "clinic_name": "메이퓨어의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "상봉동",
+        "phone": "02-2207-2206",
+        "address": "서울특별시 중랑구 망우로 373, 서울선병원 2층 (상봉동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.maypureclinic.com/mangu-station",
+        "candidate_url": null,
+        "evidence_url": "https://www.maypureclinic.com/mangu-station",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "official_site_listed",
+        "categories": [
+          "보톡스",
+          "피부레이저",
+          "리프팅",
+          "비만관리"
+        ],
+        "evidence_url": "https://www.maypureclinic.com/mangu-station"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-17:00",
+          "휴진"
+        ],
+        "lunch": null,
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "https://www.maypureclinic.com/mangu-station"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 사이트 IG 버튼은 ig.me 메시징 링크로 인스타그램 프로필 ID 직접 확인 실패"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1782,
+      "clinic_id": "9f7acaa8",
+      "clinic_name": "닥터에버스의원",
+      "db_reference": {
+        "district_zh": "九老區",
+        "dong": "구로동",
+        "phone": "02-2138-2140",
+        "address": "서울특별시 구로구 디지털로26길 123, 지플러스타워 203~205호 (구로동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://guro.drevers.com/",
+        "candidate_url": null,
+        "evidence_url": "https://guro.drevers.com/",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "09:30-16:00",
+          null
+        ],
+        "lunch": "평일14:00-15:00, 토 점심시간 없음",
+        "notes": "공식 안내에 일요일 시간 명시 없음",
+        "evidence_url": "https://guro.drevers.com/"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1653,
+      "clinic_id": "f4d892d2",
+      "clinic_name": "미앤미의원",
+      "db_reference": {
+        "district_zh": "冠岳區",
+        "dong": "봉천동",
+        "phone": "02-877-8160",
+        "address": "서울특별시 관악구 남부순환로 1801, 6층 (봉천동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://su.branch.mimimi.co.kr/about/about.php",
+        "candidate_url": null,
+        "evidence_url": "https://su.branch.mimimi.co.kr/about/about.php",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "official_site_listed",
+        "categories": [
+          "리프팅",
+          "피부레이저",
+          "여드름·모공",
+          "보톡스·필러"
+        ],
+        "evidence_url": "https://su.branch.mimimi.co.kr/about/about.php"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:00",
+          "10:30-20:00",
+          "14:00-21:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-16:00",
+          "휴진"
+        ],
+        "lunch": "월·화·목·금14:00-15:00; 수·토 점심시간 없음",
+        "notes": null,
+        "evidence_url": "https://su.branch.mimimi.co.kr/about/about.php"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2810,
+      "clinic_id": "ddd3d916",
+      "clinic_name": "라더마의원",
+      "db_reference": {
+        "district_zh": "城北區",
+        "dong": "동소문동6가",
+        "phone": "02-922-7550",
+        "address": "서울특별시 성북구 아리랑로 7, (동소문동6가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.laderma.co.kr/",
+        "evidence_url": "https://laderma.medibase.clinic/ko/booking",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "타사 검색의 홈페이지 후보이며 사이트 접속 502로 공식 여부 검증 실패"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2751,
+      "clinic_id": "002f8861",
+      "clinic_name": "메이퓨어의원",
+      "db_reference": {
+        "district_zh": "城東區",
+        "dong": "도선동",
+        "phone": "02-2296-5628",
+        "address": "서울특별시 성동구 왕십리로 326, 세신빌딩 14층 (도선동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.maypureclinic.com/wangsimni",
+        "candidate_url": null,
+        "evidence_url": "https://www.maypureclinic.com/wangsimni",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "official_site_listed",
+        "categories": [
+          "보톡스",
+          "피부레이저",
+          "리프팅",
+          "비만관리"
+        ],
+        "evidence_url": "https://www.maypureclinic.com/wangsimni"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-17:00",
+          "휴진"
+        ],
+        "lunch": null,
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "https://www.maypureclinic.com/wangsimni"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1700,
+      "clinic_id": "f1ee4af6",
+      "clinic_name": "건대닥터에버스의원",
+      "db_reference": {
+        "district_zh": "廣津區",
+        "dong": "자양동",
+        "phone": "02-6952-7131",
+        "address": "서울특별시 광진구 능동로 87, 203~209-1호 (자양동)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://konkuk-univ.drevers.com/",
+        "candidate_url": null,
+        "evidence_url": "https://konkuk-univ.drevers.com/",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:00-17:00",
+          null
+        ],
+        "lunch": "평일14:00-15:00, 토 점심시간 없음",
+        "notes": null,
+        "evidence_url": "https://konkuk-univ.drevers.com/"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3263,
+      "clinic_id": "a527e65b",
+      "clinic_name": "연신내 닥터에버스의원",
+      "db_reference": {
+        "district_zh": "恩平區",
+        "dong": "갈현동",
+        "phone": "02-2135-4755",
+        "address": "서울특별시 은평구 통일로 861, 범일빌딩 7층 (갈현동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://yeonsinnae.drevers.com/about-location-hours/",
+        "candidate_url": null,
+        "evidence_url": "https://yeonsinnae.drevers.com/about-location-hours/",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "official_event_listed_not_permanent_menu_verified",
+        "categories": [
+          "리프팅",
+          "스킨부스터",
+          "피부레이저",
+          "보톡스·필러"
+        ],
+        "evidence_url": "https://yeonsinnae.drevers.com/event/"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:30",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:30",
+          "09:30-16:00",
+          null
+        ],
+        "lunch": "평일14:00-15:00, 토 점심시간 없음",
+        "notes": null,
+        "evidence_url": "https://yeonsinnae.drevers.com/about-location-hours/"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "시술 분류는 공식 사이트의 12월 이벤트 안내에서 확인, 상시 시술 제공 확정 전 재검증 필요"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3346,
+      "clinic_id": "df7d4c1d",
+      "clinic_name": "김동진성형외과의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동2가",
+        "phone": "02-753-7383",
+        "address": "서울특별시 중구 명동길 36-1, 4층 (명동2가, 삼호빌딩)",
+        "partner": "",
+        "hours_source": "web"
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://www.djclinic.com/",
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA 기재 URL, 사이트 502로 현재 병원 정보 미확인"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1819,
+      "clinic_id": "a707ebca",
+      "clinic_name": "치유앤미성형외과의원",
+      "db_reference": {
+        "district_zh": "九老區",
+        "dong": "신도림동",
+        "phone": "02-6229-8275",
+        "address": "서울특별시 구로구 경인로 625, 힐스테이트 신도림역 센트럴 307~309호 (신도림동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.healbeauty.co.kr/",
+        "candidate_url": null,
+        "evidence_url": "https://www.healbeauty.co.kr/",
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "official_site_listed",
+        "categories": [
+          "재건성형·흉터",
+          "피부레이저·모공",
+          "스킨부스터·리프팅"
+        ],
+        "evidence_url": "https://www.healbeauty.co.kr/"
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "14:30-19:00",
+          "10:30-19:00",
+          "10:30-19:00",
+          "10:30-19:00",
+          "10:30-21:00",
+          "10:30-14:30",
+          "휴진"
+        ],
+        "lunch": "화~금13:30-14:30, 금 저녁18:30-19:00, 토 점심시간 없음",
+        "notes": "일·공휴일 휴진",
+        "evidence_url": "https://www.healbeauty.co.kr/"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 1683,
+      "clinic_id": "705a464e",
+      "clinic_name": "제운성형외과의원",
+      "db_reference": {
+        "district_zh": "冠岳區",
+        "dong": "봉천동",
+        "phone": "02-874-7900",
+        "address": "서울특별시 관악구 남부순환로 1820, 6층 (봉천동, 에그옐로우)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": null,
+        "evidence_url": null,
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "공식 홈페이지를 찾지 못함"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 2814,
+      "clinic_id": "be49da40",
+      "clinic_name": "메이저성형외과의원",
+      "db_reference": {
+        "district_zh": "城北區",
+        "dong": "동소문동6가",
+        "phone": "02-922-7575",
+        "address": "서울특별시 성북구 아리랑로 9, (동소문동6가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "plastic_surgery",
+      "official_homepage": {
+        "status": "not_verified",
+        "url": null,
+        "candidate_url": "http://majorskin.co.kr/",
+        "evidence_url": "https://www.hira.or.kr/",
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "HIRA 기재 URL. 사이트 접근 403, 제3자 자료의 majorbeauty.co.kr과 다르므로 교차 검증 필요"
+      ],
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ],
+  "stats": {
+    "processed": 30,
+    "website_verified": 12,
+    "website_candidates": 7,
+    "hours_verified": 12,
+    "services_verified": 7,
+    "instagram_verified": 2,
+    "photo_candidates": 2,
+    "conflicts": 2
+  },
+  "data_policy": {
+    "official_site_first": true,
+    "prior_directory_hours_are_reference_only": true,
+    "search_snippets_are_discovery_only": true,
+    "photos": "URL only; never rehost or publish without rights permission",
+    "instagram": "Only linked from verified official site",
+    "operating_db_untouched": true,
+    "full_census_3513_preserved": true,
+    "no_claim_of_booking_or_foreign_patient_registration": true
+  },
+  "audit_note": "Corrected mistaken mapping of ktwskin.com to similarly named Gang Dermatology vs Kang Tae-wook dermatology. Official-site-first research; events and government medical-tourism service lists are not equivalent to branch permanent treatment menus."
+}

@@ -1,0 +1,1612 @@
+{
+  "schema_version": "skinbridge.clinic-research-batch.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "batch_id": "20261202_priority0054",
+  "selection_mode": "web_search_homepage_check",
+  "priority_mode": "official_homepage_first",
+  "collected_at": "2026-12-02",
+  "status": "research_saved",
+  "stats": {
+    "nonpartner_processed": 24,
+    "website_verified": 24,
+    "website_candidates": 0,
+    "hours_verified": 14,
+    "services_verified": 0,
+    "instagram_verified": 0,
+    "photo_candidate_found": 0
+  },
+  "data_policy": {
+    "no_source_invention": true,
+    "search_index_not_official_site_verification": true,
+    "photo_download": false,
+    "publication": false,
+    "booking_link_allowed": false
+  },
+  "audit_note": "Clinics with no usable HIRA homepage: candidate URLs found by web search (search results used only for discovery), then each candidate fetched directly: redirects followed, robots.txt respected, homepage plus up to 6 same-host contact/location/about pages read. 'verified' = clinic name plus phone or road address on one official page; 'verified_with_conflicts' = phone and road address both match but the DB name is not shown verbatim, or a shared chain/platform site (see warnings). Evidence: homepage-scout-results/websearch-verify-r3-20261202.json. Ledger update approved by the user on 2026-12-02.",
+  "records": [
+    {
+      "row_index": 3138,
+      "clinic_id": "d4e82f9b",
+      "clinic_name": "여의도유앤아이의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "여의도동",
+        "phone": "02-6951-5582",
+        "address": "서울특별시 영등포구 국제금융로6길 33, 6층 (여의도동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://www.yuduni114.co.kr/",
+        "candidate_url": "https://www.yuduni114.co.kr/",
+        "evidence_url": "https://www.yuduni114.co.kr/introduce/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "홈페이지에서 DB 병원 이름 그대로는 확인되지 않음(영문·지점명 표기 등). 전화번호와 도로명 주소는 일치"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3147,
+      "clinic_id": "d7ab9339",
+      "clinic_name": "영등포밴스의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "영등포동3가",
+        "phone": "02-6956-0780",
+        "address": "서울특별시 영등포구 영중로 12, 에쉐르아이 시네마 쇼핑몰 11005~11009호 (영등포동3가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://yeongdeungpo.vandsclinics.com/",
+        "candidate_url": "https://yeongdeungpo.vandsclinics.com/",
+        "evidence_url": "https://yeongdeungpo.vandsclinics.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-20:30",
+          "10:00-17:00",
+          "10:00-17:00"
+        ],
+        "lunch": "없음",
+        "notes": "'주말' 10:00-17:00을 토·일로 해석",
+        "evidence_url": "https://yeongdeungpo.vandsclinics.com/web/sub/location",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "홈페이지에서 DB 병원 이름 그대로는 확인되지 않음(영문·지점명 표기 등). 전화번호와 도로명 주소는 일치"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3150,
+      "clinic_id": "e7f3e65c",
+      "clinic_name": "유앤아이의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "영등포동3가",
+        "phone": "02-2636-6020",
+        "address": "서울특별시 영등포구 영중로 12, 에쉐르아이 시네마 쇼핑몰 7층 (영등포동3가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.ydpuni114.co.kr/",
+        "candidate_url": "https://www.ydpuni114.co.kr/",
+        "evidence_url": "https://www.ydpuni114.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3153,
+      "clinic_id": "1b20c76b",
+      "clinic_name": "젤리피부과의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "여의도동",
+        "phone": "02-780-7252",
+        "address": "서울특별시 영등포구 여의대방로65길 24, 호성빌딩 7층 701,702호 (여의도동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://jellyderma.com/",
+        "candidate_url": "http://jellyderma.com/",
+        "evidence_url": "http://jellyderma.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:00",
+          "10:30-20:00",
+          "",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-14:30",
+          ""
+        ],
+        "lunch": "13:30-14:30; 토 점심시간 없음",
+        "notes": "수요일·공휴일 휴진; 요일 표기 없는 10:00-20:00 한 줄은 반영 안 함; 종료 1시간 전 접수 마감",
+        "evidence_url": "http://jellyderma.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3161,
+      "clinic_id": "cd21eba1",
+      "clinic_name": "하얀나라린피부과의원",
+      "db_reference": {
+        "district_zh": "永登浦區",
+        "dong": "문래동3가",
+        "phone": "02-2672-4602",
+        "address": "서울특별시 영등포구 당산로 34, 3층 (문래동3가, 로데오왁)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "http://www.hayan.net/",
+        "candidate_url": "http://www.hayan.net/",
+        "evidence_url": "http://www.hayan.net/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-18:40",
+          "10:00-18:40",
+          "10:00-20:40",
+          "",
+          "10:00-18:40",
+          "10:00-13:40",
+          ""
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "수 야간 진료; 목요일·공휴일 휴진",
+        "evidence_url": "http://www.hayan.net/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "홈페이지에서 DB 병원 이름 그대로는 확인되지 않음(영문·지점명 표기 등). 전화번호와 도로명 주소는 일치"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3175,
+      "clinic_id": "4a9bee2c",
+      "clinic_name": "디오디피부과의원",
+      "db_reference": {
+        "district_zh": "龍山區",
+        "dong": "한강로2가",
+        "phone": "02-6925-0409",
+        "address": "서울특별시 용산구 한강대로 95, 2층 213,214호 (한강로2가, 래미안용산)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://dodskinys.com/",
+        "candidate_url": "https://dodskinys.com/",
+        "evidence_url": "https://dodskinys.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "점심 AM 01:00 표기는 13:00으로 해석; 공휴일 휴진",
+        "evidence_url": "https://dodskinys.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3189,
+      "clinic_id": "81c47034",
+      "clinic_name": "뷰티라운지의원",
+      "db_reference": {
+        "district_zh": "龍山區",
+        "dong": "한강로2가",
+        "phone": "02-2135-7884",
+        "address": "서울특별시 용산구 한강대로 109, 용성비즈텔 지하1층 (한강로2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://yongsan.beautyloungeclinic.com/",
+        "candidate_url": "http://yongsan.beautyloungeclinic.com/",
+        "evidence_url": "https://yongsan.beautyloungeclinic.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3382,
+      "clinic_id": "9f8c523e",
+      "clinic_name": "명동2호점밴스의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로1가",
+        "phone": "02-6956-5113",
+        "address": "서울특별시 중구 퇴계로 109, 4,5,7층 (충무로1가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://myeongdong2.vandsclinics.com/",
+        "candidate_url": "https://myeongdong2.vandsclinics.com/",
+        "evidence_url": "https://myeongdong2.vandsclinics.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:30-20:00",
+          "09:30-20:00",
+          "09:30-20:00",
+          "09:30-20:00",
+          "09:30-20:00",
+          "09:30-18:00",
+          "09:30-18:00"
+        ],
+        "lunch": "없음",
+        "notes": "연중무휴",
+        "evidence_url": "https://myeongdong2.vandsclinics.com/web/sub/location",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "홈페이지에서 DB 병원 이름 그대로는 확인되지 않음(영문·지점명 표기 등). 전화번호와 도로명 주소는 일치"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3385,
+      "clinic_id": "f1fc533f",
+      "clinic_name": "명동닥터에버스의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로2가",
+        "phone": "02-318-2010",
+        "address": "서울특별시 중구 퇴계로 131, 신일빌딩 5,6층 (충무로2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://myeongdong.drevers.com/",
+        "candidate_url": "https://evers20.co.kr/",
+        "evidence_url": "https://myeongdong.drevers.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-20:30",
+          null,
+          null
+        ],
+        "lunch": "없음",
+        "notes": "요일 표기 없는 10:30-17:00 한 줄(주말로 보이나 불명확)은 비움",
+        "evidence_url": "https://myeongdong.drevers.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "홈페이지에서 DB 병원 이름 그대로는 확인되지 않음(영문·지점명 표기 등). 전화번호와 도로명 주소는 일치",
+        "검색 결과 주소에서 다른 주소로 이동: https://evers20.co.kr/"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3398,
+      "clinic_id": "8bf21c2a",
+      "clinic_name": "뮤즈의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로1가",
+        "phone": "02-754-5599",
+        "address": "서울특별시 중구 퇴계로 97, 고려대연각타워 3층 301호,302호 (충무로1가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://myeongdong.museclinic.co.kr/",
+        "candidate_url": "https://myeongdong.museclinic.co.kr/",
+        "evidence_url": "https://myeongdong.museclinic.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3400,
+      "clinic_id": "6f396e15",
+      "clinic_name": "밴스의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "남대문로2가",
+        "phone": "02-6956-5516",
+        "address": "서울특별시 중구 남대문로 90, 세미콜론명동 11,12층 (남대문로2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://myeongdong.vandsclinics.com/",
+        "candidate_url": "https://myeongdong.vandsclinic.co.kr/",
+        "evidence_url": "https://myeongdong.vandsclinics.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:30-21:00",
+          "09:30-18:00",
+          "09:30-18:00"
+        ],
+        "lunch": "없음",
+        "notes": "연중무휴",
+        "evidence_url": "https://myeongdong.vandsclinics.com/web/sub/location",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "검색 결과 주소에서 다른 주소로 이동: https://myeongdong.vandsclinic.co.kr/"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3401,
+      "clinic_id": "1c2ec1ac",
+      "clinic_name": "뷰티라운지의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "충무로1가",
+        "phone": "02-6952-7971",
+        "address": "서울특별시 중구 퇴계로 109, 8층 801호 (충무로1가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://www.beautyloungeclinic.com/ko",
+        "candidate_url": "https://www.beautyloungeclinic.com/",
+        "evidence_url": "https://www.beautyloungeclinic.com/ko",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3426,
+      "clinic_id": "dd245213",
+      "clinic_name": "아미스킨의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "회현동2가",
+        "phone": "1773-7890",
+        "address": "서울특별시 중구 퇴계로 100, 스테이트타워 남산 지하1층 B107호 (회현동2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.amiskin.co.kr/",
+        "candidate_url": "https://www.amiskin.co.kr/",
+        "evidence_url": "https://www.amiskin.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "11:00-20:30",
+          "10:30-19:00",
+          "11:00-20:30",
+          "10:30-19:00",
+          "11:00-20:30",
+          "10:00-16:00",
+          ""
+        ],
+        "lunch": "15:00-16:00; 토 점심시간 없음",
+        "notes": "월·수·금 야간 진료; 공휴일 휴진",
+        "evidence_url": "https://www.amiskin.co.kr/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3435,
+      "clinic_id": "38b2d10b",
+      "clinic_name": "오가나셀피부과의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "소공동",
+        "phone": "02-752-3200",
+        "address": "서울특별시 중구 을지로 30, 더그랜드롯데메인타워(본관) 9층 (소공동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://oganaskin-md.com/",
+        "candidate_url": "https://oganaskin-md.com/",
+        "evidence_url": "https://oganaskin-md.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-16:30",
+          ""
+        ],
+        "lunch": null,
+        "notes": "공휴일 10:30-16:30 진료",
+        "evidence_url": "https://oganaskin-md.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3441,
+      "clinic_id": "4b8ee16d",
+      "clinic_name": "유앤아이의원명동점",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동1가",
+        "phone": "02-6956-6021",
+        "address": "서울특별시 중구 남대문로 78, 타임워크명동빌딩 3층 301호 (명동1가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.mduni114.co.kr/",
+        "candidate_url": "https://www.mduni114.co.kr/",
+        "evidence_url": "https://www.mduni114.co.kr/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3456,
+      "clinic_id": "a0141c69",
+      "clinic_name": "톡스앤필의원명동점",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "남대문로2가",
+        "phone": "02-318-5113",
+        "address": "서울특별시 중구 남대문로 84, 8층 (남대문로2가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.toxnfill35.com/",
+        "candidate_url": "https://www.toxnfill35.com/",
+        "evidence_url": "https://www.toxnfill35.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:30-21:00",
+          "10:30-21:00",
+          "10:30-21:00",
+          "10:30-20:00",
+          "10:30-21:00",
+          "10:30-17:00",
+          "10:00-17:00"
+        ],
+        "lunch": null,
+        "notes": "일요일 진료",
+        "evidence_url": "https://www.toxnfill35.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3462,
+      "clinic_id": "3dc6ef6d",
+      "clinic_name": "포에버의원",
+      "db_reference": {
+        "district_zh": "中區",
+        "dong": "명동1가",
+        "phone": "02-779-7771",
+        "address": "서울특별시 중구 남대문로 78, 타임워크명동빌딩 2층 (명동1가)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "aesthetic_candidate",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://4-ever.co.kr/ko/myeongdong",
+        "candidate_url": "https://foreverclinic.co.kr/ko",
+        "evidence_url": "https://4-ever.co.kr/ko/myeongdong",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "검색 결과 주소에서 다른 주소로 이동: https://foreverclinic.co.kr/ko",
+        "여러 지점이 함께 쓰는 체인·네트워크 사이트(같은 도메인이 다른 병원 기록에도 쓰임). 근거 페이지에 이 지점 정보가 게시됨"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3480,
+      "clinic_id": "6949ddd0",
+      "clinic_name": "리피부과의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "상봉동",
+        "phone": "02-2207-7707",
+        "address": "서울특별시 중랑구 면목로 481, 5층 501호 (상봉동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.reskinclinic.co.kr/new2019/index.php",
+        "candidate_url": "http://www.reskinclinic.co.kr/",
+        "evidence_url": "http://www.reskinclinic.co.kr/new2019/index.php",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3482,
+      "clinic_id": "dfe30f60",
+      "clinic_name": "맑은성심피부과의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "망우동",
+        "phone": "02-437-6152",
+        "address": "서울특별시 중랑구 용마산로 503, 3층 (망우동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.pureheart.kr/index.asp",
+        "candidate_url": "http://www.pureheart.kr/index.asp",
+        "evidence_url": "http://www.pureheart.kr/index.asp",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-17:00",
+          "10:00-15:00",
+          null,
+          null,
+          "10:00-17:30",
+          "10:00-13:00",
+          ""
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "수·목은 시간 없이 요일만 나열되어 비움; 공휴일 휴진",
+        "evidence_url": "http://www.pureheart.kr/index.asp",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3483,
+      "clinic_id": "6992653a",
+      "clinic_name": "맑은피부과의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "신내동",
+        "phone": "3421-7600",
+        "address": "서울특별시 중랑구 봉화산로 194, 신아타운 709호 (신내동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified_with_conflicts",
+        "url": "https://clearder.qshop.ai/",
+        "candidate_url": "https://clearder.qshop.ai/",
+        "evidence_url": "https://clearder.qshop.ai/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": true
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "",
+          "10:00-18:30",
+          "09:30-14:00",
+          ""
+        ],
+        "lunch": "13:00-14:00; 토 점심시간 없음",
+        "notes": "목요일·공휴일 휴진, 공휴일 있는 주는 목요일 진료",
+        "evidence_url": "https://clearder.qshop.ai/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [
+        "병원 도메인이 쇼핑몰 제작 서비스(qshop.ai) 주소로 이동함"
+      ],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3488,
+      "clinic_id": "67a15f70",
+      "clinic_name": "봄피부과의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "신내동",
+        "phone": "02-3421-7585",
+        "address": "서울특별시 중랑구 신내로 211, 210호,211호 (신내동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://vomskin.com/",
+        "candidate_url": "https://vomskin.com/",
+        "evidence_url": "https://vomskin.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:30-18:00",
+          "09:30-18:00",
+          "09:30-18:00",
+          "09:30-18:00",
+          "09:30-18:00",
+          "",
+          ""
+        ],
+        "lunch": "13:00-14:00",
+        "notes": "토·일 휴진",
+        "evidence_url": "https://vomskin.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3495,
+      "clinic_id": "7bf00bae",
+      "clinic_name": "숲피부과의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "상봉동",
+        "phone": "02-435-7524",
+        "address": "서울특별시 중랑구 망우로 218, 7층 (상봉동)",
+        "partner": "",
+        "hours_source": "hira"
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "https://www.soopdermatology.com/",
+        "candidate_url": "https://www.soopdermatology.com/",
+        "evidence_url": "https://www.soopdermatology.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "official_site_listed",
+        "days": [
+          "09:30-18:00",
+          "09:30-20:00",
+          "09:30-18:00",
+          "09:30-18:00",
+          "09:30-18:00",
+          "09:30-15:00",
+          ""
+        ],
+        "lunch": "12:30-13:30; 토 점심시간 없음",
+        "notes": "화 야간 진료; 공휴일 휴무",
+        "evidence_url": "https://www.soopdermatology.com/",
+        "checked": "2026-12-02"
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3504,
+      "clinic_id": "ff0fa1f6",
+      "clinic_name": "연세아름다운피부과의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "면목동",
+        "phone": "02-435-7585",
+        "address": "서울특별시 중랑구 사가정로 398, 3층 (면목동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://yonsei-beauty.com/",
+        "candidate_url": "http://yonsei-beauty.com/",
+        "evidence_url": "http://yonsei-beauty.com/",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone",
+          "street"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    },
+    {
+      "row_index": 3512,
+      "clinic_id": "2d5bc9a4",
+      "clinic_name": "자이안피부과의원",
+      "db_reference": {
+        "district_zh": "中浪區",
+        "dong": "묵동",
+        "phone": "02-973-6100",
+        "address": "서울특별시 중랑구 동일로 932, 303호 (묵동)",
+        "partner": "",
+        "hours_source": null
+      },
+      "priority_tier": "dermatology",
+      "official_homepage": {
+        "status": "verified",
+        "url": "http://www.zaian.co.kr/",
+        "candidate_url": "http://www.zaian.co.kr/",
+        "evidence_url": "http://www.zaian.co.kr/map.htm",
+        "discovery_source": "web search result (discovery only; identity checked on the clinic site)",
+        "identity_match": [
+          "name",
+          "phone"
+        ],
+        "review_required": false
+      },
+      "instagram": {
+        "status": "not_verified",
+        "account_url": null,
+        "handle": null,
+        "evidence_url": null
+      },
+      "services": {
+        "status": "not_verified",
+        "categories": [],
+        "evidence_url": null
+      },
+      "hours": {
+        "status": "not_verified",
+        "days": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "lunch": null,
+        "notes": null,
+        "evidence_url": null
+      },
+      "representative_photo": {
+        "status": "not_checked",
+        "candidate_url": null,
+        "source_page_url": null,
+        "photo_type": null,
+        "rights_status": "unverified",
+        "permission_evidence_url": null
+      },
+      "warnings": [],
+      "first_pass_status": "official_website_checked",
+      "collected_at": "2026-12-02",
+      "publication_status": "not_published"
+    }
+  ]
+}

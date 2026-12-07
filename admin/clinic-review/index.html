@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Skinbridge | 비제휴 병원 정보 검수</title>
+<style>
+:root{color-scheme:light;--ink:#222222;--paper:#fafaf8;--line:#dededb;--red:#c7193c;--blue:#d9edf8;--muted:#60646a;--green:#176346}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif}
+header{padding:20px max(20px,calc((100vw - 1290px)/2));background:#222;color:#fff}header b{font-size:17px;letter-spacing:.02em}header p{margin:5px 0 0;color:#dedede;font-size:13px}
+main{max-width:1330px;padding:18px 20px 40px;margin:0 auto}.banner{background:#fff8ed;border:1px solid #e4d4b4;border-radius:10px;padding:12px 16px;font-size:13px}
+.toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:16px 0}.btn,.file-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 14px;font:inherit;font-weight:600;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.btn:disabled{opacity:.45;cursor:not-allowed}.btn.main{background:var(--ink);color:#fff;border-color:var(--ink)}.btn.approve{background:var(--red);color:white;border-color:var(--red)}.btn:focus-visible,.file-btn:focus-within,.card button:focus-visible{outline:3px solid #64a3f0;outline-offset:2px}
+input[type=file]{display:none}.muted{color:var(--muted)}#message{min-height:20px;font-size:12px}
+.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin-bottom:16px}.stat{background:#fff;border:1px solid var(--line);border-radius:9px;padding:13px}.stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums}.stat small{color:var(--muted)}
+.layout{display:grid;grid-template-columns:minmax(255px,330px) minmax(0,1fr);gap:14px;align-items:start}.panel{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}.panel-head{padding:14px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}.panel-head h2{font-size:16px;margin:0}.panel-head input{border:1px solid var(--line);padding:8px 10px;border-radius:8px;font:inherit;max-width:100%}
+.list{max-height:71vh;overflow:auto}.record{width:100%;display:block;text-align:left;background:transparent;border:0;border-bottom:1px solid #eee;padding:12px 14px;cursor:pointer;color:inherit;font:inherit}.record:hover,.record.selected{background:#f4f9fb}.record.selected{border-left:4px solid var(--red);padding-left:10px}
+.record strong{display:block;font-size:13px}.record small{display:block;color:var(--muted);margin-top:4px}.pill{display:inline-block;padding:2px 7px;border-radius:999px;background:#e4f3e9;color:#155734;font-size:11px;font-weight:700}.pill.warn{background:#fff0dc;color:#8b5508}.pill.block{background:#ffe4e7;color:#a61b38}
+.detail{padding:18px}.clinic-head{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}.clinic-head h2{margin:0;font-size:21px}.clinic-head p{margin:5px 0;color:var(--muted)}.notice{border-left:3px solid var(--red);padding:8px 11px;background:#fff7f7;border-radius:0 7px 7px 0;font-size:12px;margin:14px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.info{border:1px solid var(--line);padding:10px;border-radius:8px;min-width:0}.info small{display:block;color:var(--muted);margin-bottom:4px}.info span{overflow-wrap:anywhere}
+.section-h{margin:19px 0 9px;font-size:14px;border-bottom:1px solid var(--line);padding-bottom:9px}
+.field{padding:12px 0;border-bottom:1px solid #efefef}.field-title{display:flex;gap:8px;align-items:center;justify-content:space-between}.field-title strong{font-size:13px}.field-value{margin:8px 0;white-space:pre-wrap;overflow-wrap:anywhere}.field-old{color:var(--muted);font-size:12px}.field-source{color:var(--muted);font-size:11px;margin-top:5px;overflow-wrap:anywhere}.field-source a{color:#345d7f}.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.actions button{border-radius:6px;border:1px solid var(--line);padding:5px 10px;background:#fff;cursor:pointer;font:inherit;font-size:12px}.actions button[data-d=approved][aria-pressed=true]{background:#e0f3e9;border-color:#5b9877}.actions button[data-d=rejected][aria-pressed=true]{background:#fee5e6;border-color:#cc6676}.actions button[data-d=pending][aria-pressed=true]{background:var(--blue);border-color:#99c2d5}.actions button:disabled{opacity:.4;cursor:not-allowed}
+.empty{padding:60px 20px;color:var(--muted);text-align:center}.meta{color:var(--muted);font-size:12px;margin-top:8px}.detail a{color:#316486}
+@media(max-width:850px){.stats{grid-template-columns:repeat(2,1fr)}.layout{grid-template-columns:1fr}.list{max-height:255px}.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.record{transition:background .12s}}
+</style>
+</head>
+<body>
+<header><b>skinb. &nbsp; / &nbsp; 비제휴 병원 정보 검수</b><p>기존 3,523개 병원 DB와 수집정보를 대조합니다. 승인 결과는 파일로만 내보내며 사이트에 게시하지 않습니다.</p></header>
+<main>
+<div class="banner" role="note"><b>운영 안전 모드</b> · 자동 게시·DB 수정·GitHub 전송 기능 없음. 입력한 병원 정보는 브라우저 메모리에서 처리합니다. 외부 사이트와 동일하게 이 도구도 배포 시 공개 URL이 될 수 있으므로 환자 개인정보나 비공개 계약정보는 올리지 마세요.</div>
+<div class="toolbar">
+<label class="file-btn">① 원본 병원 DB 선택<input id="dirInput" type="file" accept=".json,application/json"></label>
+<label class="file-btn">② 조사 자료 선택 (CSV/JSON)<input id="recordsInput" type="file" accept=".csv,.json,text/csv,application/json"></label>
+<label class="file-btn">검수 상태 가져오기<input id="sessionInput" type="file" accept=".json,application/json"></label>
+<button class="btn" id="saveSession" disabled>검수 상태 저장</button>
+<button class="btn approve" id="exportApprovals" disabled>승인 정보 내보내기</button>
+</div>
+<div id="message" role="status" aria-live="polite" class="muted">원본 DB 파일과 34개 병원 조사 CSV/JSON 파일을 차례로 선택하세요. 같은 사이트에서 열면 원본 DB를 자동 읽어옵니다.</div>
+<section class="stats" aria-label="검수 통계">
+<div class="stat"><b id="sTotal">—</b><small>조사 병원</small></div>
+<div class="stat"><b id="sMatched">—</b><small>DB ID 확인</small></div>
+<div class="stat"><b id="sBlocked">—</b><small>연결 차단</small></div>
+<div class="stat"><b id="sPending">—</b><small>검수 대기 항목</small></div>
+<div class="stat"><b id="sApproved">—</b><small>승인 항목</small></div>
+</section>
+<div class="layout">
+<section class="panel">
+<div class="panel-head"><h2>검수 목록</h2><input id="filter" type="search" placeholder="병원명 · ID로 검색" aria-label="병원 검색"></div>
+<div class="list" id="recordList" role="list"><p class="empty">자료를 선택하면 목록이 표시됩니다.</p></div>
+</section>
+<section class="panel" id="details"><p class="empty">병원 정보를 선택해 검수를 시작하세요.</p></section>
+</div>
+</main>
+<script type="module" src="./app.mjs"></script>
+</body></html>

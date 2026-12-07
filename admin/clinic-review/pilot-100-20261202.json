@@ -1,0 +1,4884 @@
+{
+  "schema_version": "skinbridge.clinic-research.v1",
+  "source_db_sha": "6a07d6e829c19d058561fcaf278f0dc42af15d37",
+  "selection": "2026-12-02: nonpartner (partner empty) stratified 10 Seoul districts; exclude previous 50 clinic IDs; prioritize preexisting DB hours, which remain unverified",
+  "created_at": "2026-12-02",
+  "clinic_count": 100,
+  "official_verified_count": 23,
+  "records": [
+    {
+      "clinic_id": "32d6a647",
+      "clinic_name": "눈피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강남구 도산대로27길 33, 201호 (신사동)",
+        "telephone": "02-3446-9523",
+        "hours": [
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-13:30",
+          null
+        ],
+        "hours_source": "web"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.eyeskin.co.kr/location",
+          "source_url": "https://www.eyeskin.co.kr/location",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "눈밑 시술",
+          "source_url": "https://www.eyeskin.co.kr/home",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "service_examples",
+          "label": "공개 시술/장비",
+          "value": "눈밑지방재배치",
+          "source_url": "https://www.eyeskin.co.kr/home",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 메뉴"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-18:00",
+          "source_url": "https://www.eyeskin.co.kr/location",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-18:00",
+          "source_url": "https://www.eyeskin.co.kr/location",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-18:00",
+          "source_url": "https://www.eyeskin.co.kr/location",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-18:00",
+          "source_url": "https://www.eyeskin.co.kr/location",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-18:00",
+          "source_url": "https://www.eyeskin.co.kr/location",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-13:30",
+          "source_url": "https://www.eyeskin.co.kr/location",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00(평일)",
+          "source_url": "https://www.eyeskin.co.kr/location",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "토요일 점심시간 없음·공휴일 휴진",
+          "source_url": "https://www.eyeskin.co.kr/location",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "e4a1eb49",
+      "clinic_name": "다인피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 압구정로50길 8, 3층 (신사동)",
+        "telephone": "02-542-0080",
+        "hours": [
+          "10:00-18:30",
+          "10:00-19:30",
+          "",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "527cdf13",
+      "clinic_name": "닥터이레이저피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 선릉로 830, 공신진흥빌딩 2층 (청담동)",
+        "telephone": "02-543-2202",
+        "hours": [
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-20:00",
+          "10:30-17:00",
+          ""
+        ],
+        "hours_source": "creatrip"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "b50a20fb",
+      "clinic_name": "더모어피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강남구 도산대로 228, 연승빌딩 3층 (논현동)",
+        "telephone": "02-541-3888",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.dermore.co.kr/",
+          "source_url": "https://www.dermore.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.dermore.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.dermore.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.dermore.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.dermore.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.dermore.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-16:00",
+          "source_url": "https://www.dermore.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.dermore.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://www.dermore.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "일요일·공휴일 휴진, 토요일 점심시간 없음",
+          "source_url": "https://www.dermore.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "32fae137",
+      "clinic_name": "더셀피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 도곡로 228, 남양빌딩 2층~6층 (도곡동)",
+        "telephone": "02-564-1002",
+        "hours": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:30",
+          ""
+        ],
+        "hours_source": "visuvisu"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "637c1bf1",
+      "clinic_name": "드림피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 압구정로 152, 302호 (신사동)",
+        "telephone": "02-546-1613",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "b5fbb682",
+      "clinic_name": "디알피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 도산대로 404, 퍼스트빌딩 4층 (청담동)",
+        "telephone": "02-561-1675",
+        "hours": [
+          "10:00-19:30",
+          "10:00-21:00",
+          null,
+          "10:00-19:30",
+          "10:00-21:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "1c4d34b1",
+      "clinic_name": "디오디피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 도산대로 423, 1~3층 (청담동)",
+        "telephone": "02-6203-6263",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "creatrip"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "b5502290",
+      "clinic_name": "디파인피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강남구 언주로30길 39, 린스퀘어 4(일부)층 (도곡동)",
+        "telephone": "02-6205-3468",
+        "hours": [
+          "10:00-19:30",
+          "10:00-20:00",
+          "10:00-19:30",
+          null,
+          "10:00-20:00",
+          "10:00-15:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.defineskin.kr/",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "콜라겐·볼륨재생",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:30",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:30",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-15:00",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "목·일 휴진; 필러 사용하지 않는다고 공식 안내",
+          "source_url": "https://www.defineskin.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "91291fce",
+      "clinic_name": "루아베피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강남구 도산대로 435, 삼이빌딩 5층 (청담동)",
+        "telephone": "02-3444-7577",
+        "hours": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          null
+        ],
+        "hours_source": "web"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.louave.com/",
+          "source_url": "https://www.louave.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "리프팅·안티에이징·색소·모공·흉터·제모",
+          "source_url": "https://www.louave.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "service_examples",
+          "label": "공개 시술/장비",
+          "value": "울쎄라피프라임, 써마지FLX, 티타늄, 온다, 보톡스, 포텐자, 브이빔",
+          "source_url": "https://www.louave.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 메뉴"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.louave.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.louave.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.louave.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.louave.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.louave.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-16:00",
+          "source_url": "https://www.louave.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "https://www.louave.com/theme/louave/img/int04.jpg",
+        "source_page_url": "https://www.louave.com/",
+        "photo_type": "병원 내부·대기 공간",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "candidate_found",
+        "note": "병원 공식 홈페이지에서 병원 실내 이미지 후보 확인. Skinbridge 상업적 재사용 허가 미확보."
+      }
+    },
+    {
+      "clinic_id": "6d80d523",
+      "clinic_name": "림피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강남구 압구정로28길 14, 4층 (신사동)",
+        "telephone": "02-545-3462",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-14:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.rimskinclinic.com/",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "항노화·색소·여드름·모공흉터·피부재생·피부질환",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "service_examples",
+          "label": "공개 시술/장비",
+          "value": "울쎄라, 써마지, 올리지오, 쥬베룩, 리쥬란힐러",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 메뉴"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-21:00",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "09:30-15:30",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "수·일·공휴일 휴진",
+          "source_url": "https://www.rimskinclinic.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "eb3873ff",
+      "clinic_name": "멜로우피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강남구 도산대로 429, 2,3층 (청담동)",
+        "telephone": "02-6448-5404",
+        "hours": [
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "creatrip"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://doctormellow-cd.com/reservation",
+          "source_url": "https://doctormellow-cd.com/reservation",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "피부교정·안티에이징·리프팅",
+          "source_url": "https://doctormellow-cd.com/treatment",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://doctormellow-cd.com/reservation",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://doctormellow-cd.com/reservation",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://doctormellow-cd.com/reservation",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-21:00",
+          "source_url": "https://doctormellow-cd.com/reservation",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-16:00",
+          "source_url": "https://doctormellow-cd.com/reservation",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://doctormellow-cd.com/reservation",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00(월~금)",
+          "source_url": "https://doctormellow-cd.com/reservation",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "12월 수요일 휴진 공지·12/7,12/25 등 임시 휴진/접수마감 각 요일 1시간 전; 수요일은 월별 공지 대조 필요",
+          "source_url": "https://doctormellow-cd.com/reservation",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "ec8ec5b5",
+      "clinic_name": "모델로피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 압구정로60길 21, 분더샵 청담A N관 5층 (청담동)",
+        "telephone": "02-591-5851",
+        "hours": [
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-19:00",
+          "",
+          "09:30-20:00",
+          "09:30-16:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "e9a83b77",
+      "clinic_name": "박성주조에피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 남부순환로 2732, 3층 (도곡동)",
+        "telephone": "02-2058-0730",
+        "hours": [
+          "10:00-19:00",
+          "10:00-21:00",
+          null,
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-15:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "459af5e2",
+      "clinic_name": "베리굿피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 논현로 841, (신사동, 제이비 미소빌딩 306호)",
+        "telephone": "02-514-3880",
+        "hours": [
+          "10:30-19:30",
+          "10:30-20:30",
+          null,
+          "10:30-20:30",
+          "10:30-20:30",
+          "10:30-15:30",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "18fdfe44",
+      "clinic_name": "벧엘피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강남구 봉은사로 310, 5층 (역삼동)",
+        "telephone": "02-532-3110",
+        "hours": [
+          null,
+          "10:00-19:30",
+          null,
+          null,
+          "10:00-19:30",
+          "10:00-14:30",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.bethelskin.com/",
+          "source_url": "https://www.bethelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "여드름·기미잡티·안면홍조",
+          "source_url": "https://www.bethelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-18:30",
+          "source_url": "https://www.bethelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-19:30",
+          "source_url": "https://www.bethelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-18:30",
+          "source_url": "https://www.bethelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-19:30",
+          "source_url": "https://www.bethelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-14:30",
+          "source_url": "https://www.bethelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.bethelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "12:30-14:00",
+          "source_url": "https://www.bethelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "일·공휴일 휴진, 토요일 점심시간 없음, 수요일 운영정보 명시 없음",
+          "source_url": "https://www.bethelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "2dda51a1",
+      "clinic_name": "비에체피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강남구 도산대로 428, 3층 (청담동)",
+        "telephone": "02-515-0122",
+        "hours": [
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "리프팅·모공·흉터·피부결·스킨부스터",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "service_examples",
+          "label": "공개 시술/장비",
+          "value": "울쎄라, 써마지, 온다, 올타이트, 색소·제모",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 메뉴"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-16:00",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "일·공휴일 휴진, 토요일 점심시간 없음",
+          "source_url": "https://vieceskin.com/sub/introduce/contact-us.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "084b6a27",
+      "clinic_name": "서울레전드피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 선릉로 660, 2층 에프205호 (삼성동, 브라운스톤 레전드)",
+        "telephone": "02-542-3599",
+        "hours": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-17:00",
+          null
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "6b6af152",
+      "clinic_name": "서울리거피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 논현로 847, 서울리거 (신사동)",
+        "telephone": "02-548-2288",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "11:00-20:00",
+          "09:30-16:00",
+          ""
+        ],
+        "hours_source": "creatrip"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "bd8db44a",
+      "clinic_name": "서울피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 언주로154길 16, 서울레이저빌딩 3층 (신사동)",
+        "telephone": "02-512-4343",
+        "hours": [
+          "10:30-18:00",
+          "10:30-18:00",
+          null,
+          "10:30-18:00",
+          "10:30-18:00",
+          "10:30-16:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "0976397f",
+      "clinic_name": "세진피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 언주로172길 30, 3,4 층 (신사동)",
+        "telephone": "02-515-2741",
+        "hours": [
+          "10:00-19:00",
+          "10:00-20:00",
+          null,
+          "10:00-20:00",
+          "10:00-19:00",
+          null,
+          null
+        ],
+        "hours_source": "web"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "0b685b99",
+      "clinic_name": "스킨다피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 도산대로 107, BIO 15층 (신사동)",
+        "telephone": "02-546-7582",
+        "hours": [
+          "10:00-19:00",
+          "10:00-21:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "09:00-14:00",
+          null
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "56783fb7",
+      "clinic_name": "신학철피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 삼성로 418, 1~3층 (대치동)",
+        "telephone": "02-501-7575",
+        "hours": [
+          "10:00-17:00",
+          null,
+          "10:00-17:00",
+          "10:00-17:00",
+          "10:00-17:00",
+          "10:00-12:30",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "3368b4c0",
+      "clinic_name": "씨앤피차앤박피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강남구 압구정로 168, 4층 (신사동)",
+        "telephone": "02-515-2100",
+        "hours": [
+          "09:30-18:30",
+          "09:30-18:30",
+          "",
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-17:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "source_url": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "09:30-18:30",
+          "source_url": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "09:30-18:30",
+          "source_url": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "09:30-18:30",
+          "source_url": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "09:30-18:30",
+          "source_url": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "09:30-17:00",
+          "source_url": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "수요일·일요일·공휴일 휴진; 날짜별 의료진 일정 별도",
+          "source_url": "https://www.cnpskin.com/pc/branch/intro/clinical-timetable.html?jijummid=cnpskin04",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "55f68395",
+      "clinic_name": "아름다운나라피부과의원",
+      "region": "江南區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강남구 강남대로 390, (역삼동, 1201호 일부)",
+        "telephone": "02-3420-2201",
+        "hours": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-17:00",
+          "10:00-17:00"
+        ],
+        "hours_source": "creatrip"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "005eba72",
+      "clinic_name": "강한피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 서초대로 304, 8~11층 (서초동, 강한미크리닉빌딩)",
+        "telephone": "02-567-4962",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-14:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "664e8913",
+      "clinic_name": "김명애피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 사평대로 18, 학림빌딩 202호중 일부(표시상203호)호 (방배동)",
+        "telephone": "02-599-2419",
+        "hours": [
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-18:00",
+          "10:00-18:00",
+          "09:30-13:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "1a476ddf",
+      "clinic_name": "라인피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 강남대로 543, 5층 (반포동, 국전빌딩)",
+        "telephone": "02-549-0043",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-17:00",
+          "10:00-17:00"
+        ],
+        "hours_source": "web"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "a628074c",
+      "clinic_name": "리마인드피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 서초구 강남대로 206, 201호 (양재동)",
+        "telephone": "02-575-8275",
+        "hours": [
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "09:30-14:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.remind-skin.com/introduce/schedule",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "리프팅·색소·모공·흉터",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "service_examples",
+          "label": "공개 시술/장비",
+          "value": "울쎄라피프라임, 써마지FLX, 티타늄, 리프테라2, 포토나레이저, 시크릿레이저",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 메뉴"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "09:30-14:00",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "14:00-15:00",
+          "source_url": "https://www.remind-skin.com/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "https://www.remind-skin.com/_next/image?q=100&url=https%3A%2F%2Fd1lwt7q4fvbsnv.cloudfront.net%2Fhomepage%2F2024_6_254ijf27j2429ba.png&w=1920",
+        "source_page_url": "https://www.remind-skin.com/",
+        "photo_type": "병원 내부·리셉션",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "candidate_found",
+        "note": "병원 공식 홈페이지에 게재된 실내 사진 후보. Skinbridge 상업적 재사용 허가 미확보."
+      }
+    },
+    {
+      "clinic_id": "6442cd81",
+      "clinic_name": "마이디피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 강남대로 605, 5층 (잠원동, 휴먼타워)",
+        "telephone": "02-3444-8585",
+        "hours": [
+          "10:00-21:00",
+          "10:00-20:00",
+          "14:00-21:00",
+          "10:00-20:00",
+          "10:00-21:00",
+          "10:00-17:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "30dcff5b",
+      "clinic_name": "미소연피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 동작대로 120, 성산빌딩 4층 401호 (방배동)",
+        "telephone": "02-593-4187",
+        "hours": [
+          "09:00-17:00",
+          "09:00-17:00",
+          "09:00-17:00",
+          "09:00-17:00",
+          "09:00-17:00",
+          "09:00-13:00",
+          null
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "dfcdd4e5",
+      "clinic_name": "브라이튼피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 반포대로 287, 래미안퍼스티지 중심상가 3층 321~324호 (반포동)",
+        "telephone": "02-6953-8480",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-15:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "8e4f997a",
+      "clinic_name": "서초오라클피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 서초중앙로 36, 6층 (서초동, 준영빌딩)",
+        "telephone": "02-522-3939",
+        "hours": [
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          null,
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "867e2855",
+      "clinic_name": "송피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 방배로 115, 4층 (방배동, 방배빌딩)",
+        "telephone": "02-588-6686",
+        "hours": [
+          "09:30-18:00",
+          "09:30-18:00",
+          "09:30-18:00",
+          "14:00-18:00",
+          "09:30-18:00",
+          "09:30-13:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "67484d33",
+      "clinic_name": "연세스타피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 방배로 83, 방배센트럴빌딩 2,3층일부,7층 (방배동)",
+        "telephone": "02-582-0828",
+        "hours": [
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "09:00-16:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "cf0c10cf",
+      "clinic_name": "와이케이(YK)박윤기피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 서초대로 316, 401호 (서초동)",
+        "telephone": "02-6052-1125",
+        "hours": [
+          "10:00-19:00",
+          "10:00-21:00",
+          null,
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-14:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "3168ec37",
+      "clinic_name": "유영호피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 강남대로 621, 5층 502호 (잠원동, K TOWER)",
+        "telephone": "02-518-8021",
+        "hours": [
+          "10:00-18:30",
+          "10:00-19:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-19:30",
+          "10:00-16:00",
+          null
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "3d877f9c",
+      "clinic_name": "임피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 태봉로 70, 302호 (우면동, 우면프라자)",
+        "telephone": "02-566-7668",
+        "hours": [
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "",
+          "09:30-18:30",
+          "09:30-13:30",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "f3ae10b1",
+      "clinic_name": "지앤영피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 강남대로 341, 4층 (서초동, 삼원빌딩)",
+        "telephone": "02-3486-2420",
+        "hours": [
+          "10:00-19:00",
+          "10:00-20:00",
+          null,
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-15:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "88367981",
+      "clinic_name": "트리니피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 서초구 신반포로 20, A동 307,308,309호 (반포동, 반포래미안트리니원)",
+        "telephone": "02-3478-5060",
+        "hours": [
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "09:00-15:00",
+          null
+        ],
+        "hours_source": "web"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.triniskin.co.kr/consultation.html",
+          "source_url": "https://www.triniskin.co.kr/consultation.html",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "기미·홍조·여드름흉터",
+          "source_url": "https://www.triniskin.co.kr/consultation.html",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.triniskin.co.kr/consultation.html",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.triniskin.co.kr/consultation.html",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.triniskin.co.kr/consultation.html",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.triniskin.co.kr/consultation.html",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.triniskin.co.kr/consultation.html",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "09:30-15:30",
+          "source_url": "https://www.triniskin.co.kr/consultation.html",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://www.triniskin.co.kr/consultation.html",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "7856ceef",
+      "clinic_name": "해피부과의원",
+      "region": "瑞草區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 서초구 잠원로4길 50, 메이플 자이 근린생활시설 2동 5층 504~509호 (잠원동)",
+        "telephone": "02-532-7582",
+        "hours": [
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          null,
+          "10:00-20:00",
+          "09:30-15:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "26bb52fc",
+      "clinic_name": "연세희망피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 송파대로 167, A동 2층 213호 (문정동, 문정역테라타워)",
+        "telephone": "02-406-0997",
+        "hours": [
+          "09:30-18:30",
+          "09:30-20:30",
+          "09:30-18:30",
+          "14:00-20:30",
+          "09:30-18:30",
+          "09:30-12:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "a2270a10",
+      "clinic_name": "연한풀피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 석촌호수로 61, (잠실동, 트리지움상가 4층 410,411호 일부)",
+        "telephone": "02-412-9229",
+        "hours": [
+          "09:30-20:00",
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-20:00",
+          "09:00-15:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "966658c7",
+      "clinic_name": "예미고피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 송파구 올림픽로 119, (잠실동, 파인애플상가 4B-25)",
+        "telephone": "02-425-0044",
+        "hours": [
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          null,
+          "10:00-20:00",
+          "10:00-15:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.yemigo.co.kr/index.php?idx=c5da82679c10a1%2Fc5da826a6c10b1",
+          "source_url": "https://www.yemigo.co.kr/index.php?idx=c5da82679c10a1%2Fc5da826a6c10b1",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.yemigo.co.kr/index.php?idx=c5da82679c10a1%2Fc5da826a6c10b1",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.yemigo.co.kr/index.php?idx=c5da82679c10a1%2Fc5da826a6c10b1",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.yemigo.co.kr/index.php?idx=c5da82679c10a1%2Fc5da826a6c10b1",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.yemigo.co.kr/index.php?idx=c5da82679c10a1%2Fc5da826a6c10b1",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.yemigo.co.kr/index.php?idx=c5da82679c10a1%2Fc5da826a6c10b1",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-15:00",
+          "source_url": "https://www.yemigo.co.kr/index.php?idx=c5da82679c10a1%2Fc5da826a6c10b1",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://www.yemigo.co.kr/index.php?idx=c5da82679c10a1%2Fc5da826a6c10b1",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "진료 종료 30분 전 접수 마감·토요일 점심시간 없음",
+          "source_url": "https://www.yemigo.co.kr/index.php?idx=c5da82679c10a1%2Fc5da826a6c10b1",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "f6175284",
+      "clinic_name": "온오프피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 송파구 송파대로 141, 르피에드 문정 3층 301호 (문정동)",
+        "telephone": "02-6949-0004",
+        "hours": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          "10:00-15:00"
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.onoffskin.com/",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "리프팅·색소·모공·피부결·스킨부스터",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "service_examples",
+          "label": "공개 시술/장비",
+          "value": "울쎄라피프라임, 소프웨이브, 써마지, 온다, 포텐자, 피코플러스",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 메뉴"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-16:00",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "10:00-15:00",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:30-14:30(평일)",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "토·일 점심시간 없이 진료",
+          "source_url": "https://www.onoffskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "b1a4a6ac",
+      "clinic_name": "잠실루미르피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 올림픽로 329, 332-337호 (신천동)",
+        "telephone": "02-416-7778",
+        "hours": [
+          "10:00-19:30",
+          "10:00-20:00",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-20:00",
+          "09:30-16:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "ad4bd0f5",
+      "clinic_name": "홍피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 석촌호수로 118, 잠실청호빌딩 4~5층 (잠실동)",
+        "telephone": "02-412-9396",
+        "hours": [
+          "09:30-19:00",
+          "09:30-20:00",
+          "09:30-19:00",
+          "09:30-19:00",
+          "09:30-20:00",
+          "09:30-15:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "8d4a561d",
+      "clinic_name": "휴먼피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 올림픽로 289, 잠실시그마타워 306,307호 (신천동)",
+        "telephone": "02-419-0777",
+        "hours": [
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-14:30",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "aacb8d3c",
+      "clinic_name": "고피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 동남로 211, 3층 (가락동, 영남빌딩)",
+        "telephone": "02-406-8521",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "3d68d05e",
+      "clinic_name": "그랜드피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 오금로 506, (거여동, 일동빌딩 5층)",
+        "telephone": "02-408-0345",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "5250ff73",
+      "clinic_name": "김동건피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 마천로 41, (방이동, 5층)",
+        "telephone": "02-414-7557",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "bf891f03",
+      "clinic_name": "김지은피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 송파대로 345, 1A동 3041호일부,3042호 (가락동, 헬리오시티)",
+        "telephone": "02-414-0975",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "e0ca69a8",
+      "clinic_name": "노바피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 오금로 507, 5층 (거여동)",
+        "telephone": "02-449-2430",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "982a9e5b",
+      "clinic_name": "닥터스피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 백제고분로 364, 대신빌딩 5층 (석촌동)",
+        "telephone": "02-420-7702",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "969226fa",
+      "clinic_name": "더끌림피부과의원",
+      "region": "松坡區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 송파구 법원로 128, 문정에스케이브이원지엘메트로시티 B동 316,317호 (문정동)",
+        "telephone": "02-402-0220",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "94fe7e78",
+      "clinic_name": "비앤씨피부과의원",
+      "region": "麻浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 마포구 만리재로 39, 비앤씨피부과빌딩 2, 3층 201호, 301호 (신공덕동)",
+        "telephone": "02-3144-4333",
+        "hours": [
+          "10:00-19:30",
+          "10:00-18:30",
+          "10:00-19:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "09:30-15:30",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "f4bc8f0a",
+      "clinic_name": "피부사랑피부과의원",
+      "region": "麻浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 마포구 월드컵북로 233-1, 1층 5호 (성산동)",
+        "telephone": "02-711-9757",
+        "hours": [
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          null,
+          "10:00-19:00",
+          "09:30-14:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "bf823ad7",
+      "clinic_name": "홍대고운세상피부과의원",
+      "region": "麻浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 마포구 월드컵로1길 14, 딜라이트스퀘어 A동 2층 202, 203호 (합정동, 마포 한강 푸르지오)",
+        "telephone": "3143-3822",
+        "hours": [
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "09:00-14:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "e755f790",
+      "clinic_name": "나의미래피부과의원",
+      "region": "麻浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 마포구 월드컵북로 381, 2층 208~210호 (상암동, 상암월드컵파크4단지상가)",
+        "telephone": "02-375-0500",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "b6046e77",
+      "clinic_name": "더힐피부과의원",
+      "region": "麻浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 마포구 마포대로 68, 5층 503~505호 (도화동, 마포아크로타워)",
+        "telephone": "02-707-1020",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "6fac9bab",
+      "clinic_name": "마포공덕에스앤유피부과의원",
+      "region": "麻浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 마포구 백범로 178, 마포신영지웰 2층 B204(일부),205,206,207호 (공덕동)",
+        "telephone": "02-706-5250",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "73f6167c",
+      "clinic_name": "백피부과의원",
+      "region": "麻浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 마포구 연희로 5, 2층 (동교동)",
+        "telephone": "02-334-1484",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "a98f55e8",
+      "clinic_name": "밴스피부과의원",
+      "region": "麻浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 마포구 양화로 144, MERCURE 앰배서더 HOTEL 홍대 3층 (동교동)",
+        "telephone": "02-6956-0650",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "3c7df53d",
+      "clinic_name": "서피부과의원",
+      "region": "麻浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 마포구 양화로 125, 경남관광빌딩 8층 (서교동)",
+        "telephone": "02-334-2898",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "24a26160",
+      "clinic_name": "아로하피부과의원",
+      "region": "麻浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 마포구 신촌로 262, 아르띠타워 가동 5층 501호 (아현동)",
+        "telephone": "02-6952-4880",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "7db4c6dd",
+      "clinic_name": "파스텔휴먼피부과의원",
+      "region": "城東區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 성동구 왕십리로 410, L동 224,225,226호 (하왕십리동, 센트라스)",
+        "telephone": "02-6953-7771",
+        "hours": [
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "09:30-15:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://pastelskin.com/",
+          "source_url": "https://pastelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://pastelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://pastelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://pastelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://pastelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://pastelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "09:30-15:00",
+          "source_url": "https://pastelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://pastelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://pastelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "일·공휴일 휴진·토요일 점심시간 없음",
+          "source_url": "https://pastelskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "cf005d3e",
+      "clinic_name": "강태욱피부과의원",
+      "region": "城東區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 성동구 행당로 84, 302호 (행당동, 한진종합상가)",
+        "telephone": "02-2291-9500",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "ab347149",
+      "clinic_name": "김동준피부과의원",
+      "region": "城東區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 성동구 행당로 87, 405호 (행당동, 대림리빙프라자)",
+        "telephone": "02-2281-6589",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "7b2b2c42",
+      "clinic_name": "김희옥피부과의원",
+      "region": "城東區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 성동구 독서당로 300, 5층 (금호동4가)",
+        "telephone": "02-2232-7582",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "5f0df54a",
+      "clinic_name": "라온피부과의원",
+      "region": "城東區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 성동구 고산자로 234, 5층 5-1호 (행당동)",
+        "telephone": "02-2299-7975",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "0333fdea",
+      "clinic_name": "미드림피부과의원",
+      "region": "城東區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 성동구 왕십리로 309, 304호 (행당동, 왕십리역이스타빌 )",
+        "telephone": "02-2292-7700",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "2ad1a428",
+      "clinic_name": "스페이스피부과의원",
+      "region": "城東區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 성동구 독서당로 202, 달공칠 에비뉴 (DAL. 07 AVENUE) 2,4층 203,204,401,402,403,404호 (옥수동)",
+        "telephone": "02-2298-8280",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.spacederma.co.kr/",
+          "source_url": "https://www.spacederma.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.spacederma.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.spacederma.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.spacederma.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.spacederma.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-15:00",
+          "source_url": "https://www.spacederma.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://www.spacederma.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "목·일요일 진료시간 공식 첫 화면에서 미기재 (휴진으로 단정하지 않음)",
+          "source_url": "https://www.spacederma.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "a6286223",
+      "clinic_name": "안진균피부과의원",
+      "region": "城東區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 성동구 독서당로 302, 303호 (금호동4가, 혜성빌딩)",
+        "telephone": "02-2292-7005",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "ae2a9aea",
+      "clinic_name": "나이스피부과의원",
+      "region": "中區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 중구 다산로 96, 4층 (신당동)",
+        "telephone": "02-2232-2502",
+        "hours": [
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-14:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "c15b276e",
+      "clinic_name": "리멤버피부과의원",
+      "region": "中區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 중구 다산로 128-1, 5층 (신당동)",
+        "telephone": "02-2234-7575",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "b4656e13",
+      "clinic_name": "맑은문피부과의원",
+      "region": "中區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 중구 퇴계로 447, 3층 314,315,316호 (황학동, 황학아크로타워)",
+        "telephone": "02-436-7575",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "cd4366b5",
+      "clinic_name": "맑은성모피부과의원",
+      "region": "中區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 중구 동호로 189, (신당동, 톰캣프라자)",
+        "telephone": "02-2231-5382",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "21697433",
+      "clinic_name": "서울참피부과의원",
+      "region": "中區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 중구 청구로 70, (신당동, 신진빌딩)",
+        "telephone": "02-2232-8277",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "b8dad9f6",
+      "clinic_name": "엠제이(MJ)올피부과의원",
+      "region": "中區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 중구 명동8가길 27, 5층 1호 (충무로2가, 선샤인빌딩)",
+        "telephone": "02-777-8275",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "7db81310",
+      "clinic_name": "나의미래피부과의원",
+      "region": "永登浦區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 영등포구 국제금융로2길 7, 3층 (여의도동, 두레빌딩)",
+        "telephone": "02-761-1010",
+        "hours": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.mymirae.co.kr/introduce/schedule",
+          "source_url": "https://www.mymirae.co.kr/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:30-20:00",
+          "source_url": "https://www.mymirae.co.kr/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:30-20:00",
+          "source_url": "https://www.mymirae.co.kr/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:30-20:00",
+          "source_url": "https://www.mymirae.co.kr/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:30-20:00",
+          "source_url": "https://www.mymirae.co.kr/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:30-20:00",
+          "source_url": "https://www.mymirae.co.kr/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-15:00",
+          "source_url": "https://www.mymirae.co.kr/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.mymirae.co.kr/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:30-14:30",
+          "source_url": "https://www.mymirae.co.kr/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "미용 시술 예약제·일요일 공휴일 휴진",
+          "source_url": "https://www.mymirae.co.kr/introduce/schedule",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "f168da75",
+      "clinic_name": "봄여름가을겨울피부과의원",
+      "region": "永登浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 영등포구 영중로 15, 타임스퀘어 지하1층 103호 (영등포동4가)",
+        "telephone": "02-2638-2045",
+        "hours": [
+          "10:30-20:00",
+          "10:30-19:30",
+          "10:30-19:30",
+          null,
+          "10:30-20:00",
+          "10:30-16:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "f7209bc2",
+      "clinic_name": "빛채운 피부과의원",
+      "region": "永登浦區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 영등포구 국제금융로 39, 301,302,303,308호 (여의도동, 브라이튼 여의도)",
+        "telephone": "02-6265-0108",
+        "hours": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.vitchaewoon.co.kr/",
+          "source_url": "https://www.vitchaewoon.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.vitchaewoon.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.vitchaewoon.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.vitchaewoon.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.vitchaewoon.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://www.vitchaewoon.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-16:00",
+          "source_url": "https://www.vitchaewoon.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.vitchaewoon.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "일요일·공휴일 휴진; 토요일 점심시간 없음",
+          "source_url": "https://www.vitchaewoon.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "e0ce472b",
+      "clinic_name": "연세리앤피부과의원",
+      "region": "永登浦區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 영등포구 영중로 18, 4층 (영등포동3가, 금강제화빌딩)",
+        "telephone": "02-2671-9300",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          null,
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "탈모·모발이식·피부질환·안티에이징",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "휴진(모발이식 수술만)",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "10:00-16:00",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "수요일 모발이식 수술만 진행; 일·공휴일 휴진",
+          "source_url": "https://www.leeand.co.kr/about-us/location-hours.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "b0c22586",
+      "clinic_name": "용피부과의원",
+      "region": "永登浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 영등포구 의사당대로 108, 3층 302호 (여의도동, 아일렉스)",
+        "telephone": "02-786-3779",
+        "hours": [
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          "10:00-18:30",
+          null,
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "dc763c92",
+      "clinic_name": "이지함피부과의원",
+      "region": "永登浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 영등포구 여의나루로 42, 5층 (여의도동)",
+        "telephone": "02-780-3733",
+        "hours": [
+          "10:00-19:30",
+          "10:00-19:30",
+          null,
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-15:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "ab5566fe",
+      "clinic_name": "계피부과의원",
+      "region": "永登浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 영등포구 영중로 68, (영등포동5가)",
+        "telephone": "02-2634-0109",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "82de058a",
+      "clinic_name": "더리버피부과의원",
+      "region": "永登浦區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 영등포구 양평로 68, 디엔빌딩 6층 (당산동6가)",
+        "telephone": "02-2677-9870",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "e7ccccec",
+      "clinic_name": "우태하한승경피부과의원",
+      "region": "龍山區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 용산구 한강대로 312, (갈월동, 하나은행, 우태하피부과, 서울약국)",
+        "telephone": "02-754-2590",
+        "hours": [
+          "10:00-18:00",
+          "10:00-21:00",
+          "10:00-18:00",
+          "10:00-21:00",
+          "10:00-18:00",
+          "09:00-15:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.wooskin.co.kr/",
+          "source_url": "https://www.wooskin.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-18:00",
+          "source_url": "https://www.wooskin.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-21:00",
+          "source_url": "https://www.wooskin.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-18:00",
+          "source_url": "https://www.wooskin.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-21:00",
+          "source_url": "https://www.wooskin.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-18:00",
+          "source_url": "https://www.wooskin.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "09:00-15:00",
+          "source_url": "https://www.wooskin.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.wooskin.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://www.wooskin.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "일·공휴일 휴진, 토요일 점심시간 없음",
+          "source_url": "https://www.wooskin.co.kr/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "e6c049fb",
+      "clinic_name": "이레피부과의원",
+      "region": "龍山區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 용산구 서빙고로 17, 판매시설동 2층 35~37호 (한강로3가)",
+        "telephone": "02-6949-3705",
+        "hours": [
+          "10:00-19:00",
+          "10:00-20:00",
+          "",
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-16:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "3dffba3b",
+      "clinic_name": "구도피부과의원",
+      "region": "龍山區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 용산구 독서당로 124, 3층 (한남동)",
+        "telephone": "02-749-5005",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "52fc76f6",
+      "clinic_name": "김낙인피부과의원",
+      "region": "龍山區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 용산구 한강대로 259, 210,211호 (갈월동, 고려에이트리움)",
+        "telephone": "02-2039-7550",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "4a9bee2c",
+      "clinic_name": "디오디피부과의원",
+      "region": "龍山區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 용산구 한강대로 95, 2층 213,214호 (한강로2가, 래미안용산)",
+        "telephone": "02-6925-0409",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "59b28579",
+      "clinic_name": "광화문헤리티크피부과의원",
+      "region": "鍾路區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 종로구 새문안로 91, 광화문 고려빌딩 2층 (신문로1가)",
+        "telephone": "02-733-2237",
+        "hours": [
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-14:30",
+          null
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "374a80fb",
+      "clinic_name": "에스앤유피부과의원",
+      "region": "鍾路區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 종로구 종로12길 15, (관철동)",
+        "telephone": "02-720-7582",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "09:30-13:00",
+          ""
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "d845d6ee",
+      "clinic_name": "연세에스웰피부과의원",
+      "region": "鍾路區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 종로구 종로 19, 404호 (종로1가, 르메이에르종로타운1)",
+        "telephone": "02-2075-7500",
+        "hours": [
+          "10:00-19:30",
+          "10:00-19:30",
+          "10:00-19:30",
+          "14:00-19:30",
+          "10:00-19:30",
+          "09:00-13:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://www.swellskin.com/",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "피부질환·레이저·피부클리닉",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:30",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-19:30",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:30",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "14:00-19:30",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-19:30",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "09:00-13:00",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00(평일)",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "일·공휴일 휴진",
+          "source_url": "https://www.swellskin.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "3f59d2ff",
+      "clinic_name": "맥스웰피부과의원",
+      "region": "鍾路區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 종로구 종로 33, 그랑서울 601호 일부호 (청진동)",
+        "telephone": "02-6930-5824",
+        "hours": null,
+        "hours_source": ""
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://jongno.maxwellhair.com/location/",
+          "source_url": "https://jongno.maxwellhair.com/location/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "탈모·모발이식",
+          "source_url": "https://jongno.maxwellhair.com/location/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://jongno.maxwellhair.com/location/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://jongno.maxwellhair.com/location/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://jongno.maxwellhair.com/location/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://jongno.maxwellhair.com/location/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://jongno.maxwellhair.com/location/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "09:00-14:00",
+          "source_url": "https://jongno.maxwellhair.com/location/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:30-14:30",
+          "source_url": "https://jongno.maxwellhair.com/location/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "치료시간은 별도: 평일 10-20, 토09-15; 일반 진료시간과 구분",
+          "source_url": "https://jongno.maxwellhair.com/location/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "eadc8a1a",
+      "clinic_name": "셀로디피부과의원 강서점",
+      "region": "江西區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강서구 공항대로 525, 비원오피스텔 2층 202~3호 (등촌동)",
+        "telephone": "02-3664-1675",
+        "hours": [
+          "10:00-19:00",
+          "10:00-20:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-20:00",
+          "09:30-15:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "source_url": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-19:00",
+          "source_url": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "09:30-15:00",
+          "source_url": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "일·공휴일 휴진, 토요일 점심시간 없음",
+          "source_url": "https://ks.cellodyskin.com/sub/sub-1/sub-3.php",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "79309922",
+      "clinic_name": "오가나셀피부과의원마곡점",
+      "region": "江西區",
+      "source_date": "2026-12-02",
+      "notes": "공식 사이트 관련 정보 1차 확보. 출처별 시각 검수 필요.",
+      "website_status": "official_site_checked",
+      "existing_db": {
+        "address": "서울특별시 강서구 마곡중앙로 105-7, 2층 (마곡동)",
+        "telephone": "02-2659-2888",
+        "hours": [
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "10:00-20:00",
+          "09:00-15:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [
+        {
+          "key": "website",
+          "label": "공식 홈페이지",
+          "value": "https://oganacell-magok.com/",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 홈페이지 대조"
+        },
+        {
+          "key": "service_categories",
+          "label": "공개 진료 분류",
+          "value": "리프팅·색소·혈관·제모·스킨부스터·여드름·흉터·바디",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 진료항목"
+        },
+        {
+          "key": "service_examples",
+          "label": "공개 시술/장비",
+          "value": "써마지, 울쎄라, 온다, 젠틀맥스, 브이빔",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 메뉴"
+        },
+        {
+          "key": "hours.mon",
+          "label": "월 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.tue",
+          "label": "화 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.wed",
+          "label": "수 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.thu",
+          "label": "목 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.fri",
+          "label": "금 진료시간",
+          "value": "10:00-20:00",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sat",
+          "label": "토 진료시간",
+          "value": "09:00-15:00",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours.sun",
+          "label": "일 진료시간",
+          "value": "휴진",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "lunch",
+          "label": "점심시간",
+          "value": "13:00-14:00",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 운영시간"
+        },
+        {
+          "key": "hours_exception",
+          "label": "공휴일·접수·변동 안내",
+          "value": "일·공휴일 휴진",
+          "source_url": "https://oganacell-magok.com/",
+          "origin": "공식 병원·지점 홈페이지",
+          "evidence_grade": "지점 공식 공지"
+        }
+      ],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "16b8ebf8",
+      "clinic_name": "오라클피부과의원(화곡점)",
+      "region": "江西區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강서구 화곡로 176-4, 7층 (화곡동)",
+        "telephone": "02-2605-1175",
+        "hours": [
+          "10:00-19:00",
+          "10:00-19:00",
+          "10:00-19:00",
+          null,
+          "10:00-19:00",
+          "10:00-15:00",
+          null
+        ],
+        "hours_source": "hira"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    },
+    {
+      "clinic_id": "33533d1e",
+      "clinic_name": "이고은피부과의원",
+      "region": "江西區",
+      "source_date": "2026-12-02",
+      "notes": "이번 조사 공식 홈페이지 직접 확인 미완료: 기존 DB 요일별 시간은 참고값이며 공개 승인용 데이터 아님.",
+      "website_status": "unverified",
+      "existing_db": {
+        "address": "서울특별시 강서구 화곡로 164, (화곡동)",
+        "telephone": "02-2606-0075",
+        "hours": [
+          "09:30-18:30",
+          "09:30-18:30",
+          "09:30-18:30",
+          "",
+          "09:30-18:30",
+          "09:30-15:00",
+          ""
+        ],
+        "hours_source": "web"
+      },
+      "fields": [],
+      "representative_photo": {
+        "candidate_url": "",
+        "source_page_url": "",
+        "photo_type": "",
+        "rights_status": "unverified",
+        "permission_evidence_url": "",
+        "selection_status": "not_checked",
+        "note": "병원 공식 홈페이지에서 사진 1장 후보 수집 필요; 사용권 확인 전 게시 금지"
+      }
+    }
+  ],
+  "photo_collection_policy": {
+    "scope": "one representative image candidate per clinic",
+    "source_priority": [
+      "official clinic interior photographs",
+      "official exterior or signage photographs",
+      "other clinic-produced facility image"
+    ],
+    "rights": "Do not download, embed, hotlink or republish until commercial usage permission documented; source URL is not a license",
+    "fallback": "no stock/AI fabricated photo; use neutral text/placeholder on public site unless license obtained"
+  },
+  "photo_candidate_count": 2
+}

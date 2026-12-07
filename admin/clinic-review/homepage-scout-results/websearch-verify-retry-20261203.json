@@ -1,0 +1,1387 @@
+[
+ {
+  "clinic_id": "a2419964",
+  "clinic_name": "마이피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.miclinic.net/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "da0bf45a",
+  "clinic_name": "마인드피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://mindskin.co.kr/theme/mindskinc/sub01/sub0102.php",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "clinic_id": "3c7df53d",
+  "clinic_name": "서피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.seoderma.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "299b6806",
+  "clinic_name": "연세SM피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://yssmskin.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "522d82ac",
+  "clinic_name": "마이디피부과의원이촌점",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.myd-i.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "b4656e13",
+  "clinic_name": "맑은문피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.clearmoon.kr/",
+  "pages": [
+   {
+    "url": "http://www.clearmoon.kr/",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "http://www.clearmoon.kr/?idx=intro/ct_5ade90d8dbe48",
+    "name": true,
+    "phone": false,
+    "street": false
+   },
+   {
+    "url": "http://www.clearmoon.kr/?idx=intro/ct_5ade90d9dbe50",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "http://www.clearmoon.kr/",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "b4656e13",
+  "clinic_name": "맑은문피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.clearmoon.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "clinic_id": "befa382e",
+  "clinic_name": "메이퓨어의원 마곡점",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.maypureclinic.com/en-US/magok",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "clinic_id": "c00d1057",
+  "clinic_name": "오라쁘띠의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.auraskin.co.kr/",
+  "pages": [
+   {
+    "url": "http://www.auraskin.co.kr/default/",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.auraskin.co.kr/default/suba/a1.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.auraskin.co.kr/default/suba/a4.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.auraskin.co.kr/default/subb/b1.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   },
+   {
+    "url": "http://www.auraskin.co.kr/default/subb/b2.php",
+    "name": true,
+    "phone": true,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.auraskin.co.kr/default/",
+  "result": "verified",
+  "evidence_url": "http://www.auraskin.co.kr/default/"
+ },
+ {
+  "clinic_id": "d94cdc2e",
+  "clinic_name": "메이퓨어의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.maypureclinic.com/mokdong",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "clinic_id": "f422123d",
+  "clinic_name": "그랑메디의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.granmedi.co.kr/main/main.php",
+  "pages": [
+   {
+    "url": "http://www.granmedi.co.kr/main/main.php",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "http://www.granmedi.co.kr/main/main.php",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "f422123d",
+  "clinic_name": "그랑메디의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.mylamar.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "0dad7cc2",
+  "clinic_name": "골드해피미래의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://goldhappylift.com/en_us/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "4fc7527b",
+  "clinic_name": "가야성모의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.gymaryclinic.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "0515c616",
+  "clinic_name": "(사)한국한센복지협회서울특별시지부부설의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://seoul.khwa.or.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "b1aff5ed",
+  "clinic_name": "WE(더블유이)의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.we-clinic.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "clinic_id": "7cf50e0f",
+  "clinic_name": "골든발란스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://goldenbalance-seoul.imweb.me/",
+  "pages": [],
+  "final_url": "https://goldenbalance-seoul.imweb.me/",
+  "result": "platform_page"
+ },
+ {
+  "clinic_id": "7cf50e0f",
+  "clinic_name": "골든발란스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://goldenratiospm.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "987c541d",
+  "clinic_name": "광진성모셀인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.smilesungmo.com",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "a0d804f7",
+  "clinic_name": "나인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.9skin2.co.kr/www/index.php",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "671fdb2e",
+  "clinic_name": "드림유의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.dreamuclinic.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "24051f48",
+  "clinic_name": "노벨의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.novelskin.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "2d0bf599",
+  "clinic_name": "라미에르의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://lamiereskin.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 406: Not Acceptable"
+ },
+ {
+  "clinic_id": "62598fa8",
+  "clinic_name": "노벨의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://novelskin.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "2dca7548",
+  "clinic_name": "김태균의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.knlclinic.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "7dbae6e0",
+  "clinic_name": "빈센트의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://vincentclinic.com",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "d3c20340",
+  "clinic_name": "삼성프렌드의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://friendme.ilikedoc.kr/",
+  "pages": [
+   {
+    "url": "http://friendme.ilikedoc.kr/noti/404.htm",
+    "name": false,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "http://friendme.ilikedoc.kr/noti/404.htm",
+  "result": "no_evidence"
+ },
+ {
+  "clinic_id": "d3c20340",
+  "clinic_name": "삼성프렌드의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.friendmc.com",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "6b04fa59",
+  "clinic_name": "강남펜타힐의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://m.pentahealing.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "6b04fa59",
+  "clinic_name": "강남펜타힐의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://pentahealing.a-gen.co.kr/kor/main/main.php",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "6fa0554c",
+  "clinic_name": "만택루쎄의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://luce-clinic.co.kr/Module/Intro/AboutView.asp",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "4062416f",
+  "clinic_name": "연세다인의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://dainmc.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "834bb710",
+  "clinic_name": "메디원의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.mdoclinic.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "7342dce5",
+  "clinic_name": "연세예일의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://ysyale.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "9979b5aa",
+  "clinic_name": "박가정의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://drparkfamilyclinic.imweb.me/",
+  "pages": [],
+  "final_url": "https://drparkfamilyclinic.imweb.me/",
+  "result": "platform_page"
+ },
+ {
+  "clinic_id": "9979b5aa",
+  "clinic_name": "박가정의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.drparks.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "253ebd56",
+  "clinic_name": "아산드림의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.asandrim.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "78c7ff94",
+  "clinic_name": "연세유의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.u-clinic.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "635d45e7",
+  "clinic_name": "아비쥬의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.abijouclinic-md.com/subpage/intro01.php",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "4601c283",
+  "clinic_name": "미래셀의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://miraecell.com/index.php",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [WinError 10054] 현재 연결은 원격 호스트에 의해 강제로 끊겼습니다>"
+ },
+ {
+  "clinic_id": "4f422def",
+  "clinic_name": "의료법인장안의료재단홈메디칼의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://m.homemedical.co.kr/page/page66",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "4f422def",
+  "clinic_name": "의료법인장안의료재단홈메디칼의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.hommedical.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "b84fe662",
+  "clinic_name": "예스미의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://yesmi3899600.com/20",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "938be733",
+  "clinic_name": "엘스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.elsclinic.com/blank-1",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "clinic_id": "41bf9af2",
+  "clinic_name": "지에이치에스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.ghsclinic.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "8f61f408",
+  "clinic_name": "맑은연세의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.pureysclinic.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "a08dee78",
+  "clinic_name": "아가파의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.agafarclinic.com/clinic/mia/index.html",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "7e4f2f0d",
+  "clinic_name": "예지미의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.clearskin.or.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "clinic_id": "00e4dc18",
+  "clinic_name": "은평더맑은의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.epthepure.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "e0a4a829",
+  "clinic_name": "서울에스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://seoulsclinic.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "67d94b48",
+  "clinic_name": "체인지업의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.changeupclinic.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "23e7c88a",
+  "clinic_name": "밀리의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.miliclinic.com/ko",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "6b6fe4d6",
+  "clinic_name": "명동점라라의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://myeongdonglala.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "clinic_id": "f3cb6f77",
+  "clinic_name": "종로세브란스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://jongrodr.creatorlink.net",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "450a3403",
+  "clinic_name": "중계우리들의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.wooriclinic.net/index.asp",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "856d05e3",
+  "clinic_name": "더바른의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.thebarunskin.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "9285b2e0",
+  "clinic_name": "참사랑의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.soalove.co.kr/Module/Intro/AboutView.asp",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "ed6eda72",
+  "clinic_name": "퀸스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://sb.wazzang.net/024472808/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "420cc8b0",
+  "clinic_name": "서울동안의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://seouldongan.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1081)>"
+ },
+ {
+  "clinic_id": "f863da45",
+  "clinic_name": "유스타의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.asyoustar.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "190808ce",
+  "clinic_name": "인성기념의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://insung.innobox.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "01ebe937",
+  "clinic_name": "큐티스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://qtis.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "7fd7eb89",
+  "clinic_name": "서울중앙의료의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.scc-health.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "0112b35c",
+  "clinic_name": "더프리티영의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://xn--9m1b93jvrlxxaoto07cmnd.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "4ac5e453",
+  "clinic_name": "연세그린의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.clinicgreen.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "5e9fe89b",
+  "clinic_name": "차앤유의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.cnuclinic.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1081)>"
+ },
+ {
+  "clinic_id": "5495b461",
+  "clinic_name": "예스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.ye-clinic.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "fd22dca0",
+  "clinic_name": "데카비의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://dekabiclinic.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "57fcf933",
+  "clinic_name": "한사랑의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://hsrclinic.net/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "260aecf0",
+  "clinic_name": "포웰의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://intro.fowellmedical.com/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 406: Not Acceptable"
+ },
+ {
+  "clinic_id": "185bd7a7",
+  "clinic_name": "서울에스(S)의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://seoulsclinic.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "ba5858bf",
+  "clinic_name": "서울크리스탈의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://seoulcrystal.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "cbc8fafe",
+  "clinic_name": "쉬즈힐의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.shstemcell.com/en/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "bff03c6c",
+  "clinic_name": "리메이크강남의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.remakeclinic.com/index.php",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "1a355abf",
+  "clinic_name": "마시멜로의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.msmskin.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "ad86bcd1",
+  "clinic_name": "메종프리베의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://dro.mspve.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "ad86bcd1",
+  "clinic_name": "메종프리베의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://drosclinic.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "7adcfde2",
+  "clinic_name": "모텐셜의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://motential.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "clinic_id": "24263e59",
+  "clinic_name": "키올의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.kyol.world/booknow",
+  "pages": [
+   {
+    "url": "https://www.kyol.world/booknow",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.kyol.world/booknow",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "24263e59",
+  "clinic_name": "키올의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://kyol.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "58746686",
+  "clinic_name": "미드나잇의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://midnightclinic.co.kr/bbs/board.php?bo_table=0101",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "40c36ddc",
+  "clinic_name": "미샹떼의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.misangte.co.kr",
+  "pages": [
+   {
+    "url": "http://www.misangte.co.kr",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "http://www.misangte.co.kr/member/sitemap.html",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "http://www.misangte.co.kr/sub/sub01/sub0103.html",
+    "name": true,
+    "phone": false,
+    "street": true
+   },
+   {
+    "url": "http://www.misangte.co.kr/sub/sub01/sub0101.html",
+    "name": true,
+    "phone": false,
+    "street": true
+   }
+  ],
+  "final_url": "http://www.misangte.co.kr",
+  "result": "verified",
+  "evidence_url": "http://www.misangte.co.kr"
+ },
+ {
+  "clinic_id": "d5a5a012",
+  "clinic_name": "민앤민의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://minhospital.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "326510a3",
+  "clinic_name": "뷰앤플의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://bnp.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [WinError 10061] 대상 컴퓨터에서 연결을 거부했으므로 연결하지 못했습니다>"
+ },
+ {
+  "clinic_id": "7786201a",
+  "clinic_name": "스케줄의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://scheduleclinic.kr/sub1.php?page=3",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "cc54dc65",
+  "clinic_name": "엔슬림의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://m.naslim.net/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "8f495cb1",
+  "clinic_name": "엘레브의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.elevclinic.co.kr/HOME",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "2376a33b",
+  "clinic_name": "엠지의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.bodyline24.com",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "a161aa6a",
+  "clinic_name": "유에이치셀의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://uhcell.com/en/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "clinic_id": "f020bdfd",
+  "clinic_name": "이지미의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.easymi.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "ae114549",
+  "clinic_name": "임지연의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.b10000.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "a08c9d37",
+  "clinic_name": "차소연의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://chaskinclinic.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "43aa135d",
+  "clinic_name": "청담솔루션의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.sollution.co.kr/sollutionclinic",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "43aa135d",
+  "clinic_name": "청담솔루션의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.sollution.co.kr/44",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "65236e5f",
+  "clinic_name": "청담이음엘의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.ieumlclinic.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "24e049d1",
+  "clinic_name": "청담헤아린의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.healinclinic.com/main/main.php",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1081)>"
+ },
+ {
+  "clinic_id": "24e049d1",
+  "clinic_name": "청담헤아린의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://m.healinclinic.com/intro/intro03.php",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1081)>"
+ },
+ {
+  "clinic_id": "95a6442c",
+  "clinic_name": "카이로스의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://kairos4u.com/main/main.html",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "clinic_id": "88dc7293",
+  "clinic_name": "포르테의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://forte-clinic.com/renew/kor/about/come.html",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "037782ff",
+  "clinic_name": "플랜미의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://planmeclinic.com/new2014/index.html",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "1b6a2499",
+  "clinic_name": "대치수피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.slimlineskin.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "e088ab98",
+  "clinic_name": "보스피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://vos.co.kr/n_home/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "5dd8d8e3",
+  "clinic_name": "젤피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://zellskin.com/mobile/01_zell/zell_0601.html",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "550aa401",
+  "clinic_name": "타임리스피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://tlskin.kr/theme/tlskingd/sub/skincare9070.php",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 500: Internal Server Error"
+ },
+ {
+  "clinic_id": "b3bc33a1",
+  "clinic_name": "탑메디피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.topmediskin.com/index.php?device=pc",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "8aeb84c6",
+  "clinic_name": "타임리스피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://tlskin.com/",
+  "pages": [
+   {
+    "url": "https://tlskin.com/ko",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://tlskin.com/ko",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "8aeb84c6",
+  "clinic_name": "타임리스피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://mtimeless3.dgweb.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "0849ef9c",
+  "clinic_name": "서아송피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://good-doctor.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "fd9545b7",
+  "clinic_name": "망우이지함피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://mw.ljh.co.kr/sub/sub_2/sub_1.php",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "da5e1d3b",
+  "clinic_name": "닥터윤뷰티플의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.닥터윤.net/sub/sub0207.php",
+  "pages": [],
+  "result": "error",
+  "error": "UnicodeEncodeError: 'latin-1' codec can't encode characters in position 4-6: ordinal not in range(256)"
+ },
+ {
+  "clinic_id": "8212284b",
+  "clinic_name": "메이퓨어의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://maypure.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "clinic_id": "abb08da8",
+  "clinic_name": "뷰티즈의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://myeongdong.beautyon.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: "
+ },
+ {
+  "clinic_id": "f94da0d1",
+  "clinic_name": "김인중성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.ijclinic.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "04b2f476",
+  "clinic_name": "노상훈성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.sinson1004.com",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "5977e182",
+  "clinic_name": "오용섭피부과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://dermatopia.co.kr/news/lecture_v.asp?gubun=&keyword=&page=49&srno=2949",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "70745688",
+  "clinic_name": "메이퓨어의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.maypureclinic.com/en-US/suseo",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "clinic_id": "70745688",
+  "clinic_name": "메이퓨어의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://m.maypure.net/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "clinic_id": "349eb805",
+  "clinic_name": "메이퓨어의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.maypureclinic.com/en-US/junggye-eunhaeng-sageori",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "clinic_id": "349eb805",
+  "clinic_name": "메이퓨어의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.maypureclinic.com/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "clinic_id": "462d881f",
+  "clinic_name": "미사랑성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.eoprs.co.kr",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "061690db",
+  "clinic_name": "바이브성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://en.vibeprs.com/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "clinic_id": "e8213ec5",
+  "clinic_name": "비온성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.bion-ps.com",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "398d827e",
+  "clinic_name": "어반성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.urbanprs.com/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe l"
+ },
+ {
+  "clinic_id": "cf9dea02",
+  "clinic_name": "에이탑성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.atopps.com/about/about.php",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "cf9dea02",
+  "clinic_name": "에이탑성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://atopps.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "222ce65a",
+  "clinic_name": "엘브이성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.lv-ps.com/en",
+  "pages": [
+   {
+    "url": "https://www.lv-ps.com/en",
+    "name": false,
+    "phone": true,
+    "street": false
+   },
+   {
+    "url": "https://www.lv-ps.com/en/about",
+    "name": false,
+    "phone": true,
+    "street": false
+   }
+  ],
+  "final_url": "https://www.lv-ps.com/en",
+  "result": "contact_only"
+ },
+ {
+  "clinic_id": "222ce65a",
+  "clinic_name": "엘브이성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.lvprs.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11002] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "5d7821f9",
+  "clinic_name": "연세아이즈성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://yonseieyes.com/?mode=view&no=15669&pidx=review",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "clinic_id": "0e62ba1b",
+  "clinic_name": "오라(AURA)성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.aura4u.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "212a8c4a",
+  "clinic_name": "옴므앤팜므성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://m.dr4nose.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "e32ec3c6",
+  "clinic_name": "정웅기성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.eyejeong.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1081)>"
+ },
+ {
+  "clinic_id": "e32ec3c6",
+  "clinic_name": "정웅기성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://www.eyejeong.com:9017/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1081)>"
+ },
+ {
+  "clinic_id": "7db38048",
+  "clinic_name": "제이드성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://jadeclinic.co.kr/new/",
+  "pages": [],
+  "result": "error",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "clinic_id": "4700a8fd",
+  "clinic_name": "코코성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://m.kodoctor.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "34ca28a1",
+  "clinic_name": "토마토성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.tomato-clinic.com",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "b772257b",
+  "clinic_name": "하태원성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.taewonha.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "7c8e34c2",
+  "clinic_name": "물방울성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "https://mbwps.com/",
+  "pages": [
+   {
+    "url": "https://mbwps.com/",
+    "name": true,
+    "phone": false,
+    "street": false
+   }
+  ],
+  "final_url": "https://mbwps.com/",
+  "result": "name_only"
+ },
+ {
+  "clinic_id": "7c8e34c2",
+  "clinic_name": "물방울성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://moolbangwool.com/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "e8f5327b",
+  "clinic_name": "유캔비성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://kimjunho.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ },
+ {
+  "clinic_id": "c69de6ac",
+  "clinic_name": "임태균성형외과의원",
+  "prev_reason": "web_search_candidate",
+  "candidate_url": "http://www.cyclinic.co.kr/",
+  "pages": [],
+  "result": "error",
+  "error": "URLError: <urlopen error [Errno 11001] getaddrinfo failed>"
+ }
+]
