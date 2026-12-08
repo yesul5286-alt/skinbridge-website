@@ -74,9 +74,16 @@
   // 다른 스크립트(nov-ad 의 시술 선택 등)에서 문구를 바꿔 쓸 수 있게 공개
   window.selenaLine = { tag, href, withTag: text => href(text + '\n' + tag) };
 
+  // 2026-12-08: 휴대폰 친구 추가는 lin.ee 대신 line.me/R 주소로 연다.
+  // lin.ee 는 LINE 앱이 바로 열리는 주소가 아니라서, 페이스북·인스타 앱 안에서 누르면
+  // 「Open LINE to continue」 웹 화면이 한 번 더 뜬다(go/ 광고 클릭 9번 → 친구 추가 0명).
+  // line.me/R/* 은 LINE 앱이 등록한 주소라 누르면 앱이 바로 열린다(dec-ad 대화창 링크와 같은 방식).
+  const FRIEND_APP_URL = 'https://line.me/R/ti/p/' + encodeURIComponent(LINE_ID);
+  const friendHref = () => isMobile ? FRIEND_APP_URL : FRIEND_URL;
+
   document.querySelectorAll('a.js-line').forEach(link => {
     // 2026-12-05: data-line="friend" 버튼(go/ 한 화면 페이지)은 대화창 대신 친구 추가 링크로 연다
-    link.href = link.dataset.line === 'friend' ? FRIEND_URL : href('您好，我想諮詢療程 ' + tag);
+    link.href = link.dataset.line === 'friend' ? friendHref() : href('您好，我想諮詢療程 ' + tag);
     link.dataset.lineSource = tag;
   });
 
