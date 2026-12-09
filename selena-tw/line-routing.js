@@ -94,6 +94,22 @@
   if (TRACK_URL) {
     const ua = navigator.userAgent || '';
     const app = /FBAN|FBAV|FB_IAB/.test(ua) ? 'FB' : /Instagram/.test(ua) ? 'IG' : /Line\//.test(ua) ? 'LINE' : /Barcelona|Threads/.test(ua) ? 'TH' : '';
+    // 2026-12-09 메타에 실제 결과 돌려주기: LINE 친구 추가가 이 클릭과 짝지어지면 서버가 메타 전환 API 로 알린다.
+    // 메타가 같은 광고 클릭으로 알아보도록 광고 클릭 ID(fbclid → fbc)와 브라우저 ID(_fbp)를 함께 보낸다.
+    // 이름·전화 같은 개인 정보는 보내지 않는다.
+    const cookie = name => {
+      const m = document.cookie.match(new RegExp('(?:^|; )' + name + '=([^;]*)'));
+      return m ? decodeURIComponent(m[1]) : '';
+    };
+    const fbclid = (params.get('fbclid') || '').trim();
+    try {
+      if (fbclid) sessionStorage.setItem('selenaFbc', 'fb.1.' + Date.now() + '.' + fbclid);
+    } catch (_) { /* 저장소를 못 쓰면 쿠키만 쓴다 */ }
+    const fbc = () => {
+      let saved = '';
+      try { saved = sessionStorage.getItem('selenaFbc') || ''; } catch (_) { /* 무시 */ }
+      return cookie('_fbc') || saved;
+    };
     const send = () => {
       const data = JSON.stringify({
         id: (Math.random().toString(36).slice(2, 10) + '00000000').slice(0, 8),
@@ -101,7 +117,9 @@
         us: params.get('utm_source') || '', um: params.get('utm_medium') || '',
         uc: params.get('utm_campaign') || '', ut: content,
         pg: location.pathname + (params.has('preview') ? ' (preview)' : ''),
-        app
+        app,
+        fbc: fbc(), fbp: cookie('_fbp'), ua: ua.slice(0, 400),
+        url: location.origin + location.pathname
       });
       const url = TRACK_URL + '?t=c';
       try {
