@@ -19,14 +19,14 @@
   document.getElementById('lineBtn').addEventListener('click',function(){
     if(isProduction && typeof window.fbq==='function'){IDS.forEach(function(id){window.fbq('trackSingle',id,'Contact')})}
     var list=picked();
-    var text='您好，我看到 SELENA 12月廣告，想詢問：\n'+(list.length?list.map(function(s){return '・'+s}).join('\n'):'・（想了解的療程）')+'\n預計來韓日期：\n（我會附上廣告截圖）\n#SELENA_202612';
+    var text='您好，我看到 SELENA 12月廣告，想詢問：\n'+(list.length?list.map(function(s){return '・'+s}).join('\n'):'・（想了解的療程）')+'\n預計來韓日期：\n#SELENA_202612';
     // 2026-11-15: 고른 시술 + 유입 꼬리표를 LINE 대화창에 미리 입력해서 연다 (line-routing.js)
     // 2026-12-09: 버튼은 data-line="friend" → 휴대폰은 LINE 계정 프로필(친구 추가) 화면으로 연다.
     // 대화창에 미리 넣던 문구는 넣을 수 없으니, 누를 때 복사해 두고 친구 추가 뒤 붙여 넣게 안내한다.
     if(window.selenaLine && this.dataset.line!=='friend'){this.href=window.selenaLine.withTag(text);show('LINE 開啟後，直接傳送訊息即可');return;}
     try{
-      navigator.clipboard.writeText(text).then(function(){show('已複製詢問內容，加好友後請在聊天室貼上，並附上廣告截圖')},function(){show('加好友後，請告訴我們想了解的療程，並附上廣告截圖')});
-    }catch(e){show('加好友後，請告訴我們想了解的療程，並附上廣告截圖')}
+      navigator.clipboard.writeText(text).then(function(){show('已複製詢問內容，加好友後請在聊天室貼上')},function(){show('加好友後，請告訴我們想了解的療程')});
+    }catch(e){show('加好友後，請告訴我們想了解的療程')}
   });
   update();
 })();

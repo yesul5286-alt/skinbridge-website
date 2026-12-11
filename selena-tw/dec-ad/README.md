@@ -25,12 +25,12 @@ fixed LINE consultation bar are retained. The new campaign route is
 - The plan illustration retains its 1,658,000 KRW pre-tax offer, with the
   device-generation wording removed to match the December source.
 
-## Unchanged 5% reward
+## Group 5% discount · 2026-12-11
 
-The user explicitly requested continuation of the November reward. It requires
-spending at least KRW 3,000,000 before VAT and presenting the ad screenshot
-during LINE consultation. Credit cannot be used the same day and is valid for
-six months. This is future-use credit, not an immediate discount.
+The user replaced the November single-person 5% reward credit. The only offer is
+now: four or more people visiting together, each spending at least KRW 3,000,000
+(before VAT), get 5% off. No ad screenshot is asked for, so the screenshot
+reminder was removed from the LINE message as well.
 
 ## Source and rendering
 
@@ -56,8 +56,7 @@ to `../nov-ad/img/` so the approved photographs are reused without re-encoding.
 
 Reuse `../line-routing.js?v=20261115-tag`, the existing official LINE account
 `@168qbbhv`, source tags and `https://lin.ee/pjUu4a4` fallback. Preserve the
-selection count, selected procedure names, travel-date prompt and screenshot
-reminder; the introduction and `#SELENA_202612` identify the December campaign.
+selection count, selected procedure names and travel-date prompt; the introduction and `#SELENA_202612` identify the December campaign.
 The visitor reviews and sends the prepared message in LINE.
 
 The two original Meta Pixel destinations are retained. Pixels and Contact
