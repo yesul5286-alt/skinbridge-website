@@ -96,29 +96,31 @@ def _svg(key, title, body, *, width=1080, height=1080):
     )
 
 
-def reward_banner():
-    """Keep the reward artwork and all conditions; replace its three dates."""
+def group_banner():
+    """Group offer (4+ people, each KRW 3M+ before VAT, 5% off) on the old artwork."""
     body = [
-        '<defs>'
-        '<linearGradient id="dec-reward-copy-bg" x1="0" y1="0" x2="1" y2="0">'
-        '<stop offset="0" stop-color="#211f1c"/>'
-        '<stop offset=".5" stop-color="#1d1b18"/>'
-        '<stop offset="1" stop-color="#1b1916"/>'
+        '<defs><linearGradient id="dec-group-gold" x1="0" y1="0" x2="0" y2="1">'
+        '<stop offset="0" stop-color="#f7e3b4"/><stop offset="1" stop-color="#b88a45"/>'
         '</linearGradient></defs>',
-        _image("reward.jpg"),
-        # The original red pill, 5%, threshold and conditions stay intact.
-        _rect(407, 156, 266, 31, _WINE),
-        _text(540, 181, "SELENA 弘大 12月限定", size=26, anchor="middle"),
-        _rect(276, 756, 530, 35, "url(#dec-reward-copy-bg)"),
-        _text(540, 786, "拉提・喬雅露・黃金微針 12月活動同步進行中",
-              size=25, fill="#d8d5ce", anchor="middle"),
-        _rect(424, 796, 234, 27, "url(#dec-reward-copy-bg)"),
-        _text(540, 818, "2026.12.01 – 12.31", size=22,
-              fill="#d8d5ce", anchor="middle"),
+        '<image href="img/group-bg.jpg" width="1080" height="1080"/>',
+        _rect(396, 150, 288, 42, _WINE, radius=21),
+        _text(540, 180, "SELENA 弘大 12月限定", size=25, anchor="middle"),
+        _text(540, 292, "4人以上同行", size=68, weight=900, fill="#fff", anchor="middle"),
+        _text(540, 362, "每人消費滿 300萬韓元", size=40, fill=_GOLD, anchor="middle"),
+        _text(292, 612, "享", size=64, weight=900, anchor="middle"),
+        _text(575, 636, "5%", size=290, fill="url(#dec-group-gold)",
+              family=_SERIF, anchor="middle"),
+        _text(540, 748, "折扣優惠", size=92, weight=900, anchor="middle"),
+        _text(540, 812, "2026.12.01 – 12.31", size=26, fill="#d8d5ce", anchor="middle"),
+        _rect(192, 886, 696, 76, "none", radius=38,
+              extra=f'stroke="{_GOLD}" stroke-width="2"'),
+        _text(540, 935, "揪姊妹一起來，每人享 95 折", size=32, fill=_GOLD, anchor="middle"),
+        _text(540, 1020, "＊消費金額以未含增值稅計算｜每人皆須消費滿 300萬韓元",
+              size=24, weight=500, fill="#d8d5ce", anchor="middle"),
     ]
     return _svg(
-        "reward", "SELENA 12月：消費滿300萬韓元（未稅）享5%回饋金；"
-        "2026.12.01–12.31。LINE諮詢時出示廣告截圖，當日不可使用，6個月內有效。",
+        "group", "SELENA 12月：4人以上同行，每人消費滿300萬韓元（未含增值稅），"
+        "每人享5%折扣；2026.12.01–12.31。",
         "".join(body),
     )
 
