@@ -110,10 +110,32 @@
       try { saved = sessionStorage.getItem('selenaFbc') || ''; } catch (_) { /* 무시 */ }
       return cookie('_fbc') || saved;
     };
-    const send = () => {
+    const post = (url, data) => {
+      try {
+        if (navigator.sendBeacon && navigator.sendBeacon(url, new Blob([data], { type: 'text/plain' }))) return;
+      } catch (_) { /* 아래 방법으로 */ }
+      try { fetch(url, { method: 'POST', body: data, mode: 'no-cors', keepalive: true }); } catch (_) { /* 기록 실패는 무시 */ }
+    };
+    // 2026-12-11: data-pos 가 있는 버튼(go/)은 누른 뒤 3초 안에 LINE 앱으로 넘어갔는지도 남긴다.
+    //   app = 화면이 가려짐(LINE 앱이 열림), page = 다른 웹 화면으로 이동(「請啟動LINE應用程式」), stay = 그대로
+    const watch = id => {
+      let last = '';
+      const tell = r => { if (last === r || last === 'page') return; last = r; post(TRACK_URL + '?t=r', JSON.stringify({ id, r })); };
+      const onHide = () => { if (document.visibilityState === 'hidden') tell('app'); };
+      const onPage = () => tell('page');
+      document.addEventListener('visibilitychange', onHide);
+      window.addEventListener('pagehide', onPage);
+      setTimeout(() => {
+        document.removeEventListener('visibilitychange', onHide);
+        window.removeEventListener('pagehide', onPage);
+        if (!last) tell('stay');
+      }, 3000);
+    };
+    const send = pos => {
+      const id = (Math.random().toString(36).slice(2, 10) + '00000000').slice(0, 8);
       const data = JSON.stringify({
-        id: (Math.random().toString(36).slice(2, 10) + '00000000').slice(0, 8),
-        tag,
+        id,
+        tag, pos,
         us: params.get('utm_source') || '', um: params.get('utm_medium') || '',
         uc: params.get('utm_campaign') || '', ut: content,
         pg: location.pathname + (params.has('preview') ? ' (preview)' : ''),
@@ -121,14 +143,12 @@
         fbc: fbc(), fbp: cookie('_fbp'), ua: ua.slice(0, 400),
         url: location.origin + location.pathname
       });
-      const url = TRACK_URL + '?t=c';
-      try {
-        if (navigator.sendBeacon && navigator.sendBeacon(url, new Blob([data], { type: 'text/plain' }))) return;
-      } catch (_) { /* 아래 방법으로 */ }
-      try { fetch(url, { method: 'POST', body: data, mode: 'no-cors', keepalive: true }); } catch (_) { /* 기록 실패는 무시 */ }
+      post(TRACK_URL + '?t=c', data);
+      if (pos) watch(id);
     };
     document.addEventListener('click', e => {
-      if (e.target.closest && e.target.closest('a.js-line')) send();
+      const link = e.target.closest && e.target.closest('a.js-line');
+      if (link) send(link.dataset.pos || '');
     }, true);
   }
 })();

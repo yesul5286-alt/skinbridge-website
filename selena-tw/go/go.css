@@ -16,6 +16,9 @@ body{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;-w
 /* 첫 포스터: 화면 높이에 맞춰 줄어듦 */
 .poster{display:block;width:min(100%,calc((100vh - 215px) * .8));width:min(100%,calc((100svh - 215px) * .8));margin:0 auto;aspect-ratio:4/5;overflow:hidden}
 .poster img{display:block;width:100%;height:100%;object-fit:cover}
+.poster.tall{aspect-ratio:3/4;width:min(100%,calc((100svh - 215px) * .75))}
+/* 광고별 첫 화면을 고르는 동안 리쥬란이 먼저 보이지 않게 */
+.first-onda #hero img,.first-juvelook #hero img,.first-onda #hero .strip,.first-juvelook #hero .strip{visibility:hidden}
 .strip{padding:11px 16px 12px;text-align:center;font-size:14px;color:var(--sub);border-bottom:1px solid var(--line)}
 .strip b{font-family:'Noto Serif TC',serif;font-size:19px;color:var(--gold2);font-weight:700;margin-right:2px}
 
@@ -36,9 +39,8 @@ body{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;-w
 
 /* 가격 상자 (단계) */
 .plan{border:1px solid var(--line);background:var(--ink2)}
-.plan a{display:block;color:inherit;text-decoration:none;padding:14px 14px 13px}
-.plan a+a{border-top:1px dashed var(--line)}
-.plan a:active{background:var(--ink3)}
+.plan .item{padding:14px 14px 13px}
+.plan .item+.item{border-top:1px dashed var(--line)}
 .tier{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--txt);margin-bottom:7px}
 .tier.up{color:var(--gold)}
 .row{display:flex;justify-content:space-between;align-items:flex-end;gap:12px}
@@ -96,7 +98,6 @@ body{font-family:'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif;-w
 /* 밝은 포스터 액자 (A안): 먹색 여백 + 금색 가는 테두리 + 위아래 숨 쉴 공간 */
 .framed{display:block;margin:26px 2px 22px;padding:10px;background:#0b0d10;border:1px solid var(--gold);box-shadow:0 0 0 4px var(--ink),0 0 0 5px var(--line),0 14px 30px rgba(0,0,0,.45)}
 .framed img{display:block;width:100%;height:auto}
-.framed:active{filter:brightness(.97)}
 /* 원장 카드 (2026-12-05) */
 .doc{display:flex;gap:14px;align-items:center;margin-top:18px;background:var(--ink2);border:1px solid var(--line)}
 .doc img{flex:none;width:40%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
