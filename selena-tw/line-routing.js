@@ -138,6 +138,7 @@
         tag, pos,
         us: params.get('utm_source') || '', um: params.get('utm_medium') || '',
         uc: params.get('utm_campaign') || '', ut: content,
+        pl: params.get('utm_term') || '', // 메타 노출 위치: 광고 링크의 utm_term={{placement}} (2026-12-15)
         pg: location.pathname + (params.has('preview') ? ' (preview)' : ''),
         app,
         fbc: fbc(), fbp: cookie('_fbp'), ua: ua.slice(0, 400),
