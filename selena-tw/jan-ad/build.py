@@ -58,6 +58,11 @@ banners._KINDS['potenza'].update({
 })
 
 
+def to_jan(svg):
+    return (svg.replace('2026.12.01 – 12.31', '2027.01.01 – 01.31')
+            .replace('2026.12.01–12.31', '2027.01.01–01.31').replace('12月', '1月'))
+
+
 def hero(kind):
     svg = banners.hero_banner(kind)
     # img/{kind}.jpg 는 nov-ad 원본에서 「11月限定優惠」 줄만 지운 것 → 같은 자리에 1월로 다시 쓴다
@@ -66,8 +71,7 @@ def hero(kind):
     svg, m = re.subn(r'<text x="65" y="410"([^>]*?) textLength="79"[^>]*>12</text>',
                      r'<text x="65" y="410"\1>1月限定優惠</text>', svg)
     assert n == m == 1 and f'img/{kind}.jpg' in svg
-    return (svg.replace('2026.12.01 – 12.31', '2027.01.01 – 01.31')
-            .replace('2026.12.01–12.31', '2027.01.01–01.31').replace('12月', '1月'))
+    return to_jan(svg)
 
 
 def cards(groups):
@@ -82,12 +86,15 @@ def cards(groups):
 
 
 page = (HERE / 'index.template.html').read_text(encoding='utf-8')
+# 4명 이상 동행, 1인 300만 원(부가세 전) 이상 → 5% 할인. 1월에도 유지(2026-12-31 사용자 확인)
+page = page.replace('{{GROUP}}', to_jan(banners.group_banner()))
 page = page.replace('{{LIFTING_HERO}}', hero('lifting')).replace('{{PORES_HERO}}', hero('potenza'))
 page = page.replace('{{LIFTING_PLAN}}', banners.lifting_plan_banner())
 for key, groups in GROUPS.items():
     page = page.replace('{{' + key + '_ITEMS}}', cards(groups))
 assert '{{' not in page and page.count('type="checkbox"') == 27
-for stale in ('12月', '11月', '2026.', '1,154,000', '同行'):
+for stale in ('12月', '11月', '2026.', '1,154,000'):
     assert stale not in page, stale
+assert page.count('4人以上同行') >= 2
 (HERE / 'index.html').write_text(page, encoding='utf-8', newline='\n')
 print('ok', len(page))

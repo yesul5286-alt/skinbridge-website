@@ -49,7 +49,6 @@ header.top p{font-size:13px;color:var(--muted);margin-top:4px}
 
 /* 1월: 주제별 작은 제목 */
 header.top p.theme{font-family:"Noto Serif TC",serif;font-weight:700;font-size:15px;color:var(--gold);margin-top:5px}
-header.top+.sec{margin-top:0}
 .list h3{font-family:"Noto Serif TC",serif;font-size:16.5px;font-weight:700;color:var(--gold);margin:24px 2px 0;padding-left:11px;border-left:3px solid var(--gold);line-height:1.45}
 .list h3:first-child{margin-top:12px}
 .item .p{display:block}
