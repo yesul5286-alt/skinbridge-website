@@ -17,7 +17,7 @@ window.SELENA_PRICES = {
     "anti-aging-order": [
       { zh: "Juvelook Skin 2cc＋LDM 5分鐘", ko: "쥬베룩 스킨 2cc + LDM 5분", price: "146,000" },
       { zh: "海芙電波 600發＋海芙音波 600發＋LDM 12分鐘", ko: "볼뉴머 600샷 + 슈링크 600샷 + LDM 12분", price: "831,000" },
-      { zh: "ONDA 70KJ＋鈦提升 40KJ", ko: "온다 70KJ + 티타늄 40KJ", price: "1,154,000" },
+      { zh: "ONDA 70KJ＋鈦提升 40KJ", ko: "온다 70KJ + 티타늄 40KJ", price: "1,150,000" },
       { zh: "鳳凰電波 600發＋ONDA 10萬焦＋鈦提升 80KJ", ko: "써마지 600샷 + 온다 10만J + 티타늄 80KJ", price: "3,665,000" },
     ],
     // 5편 수광 주사 어떻게 고를까
@@ -37,7 +37,7 @@ window.SELENA_PRICES = {
     // 7편 연인과 같이 받아도 좋은 시술 (처짐 → 리프팅, 다운타임 없는 슈링크·온다)
     "couple": [
       { zh: "海芙音波 600發＋LDM 5分鐘", ko: "슈링크 600샷 + LDM 5분", price: "219,000" },
-      { zh: "ONDA 70KJ＋鈦提升 40KJ", ko: "온다 70KJ + 티타늄 40KJ", price: "1,154,000" },
+      { zh: "ONDA 70KJ＋鈦提升 40KJ", ko: "온다 70KJ + 티타늄 40KJ", price: "1,150,000" },
       { zh: "ONDA 70KJ＋美版音波 300發", ko: "온다 70KJ + 울쎄라 300샷", price: "1,658,000" },
     ],
     // 9편 포텐자 (공식 POTENZA 포스터 + 성탄 포스터)
