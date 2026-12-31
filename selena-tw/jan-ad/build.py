@@ -85,14 +85,26 @@ def cards(groups):
     return '\n   '.join(out)
 
 
+# 세르프 600샷 얼리버드(병원 포스터 2026-12-24): 1월 149만·2월 159만·3월부터 169만, 부가세 별도. 27가지와 별개 행사
+XERF = ('XERF 電波 600發（1月早鳥）', 1490000, '2月 159萬、3月起 169萬韓元。須於1月內完成療程購買')
+
+
+def xerf_item():
+    name, net, sub = XERF
+    return (f'<label class="item"><input type="checkbox" data-name="{escape(name)}" data-net="{net}">'
+            f'<span class="t"><b>{escape(name)}</b><span class="p">{net:,}韓元<span>未含增值稅</span></span>'
+            f'<small>{escape(sub)}</small></span></label>')
+
+
 page = (HERE / 'index.template.html').read_text(encoding='utf-8')
 # 4명 이상 동행, 1인 300만 원(부가세 전) 이상 → 5% 할인. 1월에도 유지(2026-12-31 사용자 확인)
 page = page.replace('{{GROUP}}', to_jan(banners.group_banner()))
 page = page.replace('{{LIFTING_HERO}}', hero('lifting')).replace('{{PORES_HERO}}', hero('potenza'))
 page = page.replace('{{LIFTING_PLAN}}', banners.lifting_plan_banner())
+page = page.replace('{{XERF_ITEM}}', xerf_item())
 for key, groups in GROUPS.items():
     page = page.replace('{{' + key + '_ITEMS}}', cards(groups))
-assert '{{' not in page and page.count('type="checkbox"') == 27
+assert '{{' not in page and page.count('type="checkbox"') == 28
 for stale in ('12月', '11月', '2026.', '1,154,000'):
     assert stale not in page, stale
 assert page.count('4人以上同行') >= 2
