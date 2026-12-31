@@ -53,3 +53,6 @@ header.top p.theme{font-family:"Noto Serif TC",serif;font-weight:700;font-size:1
 .list h3:first-child{margin-top:12px}
 .item .p{display:block}
 .info ul+p{margin-top:12px}
+
+/* 세르프 얼리버드 포스터 + 선택 칸 */
+.early{margin-top:0}
