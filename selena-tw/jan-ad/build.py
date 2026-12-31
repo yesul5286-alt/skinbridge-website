@@ -1,5 +1,5 @@
 """1월(2027.01.01–01.31) 셀레나 광고 페이지 생성. 실행: python -X utf8 selena-tw/jan-ad/build.py
-가격은 병원 1월 포스터 '變美的 27 種方法'(번체 세로 2장) 기준, 부가세 별도.
+가격은 병원 1월 포스터 '變美的 27 種方法'기준, 부가세 별도. 포스터 이미지는 아래 목록과 겹쳐서 넣지 않는다(2026-12-31 사용자 결정).
 모델 배너는 dec-ad/banners.py 를 그대로 쓰고 달·기간·대표 조합만 바꾼다."""
 from html import escape
 from pathlib import Path
