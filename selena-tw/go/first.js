@@ -18,6 +18,7 @@
   if(first==='juvelook'){
     toHero($('skinPoster'));
     price.textContent='378,000';
+    price.nextSibling.textContent='韓元・未含增值稅・2027.01.01–01.31';
     $('skinPoster').appendChild(rejuran);
     $('skinPill').textContent='麗珠蘭 REJURAN';
   }
