@@ -42,7 +42,10 @@ const posterGroups = [
   { title:'POTENZA 黃金微針', slides:[ {src:'assets/dec-potenza.webp', title:'POTENZA 黃金微針'} ] },
   { title:'蜜光肌活動', slides:[ {src:'assets/dec-honey.webp', title:'女神歸還 蜜光肌膚優惠（含稅）'} ] },
   { title:'雷射除毛', slides:[ {src:'assets/dec-hair.webp', title:'Apogee Plus 雷射除毛'} ] },
-  { title:'SELENA 的承諾', slides:[ {src:'event/posters/trust-zh.webp', title:'美麗的標準，就是誠實'} ] }
+  { title:'SELENA 的承諾', slides:[ {src:'event/posters/trust-zh.webp', title:'美麗的標準，就是誠實'} ] },
+  { title:'XERF 早鳥價', slides:[ {src:'assets/news/xerf.webp', title:'XERF 電波 600 發・1 月早鳥價'} ] },
+  { title:'鳳凰電波組合價', slides:[ {src:'assets/news/thermage-3.webp', title:'鳳凰電波組合價（未含增值稅）'}, {src:'assets/news/thermage-1.webp', title:'鳳凰電波 600 發'}, {src:'assets/news/thermage-2.webp', title:'鳳凰電波 探頭比較'} ] },
+  { title:'喬雅露 Meister', slides:[ {src:'assets/news/juvelook-meister.webp', title:'代表院長 Meister of JUVELOOK'} ] }
 ];
 
 const posterDialog = document.querySelector('#posterDialog');
