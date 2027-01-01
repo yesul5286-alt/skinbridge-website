@@ -17,7 +17,7 @@
   }
   if(first==='juvelook'){
     toHero($('skinPoster'));
-    price.textContent='146,000';
+    price.textContent='378,000';
     $('skinPoster').appendChild(rejuran);
     $('skinPill').textContent='麗珠蘭 REJURAN';
   }
@@ -25,8 +25,8 @@
     toHero($('liftPoster'));
     poster.classList.add('tall'); // 온다 포스터는 3:4
     $('liftPoster').remove();
-    price.textContent='724,000';
-    price.nextSibling.textContent='韓元起・未含增值稅・2026.12.01–12.31';
+    price.textContent='1,150,000';
+    price.nextSibling.textContent='韓元起・未含增值稅・2027.01.01–01.31';
     $('liftTitle').textContent='ONDA 複合式拉提方案';
     $('midText').textContent='想了解 ONDA？LINE 立即諮詢';
     $('skin').parentNode.insertBefore($('lift'),$('skin'));
