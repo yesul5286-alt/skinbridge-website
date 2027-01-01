@@ -1,0 +1,33 @@
+.news-section{padding:34px 0 30px;background:#faf7f0}
+.news-section .section-title{margin:0 18px 18px}
+.news-rail{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;padding:0 18px 4px;scroll-padding:0 18px;scroll-snap-type:x proximity;scrollbar-width:none}
+.news-rail::-webkit-scrollbar{display:none}
+.news-card{flex:0 0 62%;max-width:270px;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;text-decoration:none;cursor:pointer;scroll-snap-align:start}
+.news-thumb{position:relative;display:block;aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:#e9e0cf}
+.news-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.news-play{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;border:1.5px solid #fff;background:rgba(20,18,16,.45)}
+.news-play:after{content:"";position:absolute;left:15px;top:12px;border-left:12px solid #fff;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.news-card b{display:block;margin-top:10px;font-size:16px;font-weight:500;line-height:1.4}
+.news-card small{display:block;margin-top:2px;font-size:13px;color:#69645d}
+.news-card:focus-visible{outline:2px solid #a98446;outline-offset:4px;border-radius:12px}
+.news-more{display:table;margin:16px auto 0;padding:10px 6px;font-size:15px;color:#8a5a2b;text-decoration:none}
+@media(min-width:801px){
+.news-section{padding:64px 0 56px}
+.news-section .section-title{margin-bottom:30px}
+.news-rail{max-width:1180px;margin:0 auto;gap:18px}
+.news-card{flex:1 1 0;min-width:0;max-width:none}
+}
+@media(max-width:800px){
+#posters{padding-bottom:0}
+#posters .poster-help{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:8px;font-size:13px}
+#posters .poster-help a{margin:0;padding:6px 0;font-size:14px}
+.news-section{padding:20px 0 6px}
+.news-section .section-title{margin-bottom:14px}
+.news-rail{gap:12px;padding:0 16px 2px;scroll-padding:0 16px}
+.news-card{flex-basis:46%}
+.news-card b{font-size:15px;margin-top:8px}
+.news-card small{font-size:12px}
+.news-more{margin-top:4px;padding:8px 6px;font-size:14px}
+.news-play{width:32px;height:32px;right:8px;bottom:8px}
+.news-play:after{left:12px;top:9px;border-left-width:10px;border-top-width:6px;border-bottom-width:6px}
+}
